@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "li:hindalco share price",
     "bsky:Quadrillion-parameter transformers and how to train them",
     "hindalco share price",
     "li:CPU vs. GPU: The Brainiac vs. The Artist",
@@ -499,7 +498,8 @@
     "bsky:Nvidia hits pause on chip shipments to Southeast Asia",
     "bsky:LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
     "bsky:Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
-    "bsky:Google's DeepCrossAttention achieves comparable model quality up to 3x faster"
+    "bsky:Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+    "Benchmark scores vs real latency"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -827,7 +827,8 @@
     "af1df8808af6c3956c726c352d6316bf5661aadca81009920e5d438b72982080",
     "5452461bd403f3a5126015fecaf12b3b8757d0f08079fa6e8899e5f620898bec",
     "3a77b6bd784ab2af50da96e0df3da7e67255ff9bd56d2b6cfc58172b48093cea",
-    "9742d2633635fed31e1c02ec0adeae56f1ab2920bb69c85fe73129c6ff5b4624"
+    "9742d2633635fed31e1c02ec0adeae56f1ab2920bb69c85fe73129c6ff5b4624",
+    "b53ecc150e08553fbcb5ab9fe51602976c165fa852f51bcb7e30c974d4c4d76f"
   ],
   "pending_x_actions": [],
   "platform_history": {
