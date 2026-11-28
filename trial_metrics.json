@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-11-28T17:03:20.907238+00:00",
+    "last_updated": "2026-11-28T17:32:33.682726+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3131,
+    "total_cycles_executed": 3132,
     "original_posts_attempted": 949,
     "original_posts_succeeded": 320,
     "replies_attempted": 516,
     "replies_succeeded": 46,
     "reposts_attempted": 122,
     "reposts_succeeded": 16,
-    "actions_skipped": 1767,
+    "actions_skipped": 1768,
     "failed_operations": 210,
     "ai_generation_requests": 1474,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-25T10:01:56.487420+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-11-25T10:02:00.773962+00:00",
       "action_type": "reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "Bro is treating Twitter like Timehop while the rest of us are trying to figure out why Llama 4 still hallucinates on bas",
       "reason": "",
       "duration_s": 44.17
+    },
+    {
+      "timestamp": "2026-11-28T17:32:33.682697+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "communityaws.bsky.social",
+      "content_preview": "",
+      "reason": "unsourced number: 500ms",
+      "duration_s": 1.65
     }
   ]
 }
