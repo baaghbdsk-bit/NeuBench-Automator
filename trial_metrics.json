@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-11-28T16:02:41.426360+00:00",
+    "last_updated": "2026-11-28T17:03:20.907238+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3127,
-    "original_posts_attempted": 948,
+    "total_cycles_executed": 3131,
+    "original_posts_attempted": 949,
     "original_posts_succeeded": 320,
-    "replies_attempted": 515,
-    "replies_succeeded": 45,
+    "replies_attempted": 516,
+    "replies_succeeded": 46,
     "reposts_attempted": 122,
     "reposts_succeeded": 16,
-    "actions_skipped": 1764,
+    "actions_skipped": 1767,
     "failed_operations": 210,
-    "ai_generation_requests": 1472,
+    "ai_generation_requests": 1474,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-25T08:33:23.747587+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@ninavizz.bsky.social",
-      "content_preview": "Fine-tuning historical weights on sparse priors works until the interpolation collapses under out-of-distribution prompt",
-      "reason": "",
-      "duration_s": 2.55
-    },
-    {
-      "timestamp": "2026-11-25T09:02:43.546405+00:00",
-      "action_type": "linkedin_peer_comment",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn Viral Engagement",
-      "content_preview": "LinkedIn session expired or requires login. LinkedIn browser session expired or requires login.",
-      "reason": "",
-      "duration_s": 22.27
-    },
-    {
-      "timestamp": "2026-11-25T10:01:56.276908+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "The 10x engineer myth",
-      "content_preview": "",
-      "reason": "unsourced number: 10x; unsourced number: 10x; weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 1.09
-    },
-    {
-      "timestamp": "2026-11-25T10:01:56.431753+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/1)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-11-25T10:01:56.487420+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +4978,46 @@
       "content_preview": "I spent all weekend debugging why a model topping every public leaderboard still resulted in a 4.2-second p95.\n\nTurns ou",
       "reason": "",
       "duration_s": 33.46
+    },
+    {
+      "timestamp": "2026-11-28T17:02:36.180256+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "What I run on my $10 USD OpenStick homelab",
+      "content_preview": "",
+      "reason": "unsourced number: 8B; unsourced number: 0.8 tokens; weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
+      "duration_s": 0.93
+    },
+    {
+      "timestamp": "2026-11-28T17:02:36.196164+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-11-28T17:02:36.202244+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-11-28T17:03:20.907202+00:00",
+      "action_type": "reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "https://x.com/ylecun/status/2119184445987287449",
+      "content_preview": "Bro is treating Twitter like Timehop while the rest of us are trying to figure out why Llama 4 still hallucinates on bas",
+      "reason": "",
+      "duration_s": 44.17
     }
   ]
 }
