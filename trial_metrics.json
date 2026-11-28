@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-11-28T23:03:22.833832+00:00",
+    "last_updated": "2026-11-28T23:40:55.562594+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3173,
+    "total_cycles_executed": 3174,
     "original_posts_attempted": 962,
     "original_posts_succeeded": 320,
     "replies_attempted": 528,
@@ -19,16 +19,6 @@
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-25T17:02:08.374151+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-11-25T17:02:13.256762+00:00",
       "action_type": "reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "Nothing says enterprise trust quite like \"we promise we're not training on your proprietary data this time, pinky swear.",
       "reason": "",
       "duration_s": 47.7
+    },
+    {
+      "timestamp": "2026-11-28T23:40:55.562562+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@anadarkocapital.bsky.social",
+      "content_preview": "Routing to open-source models for commodity tokens requires maintaining multiple warm weights in vLLM or switching infer",
+      "reason": "",
+      "duration_s": 2.43
     }
   ]
 }
