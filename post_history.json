@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "hindalco share price",
     "li:CPU vs. GPU: The Brainiac vs. The Artist",
     "bsky:What is KV Caching? The LLM's Secret Memory Shortcut",
     "bosch share price",
@@ -499,7 +498,8 @@
     "bsky:Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
     "bsky:Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
     "Benchmark scores vs real latency",
-    "bsky:Does Task Framing Change How Claude Code Works? A Preliminary Study"
+    "bsky:Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "bsky:What is GPU Tensor Core Sparsity?"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1177,7 +1177,8 @@
         "post:b83d367da8093b050a5da4f07b074d96aa950800e214005bd5f308e9a373df70",
         "post:8191ea9d5036036ae6a376ac7e9c6c7c8fc794dbe7b97be896e247fb021893f2",
         "post:c9ada3dfc464e548b498394d20882e35bd22e868488eb1fd4ae865165a554db0",
-        "post:f6c2a81df2a3664f1c9efb49e66dd6ae7e0755eae362354fd7224634d34ea6ba"
+        "post:f6c2a81df2a3664f1c9efb49e66dd6ae7e0755eae362354fd7224634d34ea6ba",
+        "post:36f2173e42bb0f75df3c410f360ad13f64b3ce822e42abbaa9deeac85732f950"
       ],
       "pending": [
         {
