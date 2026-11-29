@@ -210,6 +210,16 @@
       "replies": null,
       "reposts": null,
       "profile_visits": null
+    },
+    {
+      "posted_at": "2026-11-29T04:02:34.730532+00:00",
+      "title": "Local LLMs on laptops",
+      "text": "I tried running local autocomplete on my M3 Max for a week. Extraction and classification fly, but context switching to raw generation drops my effective wpm to zero while it thrashes my unified memory.\n\nLocal weights are utility plumbing, not coworkers. Change my mind.",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
     }
   ]
 }

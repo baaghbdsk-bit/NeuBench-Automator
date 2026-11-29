@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "li:CPU vs. GPU: The Brainiac vs. The Artist",
     "bsky:What is KV Caching? The LLM's Secret Memory Shortcut",
     "bosch share price",
     "li:B-Tree vs. LSM-Tree: The Storage Engine Showdown in Modern Backend Architecture",
@@ -499,7 +498,8 @@
     "bsky:Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
     "Benchmark scores vs real latency",
     "bsky:Does Task Framing Change How Claude Code Works? A Preliminary Study",
-    "bsky:What is GPU Tensor Core Sparsity?"
+    "bsky:What is GPU Tensor Core Sparsity?",
+    "Local LLMs on laptops"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -830,7 +830,8 @@
     "5452461bd403f3a5126015fecaf12b3b8757d0f08079fa6e8899e5f620898bec",
     "3a77b6bd784ab2af50da96e0df3da7e67255ff9bd56d2b6cfc58172b48093cea",
     "9742d2633635fed31e1c02ec0adeae56f1ab2920bb69c85fe73129c6ff5b4624",
-    "b53ecc150e08553fbcb5ab9fe51602976c165fa852f51bcb7e30c974d4c4d76f"
+    "b53ecc150e08553fbcb5ab9fe51602976c165fa852f51bcb7e30c974d4c4d76f",
+    "a60879366ec4254223836b216222ace5f7737be052c0b974dfe04a5a2f26a883"
   ],
   "pending_x_actions": [],
   "platform_history": {
