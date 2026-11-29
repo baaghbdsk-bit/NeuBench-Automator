@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:What is KV Caching? The LLM's Secret Memory Shortcut",
     "bosch share price",
     "li:B-Tree vs. LSM-Tree: The Storage Engine Showdown in Modern Backend Architecture",
     "bsky:TechCrunch Mobility: The Cybertruck experiment is over",
@@ -499,7 +498,8 @@
     "Benchmark scores vs real latency",
     "bsky:Does Task Framing Change How Claude Code Works? A Preliminary Study",
     "bsky:What is GPU Tensor Core Sparsity?",
-    "Local LLMs on laptops"
+    "Local LLMs on laptops",
+    "bsky:Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1179,7 +1179,8 @@
         "post:8191ea9d5036036ae6a376ac7e9c6c7c8fc794dbe7b97be896e247fb021893f2",
         "post:c9ada3dfc464e548b498394d20882e35bd22e868488eb1fd4ae865165a554db0",
         "post:f6c2a81df2a3664f1c9efb49e66dd6ae7e0755eae362354fd7224634d34ea6ba",
-        "post:36f2173e42bb0f75df3c410f360ad13f64b3ce822e42abbaa9deeac85732f950"
+        "post:36f2173e42bb0f75df3c410f360ad13f64b3ce822e42abbaa9deeac85732f950",
+        "post:0baa669ac86ad64c2ba36c73d47372f10a5a0d146e5ec416a0e112907327d828"
       ],
       "pending": [
         {
