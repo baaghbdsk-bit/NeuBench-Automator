@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-11-29T13:23:22.737855+00:00",
+    "last_updated": "2026-11-29T13:29:39.164808+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3268,
-    "original_posts_attempted": 992,
+    "total_cycles_executed": 3272,
+    "original_posts_attempted": 994,
     "original_posts_succeeded": 321,
-    "replies_attempted": 554,
+    "replies_attempted": 555,
     "replies_succeeded": 47,
     "reposts_attempted": 127,
     "reposts_succeeded": 16,
-    "actions_skipped": 1895,
+    "actions_skipped": 1899,
     "failed_operations": 210,
-    "ai_generation_requests": 1527,
+    "ai_generation_requests": 1530,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-26T07:39:11.518383+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-11-26T07:39:11.525227+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 4.78
-    },
-    {
-      "timestamp": "2026-11-26T07:39:12.815638+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "GPU cost reality",
-      "content_preview": "",
-      "reason": "unsourced number: 4%; weak voice 6/10: {'pov': 2, 'stakes': 1, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
-      "duration_s": 6.07
-    },
-    {
-      "timestamp": "2026-11-26T08:01:57.107275+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Goodbye Claude, Hello Pi",
-      "content_preview": "",
-      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 2.91
-    },
     {
       "timestamp": "2026-11-26T08:01:57.130038+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4978,46 @@
       "content_preview": "I learned the hard way that choosing a storage engine without matching your hardware profile will destroy your p99 laten",
       "reason": "",
       "duration_s": 26.8
+    },
+    {
+      "timestamp": "2026-11-29T13:26:51.560460+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": true,
+      "target": "Startup AI budgets",
+      "content_preview": "",
+      "reason": "unsourced number: 405B model; unsourced number: 8B model; weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
+      "duration_s": 0.89
+    },
+    {
+      "timestamp": "2026-11-29T13:27:01.147100+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": true,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-11-29T13:29:38.154737+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": true,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 156.21
+    },
+    {
+      "timestamp": "2026-11-29T13:29:39.164757+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": true,
+      "target": "The AI wrapper startup",
+      "content_preview": "",
+      "reason": "weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
+      "duration_s": 157.22
     }
   ]
 }
