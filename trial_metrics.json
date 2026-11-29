@@ -1,74 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-11-29T13:29:39.164808+00:00",
+    "last_updated": "2026-11-29T13:34:59.095463+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3272,
-    "original_posts_attempted": 994,
+    "total_cycles_executed": 3277,
+    "original_posts_attempted": 996,
     "original_posts_succeeded": 321,
-    "replies_attempted": 555,
+    "replies_attempted": 556,
     "replies_succeeded": 47,
     "reposts_attempted": 127,
     "reposts_succeeded": 16,
-    "actions_skipped": 1899,
+    "actions_skipped": 1903,
     "failed_operations": 210,
-    "ai_generation_requests": 1530,
+    "ai_generation_requests": 1533,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-26T08:01:57.130038+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/1)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-11-26T08:02:08.177149+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "FCC approves SpaceX plan to put AI data centers in space",
-      "content_preview": "",
-      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 2, 'specificity': 2, 'clean_open': 0}",
-      "duration_s": 11.04
-    },
-    {
-      "timestamp": "2026-11-26T08:02:13.064364+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-11-26T08:02:13.074138+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 4.09
-    },
-    {
-      "timestamp": "2026-11-26T08:02:16.698042+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Goodbye Claude, Hello Pi",
-      "content_preview": "",
-      "reason": "unsourced number: 70B; weak voice 4/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
-      "duration_s": 7.71
-    },
     {
       "timestamp": "2026-11-26T09:02:01.368085+00:00",
       "action_type": "original_post",
@@ -5018,6 +4968,56 @@
       "content_preview": "",
       "reason": "weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
       "duration_s": 157.22
+    },
+    {
+      "timestamp": "2026-11-29T13:31:40.532518+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": true,
+      "target": "Startup AI budgets",
+      "content_preview": "",
+      "reason": "weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
+      "duration_s": 1.95
+    },
+    {
+      "timestamp": "2026-11-29T13:32:21.069030+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": true,
+      "target": "LinkedIn B2B",
+      "content_preview": "I recently had to rip out a B-Tree storage engine because write amplification quietly saturated our disk IOPS during a t",
+      "reason": "",
+      "duration_s": 40.52
+    },
+    {
+      "timestamp": "2026-11-29T13:32:21.078882+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": true,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-11-29T13:34:57.222690+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": true,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 155.49
+    },
+    {
+      "timestamp": "2026-11-29T13:34:59.095420+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": true,
+      "target": "Startup AI budgets",
+      "content_preview": "",
+      "reason": "weak voice 7/10: {'pov': 2, 'stakes': 1, 'stance': 2, 'specificity': 0, 'clean_open': 2}",
+      "duration_s": 157.36
     }
   ]
 }
