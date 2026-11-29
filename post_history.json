@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:Quadrillion-parameter transformers and how to train them",
     "hindalco share price",
     "li:CPU vs. GPU: The Brainiac vs. The Artist",
     "bsky:What is KV Caching? The LLM's Secret Memory Shortcut",
@@ -499,7 +498,8 @@
     "bsky:LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
     "bsky:Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
     "bsky:Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-    "Benchmark scores vs real latency"
+    "Benchmark scores vs real latency",
+    "bsky:Does Task Framing Change How Claude Code Works? A Preliminary Study"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1176,7 +1176,8 @@
         "post:512305bb033a81c7bcc769a2d7b76ada2c86baa75016af9ed4c920689f380ce9",
         "post:b83d367da8093b050a5da4f07b074d96aa950800e214005bd5f308e9a373df70",
         "post:8191ea9d5036036ae6a376ac7e9c6c7c8fc794dbe7b97be896e247fb021893f2",
-        "post:c9ada3dfc464e548b498394d20882e35bd22e868488eb1fd4ae865165a554db0"
+        "post:c9ada3dfc464e548b498394d20882e35bd22e868488eb1fd4ae865165a554db0",
+        "post:f6c2a81df2a3664f1c9efb49e66dd6ae7e0755eae362354fd7224634d34ea6ba"
       ],
       "pending": [
         {
