@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-11-29T14:02:51.306765+00:00",
+    "last_updated": "2026-11-29T15:02:24.856028+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3283,
-    "original_posts_attempted": 998,
-    "original_posts_succeeded": 323,
-    "replies_attempted": 558,
+    "total_cycles_executed": 3289,
+    "original_posts_attempted": 1000,
+    "original_posts_succeeded": 324,
+    "replies_attempted": 560,
     "replies_succeeded": 47,
     "reposts_attempted": 127,
     "reposts_succeeded": 16,
-    "actions_skipped": 1907,
+    "actions_skipped": 1912,
     "failed_operations": 210,
-    "ai_generation_requests": 1535,
+    "ai_generation_requests": 1536,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-26T10:14:38.811373+00:00",
-      "action_type": "original_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "Vector database hype",
-      "content_preview": "I migrated our search off a dedicated vector db last week and saved $800/mo on memory alone. Turns out most apps just ne",
-      "reason": "",
-      "duration_s": 28.01
-    },
-    {
-      "timestamp": "2026-11-26T10:14:38.832164+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/1)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-11-26T10:14:44.235277+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL",
-      "content_preview": "I stopped using stronger-model rollouts to fix all-zero RL batches on long horizons. Splicing teacher traces into dead g",
-      "reason": "",
-      "duration_s": 5.4
-    },
-    {
-      "timestamp": "2026-11-26T10:15:30.742112+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/AnthropicAI/status/2125627317263466739",
-      "content_preview": "So you fired the python devs and had your own product debug its replacement while it slowly realized it was digging its ",
-      "reason": "",
-      "duration_s": 45.96
-    },
-    {
-      "timestamp": "2026-11-26T11:01:57.610715+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Goodbye Claude, Hello Pi",
-      "content_preview": "",
-      "reason": "unsourced number: 400ms; unsourced number: 90%",
-      "duration_s": 1.26
-    },
-    {
-      "timestamp": "2026-11-26T11:01:57.632584+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/1)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-11-26T11:01:57.640806+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "I’ve watched 1M-token prompts spike TTFT and still hallucinate variable names because raw context degrades reasoning. Co",
       "reason": "",
       "duration_s": 29.82
+    },
+    {
+      "timestamp": "2026-11-29T15:02:20.343698+00:00",
+      "action_type": "original_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
+      "content_preview": "I watched an agent dump plaintext API keys into 1,122 public repos because humans got tired of hitting Y. We keep buildi",
+      "reason": "",
+      "duration_s": 24.36
+    },
+    {
+      "timestamp": "2026-11-29T15:02:20.371998+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-11-29T15:02:20.379555+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-11-29T15:02:24.729101+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-11-29T15:02:24.848125+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.88
+    },
+    {
+      "timestamp": "2026-11-29T15:02:24.856008+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 3.89
     }
   ]
 }

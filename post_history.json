@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "sbi share price",
     "li:Context Windows vs. RAG: The Battle for LLM Memory",
     "bsky:What is a Vector Embedding?",
     "li:What is a Bloom Filter? The Probabilistic Shortcut Demystified",
@@ -499,7 +498,8 @@
     "bsky:Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
     "bsky:BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
     "What I run on my $10 USD OpenStick homelab",
-    "Context window marketing"
+    "Context window marketing",
+    "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -833,7 +833,8 @@
     "b53ecc150e08553fbcb5ab9fe51602976c165fa852f51bcb7e30c974d4c4d76f",
     "a60879366ec4254223836b216222ace5f7737be052c0b974dfe04a5a2f26a883",
     "c56b5de85d3517617770ff11b676ee985ab20d7426b21c42e8db2fd7bcdb5467",
-    "38cc2e44eccf95a637ef46943c638a4cd7161a2c18854da1e0aed7d797c0935c"
+    "38cc2e44eccf95a637ef46943c638a4cd7161a2c18854da1e0aed7d797c0935c",
+    "d3570aa52822bc82a3206dad835ef86de5dccba52f89ce566e8f1d6523916971"
   ],
   "pending_x_actions": [],
   "platform_history": {
