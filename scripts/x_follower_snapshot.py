@@ -5,12 +5,16 @@ so a failed scrape is recorded as null rather than breaking the workflow.
 """
 import json
 import re
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+BASE_DIR = Path(__file__).resolve().parent.parent
+if str(BASE_DIR) not in sys.path:
+    sys.path.insert(0, str(BASE_DIR))
+
 import config
 
-BASE_DIR = Path(__file__).resolve().parent.parent
 HISTORY_FILE = BASE_DIR / "data" / "x_followers.json"
 PROFILE_URL = "https://x.com/GWorld34864"
 

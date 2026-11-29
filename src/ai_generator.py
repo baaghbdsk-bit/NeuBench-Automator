@@ -1813,7 +1813,7 @@ Return valid JSON matching this schema:
             f"6. Keep total length under {max_chars} characters. Output ONLY the rewritten post text."
         )
         try:
-            rewritten = self._generate_text(prompt, system_prompt, temperature=0.4)
+            rewritten = self._generate_with_fallback(prompt, system_prompt, temperature=0.4)
             if rewritten and rewritten.strip():
                 return _clamp_text(rewritten.strip(), max_chars)
         except Exception as e:
@@ -1828,8 +1828,15 @@ def build_voice_safe_linkedin_post(
     concept_b: str = "",
 ) -> str:
     """Deterministic fallback LinkedIn post guaranteed to satisfy evidence_gate."""
+    from src.growth import validate_no_absolute_claims, validate_no_number_without_source
+
     clean_topic = str(topic or "Distributed Systems Architecture").strip()
     clean_summary = str(summary or "").strip()
+    if clean_summary:
+        abs_ok, _ = validate_no_absolute_claims(clean_summary)
+        num_ok, _ = validate_no_number_without_source(clean_summary, "")
+        if not abs_ok or not num_ok:
+            clean_summary = ""
     if concept_a and concept_b:
         opener = (
             f"I stopped treating {concept_a} and {concept_b} as interchangeable "
