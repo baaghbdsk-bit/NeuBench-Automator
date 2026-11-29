@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-11-29T13:01:51.053552+00:00",
+    "last_updated": "2026-11-29T13:23:22.737855+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3267,
+    "total_cycles_executed": 3268,
     "original_posts_attempted": 992,
     "original_posts_succeeded": 321,
     "replies_attempted": 554,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 16,
     "actions_skipped": 1895,
     "failed_operations": 210,
-    "ai_generation_requests": 1526,
+    "ai_generation_requests": 1527,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-26T07:39:06.093109+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Playfulness as Feedback for Agentic Game Development",
-      "content_preview": "",
-      "reason": "weak voice 4/10: {'pov': 2, 'stakes': 1, 'stance': 0, 'specificity': 1, 'clean_open': 0}",
-      "duration_s": 6.86
-    },
     {
       "timestamp": "2026-11-26T07:39:11.518383+00:00",
       "action_type": "reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "unsourced number: 42 seconds",
       "duration_s": 4.84
+    },
+    {
+      "timestamp": "2026-11-29T13:23:22.737812+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": true,
+      "target": "LinkedIn B2B",
+      "content_preview": "I learned the hard way that choosing a storage engine without matching your hardware profile will destroy your p99 laten",
+      "reason": "",
+      "duration_s": 26.8
     }
   ]
 }
