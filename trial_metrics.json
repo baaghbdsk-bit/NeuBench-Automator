@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-11-29T17:50:52.686992+00:00",
+    "last_updated": "2026-11-29T18:01:52.910324+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3302,
-    "original_posts_attempted": 1004,
+    "total_cycles_executed": 3308,
+    "original_posts_attempted": 1006,
     "original_posts_succeeded": 324,
-    "replies_attempted": 563,
+    "replies_attempted": 565,
     "replies_succeeded": 47,
     "reposts_attempted": 128,
     "reposts_succeeded": 16,
-    "actions_skipped": 1924,
+    "actions_skipped": 1930,
     "failed_operations": 210,
     "ai_generation_requests": 1536,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-26T13:03:26.315580+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/sama/status/2124551594691932405",
-      "content_preview": "Nothing screams \"we just hit a wall at 100k H100s\" quite like begging everyone else to stop building too.",
-      "reason": "",
-      "duration_s": 49.25
-    },
-    {
-      "timestamp": "2026-11-26T14:02:00.496820+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Local LLMs on laptops",
-      "content_preview": "",
-      "reason": "unsourced number: 8B model; unsourced number: 400ms; weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 7.48
-    },
-    {
-      "timestamp": "2026-11-26T14:02:00.519578+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/1)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-11-26T14:02:00.528850+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-11-26T14:02:05.956441+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-11-26T14:02:05.965322+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 4.74
-    },
     {
       "timestamp": "2026-11-26T14:02:11.256195+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "Deliberative latency in humans scales with conflict resolution, but in LLMs it correlates with token path length during ",
       "reason": "",
       "duration_s": 1.86
+    },
+    {
+      "timestamp": "2026-11-29T18:01:48.497051+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-11-29T18:01:48.527353+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-11-29T18:01:48.534119+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-11-29T18:01:52.896765+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-11-29T18:01:52.903550+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.83
+    },
+    {
+      "timestamp": "2026-11-29T18:01:52.910312+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 3.83
     }
   ]
 }
