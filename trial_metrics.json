@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-11-29T08:02:12.746291+00:00",
+    "last_updated": "2026-11-29T09:02:10.993039+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3237,
-    "original_posts_attempted": 982,
+    "total_cycles_executed": 3243,
+    "original_posts_attempted": 984,
     "original_posts_succeeded": 321,
-    "replies_attempted": 545,
+    "replies_attempted": 547,
     "replies_succeeded": 47,
     "reposts_attempted": 126,
     "reposts_succeeded": 16,
-    "actions_skipped": 1865,
+    "actions_skipped": 1871,
     "failed_operations": 210,
-    "ai_generation_requests": 1516,
+    "ai_generation_requests": 1518,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-26T03:02:00.575789+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "The 10x engineer myth",
-      "content_preview": "",
-      "reason": "unsourced number: 10x; weak voice 6/10: {'pov': 2, 'stakes': 2, 'stance': 0, 'specificity': 2, 'clean_open': 0}",
-      "duration_s": 4.13
-    },
-    {
-      "timestamp": "2026-11-26T03:02:00.598728+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/1)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-11-26T03:02:11.972322+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "US approves SpaceX plan to send a million data satellites to space",
-      "content_preview": "I tried routing distributed inference across high-latency nodes and realized orbital compute is a throughput trap for an",
-      "reason": "",
-      "duration_s": 11.37
-    },
-    {
-      "timestamp": "2026-11-26T03:02:16.790739+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-11-26T03:02:16.798909+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 4.09
-    },
-    {
-      "timestamp": "2026-11-26T03:02:20.418555+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Goodbye Claude, Hello Pi",
-      "content_preview": "",
-      "reason": "unsourced number: 7B model; unsourced number: 1400ms; unsourced number: 90ms",
-      "duration_s": 7.71
-    },
     {
       "timestamp": "2026-11-26T03:34:44.184636+00:00",
       "action_type": "bluesky_reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "unsourced number: 8B model; weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
       "duration_s": 9.66
+    },
+    {
+      "timestamp": "2026-11-29T09:01:54.975049+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "The AI wrapper startup",
+      "content_preview": "",
+      "reason": "unsourced number: 40%; weak voice 3/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 0}",
+      "duration_s": 6.01
+    },
+    {
+      "timestamp": "2026-11-29T09:01:54.993266+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-11-29T09:01:54.998793+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-11-29T09:01:59.368964+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-11-29T09:01:59.374881+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.84
+    },
+    {
+      "timestamp": "2026-11-29T09:02:10.993003+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "The AI wrapper startup",
+      "content_preview": "",
+      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
+      "duration_s": 15.46
     }
   ]
 }
