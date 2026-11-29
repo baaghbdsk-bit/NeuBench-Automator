@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-11-27T07:44:35.481624+00:00",
+  "last_success_at": "2026-11-29T19:40:47.912215+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1292,6 +1292,16 @@
       "posted_at": "2026-11-27T07:44:35.481624+00:00",
       "post_urn": "urn:li:share:7531986312330055680",
       "visual_format": "animated_flow_gif"
+    },
+    {
+      "topic_key": "title:66f2561f9177af51d8af4fd757cbe8e1",
+      "title": "DPX vs FlashAttention: Algorithmic Memory Bandwidth Mitigation in LLM Inference",
+      "url": "",
+      "content_hash": "9d8b9106b0b31c2fa76a504dcee2b835",
+      "status": "success",
+      "posted_at": "2026-11-29T19:40:47.912215+00:00",
+      "post_urn": "urn:li:ugcPost:7532891327248814080",
+      "visual_format": "notebook_carousel"
     }
   ],
   "posted_titles": [
@@ -1423,6 +1433,7 @@
     "li:Unrolling the Loop: Understanding Test-Time Compute and Search-Based LLMs",
     "li:Unlocking DeepSeek's Multi-Head Latent Attention: How Low-Rank Joint Compression Saves VRAM",
     "li:Continuous Paging for GPU Memory: Unpacking vLLM's PagedAttention Architecture",
-    "li:CPU vs GPU: The Brain vs. The Mega-Artist"
+    "li:CPU vs GPU: The Brain vs. The Mega-Artist",
+    "li:DPX vs FlashAttention: Algorithmic Memory Bandwidth Mitigation in LLM Inference"
   ]
 }

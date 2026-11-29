@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-11-29T19:01:50.242279+00:00",
+    "last_updated": "2026-11-29T19:40:47.921871+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3315,
+    "total_cycles_executed": 3316,
     "original_posts_attempted": 1008,
     "original_posts_succeeded": 324,
     "replies_attempted": 567,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 16,
     "actions_skipped": 1937,
     "failed_operations": 210,
-    "ai_generation_requests": 1536,
+    "ai_generation_requests": 1537,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-26T16:01:59.922056+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Goodbye Claude, Hello Pi",
-      "content_preview": "",
-      "reason": "unsourced number: 400ms; unsourced number: 80%",
-      "duration_s": 1.15
-    },
     {
       "timestamp": "2026-11-26T16:01:59.940295+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 4.03
+    },
+    {
+      "timestamp": "2026-11-29T19:40:47.921848+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "I spent two weeks profiling transformer attention kernels because intermediate sequence matrices force constant round-tr",
+      "reason": "",
+      "duration_s": 46.43
     }
   ]
 }
