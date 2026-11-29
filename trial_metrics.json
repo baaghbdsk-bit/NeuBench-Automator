@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-11-29T17:02:00.646200+00:00",
+    "last_updated": "2026-11-29T17:50:52.686992+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3301,
+    "total_cycles_executed": 3302,
     "original_posts_attempted": 1004,
     "original_posts_succeeded": 324,
     "replies_attempted": 563,
@@ -19,16 +19,6 @@
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-26T13:02:36.537602+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-11-26T13:03:26.315580+00:00",
       "action_type": "reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 3.96
+    },
+    {
+      "timestamp": "2026-11-29T17:50:52.686969+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@francescoveri.bsky.social",
+      "content_preview": "Deliberative latency in humans scales with conflict resolution, but in LLMs it correlates with token path length during ",
+      "reason": "",
+      "duration_s": 1.86
     }
   ]
 }
