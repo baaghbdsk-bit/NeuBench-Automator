@@ -192,6 +192,41 @@ class EvidenceGateTests(unittest.TestCase):
         self.assertTrue(ok_a)
         self.assertFalse(ok_b)
 
+    def test_build_voice_safe_linkedin_post_passes_evidence_gate(self):
+        from src.ai_generator import build_voice_safe_linkedin_post
+
+        for kwargs in (
+            {"topic": "KV Cache Eviction"},
+            {"topic": "GPUDirect RDMA vs Host-Memory Proxy", "concept_a": "GPUDirect RDMA", "concept_b": "Host-Memory Proxy"},
+        ):
+            post = build_voice_safe_linkedin_post(**kwargs)
+            ok, _, issues = evidence_gate(
+                post,
+                topic_title=kwargs["topic"],
+                source_context="",
+                require_question=True,
+                require_voice=True,
+            )
+            self.assertTrue(ok, issues)
+
+    def test_linkedin_evidence_gate_recovers_from_absolute_claim(self):
+        from unittest.mock import MagicMock
+        from src.scheduler import AutomaterEngine
+
+        scheduler = AutomaterEngine.__new__(AutomaterEngine)
+        scheduler.ai = MagicMock()
+        scheduler.ai.rewrite_for_evidence_gate.return_value = ""
+
+        ok, cleaned, issues = scheduler._ensure_linkedin_evidence_gate(
+            "GPUDirect RDMA eliminates all latency bottlenecks in distributed training.",
+            topic_title="GPUDirect RDMA vs Host-Memory Proxy",
+            topic_summary="",
+            concept_a="GPUDirect RDMA",
+            concept_b="Host-Memory Proxy",
+        )
+        self.assertTrue(ok, issues)
+        self.assertNotIn("eliminates", cleaned.lower())
+
 
 if __name__ == "__main__":
     unittest.main()

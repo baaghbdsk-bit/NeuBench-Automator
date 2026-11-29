@@ -1471,12 +1471,37 @@ class AutomaterEngine:
 
 
 
+        x_source_ctx = str(selected_trend.get("summary") or "")
+        x_ok, x_cleaned, x_issues = evidence_gate(
+            hot_take,
+            topic_title=selected_trend["title"],
+            source_context=x_source_ctx,
+            require_question=False,
+            require_voice=True,
+        )
+        if not x_ok:
+            rewrite_fn = getattr(self.ai, "rewrite_for_evidence_gate", None)
+            if callable(rewrite_fn):
+                console.print(
+                    f"[yellow]↩️ X draft hit evidence gate ({'; '.join(x_issues[:3])}); rewriting once...[/yellow]"
+                )
+                rewritten_take = rewrite_fn(
+                    x_cleaned or hot_take,
+                    x_issues,
+                    topic=selected_trend["title"],
+                    platform="x",
+                    require_question=False,
+                    max_chars=270,
+                )
+                if rewritten_take:
+                    hot_take = rewritten_take
+
         hot_take = self._publish_gate(
             hot_take,
             action_type="original_post",
             target=selected_trend["title"],
             start_time=start_time,
-            source_context=str(selected_trend.get("summary") or ""),
+            source_context=x_source_ctx,
             require_voice=True,
         )
         if not hot_take:
@@ -1764,6 +1789,75 @@ class AutomaterEngine:
             is_dry_run=self.safety.dry_run,
         )
         return None
+
+    def _ensure_linkedin_evidence_gate(
+        self,
+        text: str,
+        *,
+        topic_title: str,
+        topic_summary: str = "",
+        concept_a: str = "",
+        concept_b: str = "",
+        allow_deterministic_fallback: bool = True,
+    ) -> tuple[bool, str, list[str]]:
+        """Run evidence_gate on a LinkedIn draft, rewriting or falling back if needed."""
+        ok, cleaned, issues = evidence_gate(
+            text,
+            topic_title=topic_title,
+            source_context=topic_summary,
+            require_question=True,
+            require_voice=True,
+        )
+        if ok:
+            return True, cleaned, []
+
+        rewrite_fn = getattr(self.ai, "rewrite_for_evidence_gate", None)
+        if callable(rewrite_fn):
+            for _ in range(2):
+                console.print(
+                    f"[yellow]↩️ Draft rejected by evidence gate ({'; '.join(issues[:3])}); rewriting...[/yellow]"
+                )
+                rewritten = rewrite_fn(
+                    cleaned or text,
+                    issues,
+                    topic=topic_title,
+                    platform="linkedin",
+                    require_question=True,
+                    max_chars=2400,
+                )
+                if rewritten:
+                    ok, cleaned, issues = evidence_gate(
+                        rewritten,
+                        topic_title=topic_title,
+                        source_context=topic_summary,
+                        require_question=True,
+                        require_voice=True,
+                    )
+                    if ok:
+                        return True, cleaned, []
+
+        if allow_deterministic_fallback:
+            from src.ai_generator import build_voice_safe_linkedin_post
+
+            fallback = build_voice_safe_linkedin_post(
+                topic_title,
+                summary=topic_summary,
+                concept_a=concept_a,
+                concept_b=concept_b,
+            )
+            fb_ok, fb_cleaned, fb_issues = evidence_gate(
+                fallback,
+                topic_title=topic_title,
+                source_context="",
+                require_question=True,
+                require_voice=True,
+            )
+            if fb_ok:
+                console.print("[cyan]Using voice-safe deterministic LinkedIn post fallback after gate rejection.[/cyan]")
+                return True, fb_cleaned, []
+            return False, fb_cleaned, fb_issues
+
+        return False, cleaned, issues
 
     def _record_x_outcome(self, *, posted_at: str, title: str, text: str) -> None:
         if self.safety.dry_run:
@@ -2131,12 +2225,15 @@ class AutomaterEngine:
                         candidate_text = str(plan.get("post_text") or "").strip()
                         if candidate_text:
                             # Gate #1: reject invented numbers and template
-                            # openers before they reach the expensive review.
-                            draft_ok, draft_text, draft_issues = evidence_gate(
+                            # openers before they reach the expensive review;
+                            # rewrite or fall back cleanly instead of failing the run.
+                            draft_ok, draft_text, draft_issues = self._ensure_linkedin_evidence_gate(
                                 candidate_text,
                                 topic_title=title,
-                                source_context=summary,
-                                require_voice=True,
+                                topic_summary=summary,
+                                concept_a=item.get("concept_a", ""),
+                                concept_b=item.get("concept_b", ""),
+                                allow_deterministic_fallback=True,
                             )
                             if not draft_ok:
                                 console.print(
@@ -2270,11 +2367,13 @@ class AutomaterEngine:
                 console.print(f"[bold red]❌ Quality Gate Rejected Post for '{topic_title}': Failed executive standards. Aborting to protect portfolio integrity.[/bold red]")
                 return False
 
-            gate_ok, gate_text, gate_issues = evidence_gate(
+            gate_ok, gate_text, gate_issues = self._ensure_linkedin_evidence_gate(
                 final_text,
                 topic_title=topic_title,
-                source_context=topic_summary,
-                require_voice=True,
+                topic_summary=topic_summary,
+                concept_a=str(selected_trend.get("concept_a") or ""),
+                concept_b=str(selected_trend.get("concept_b") or ""),
+                allow_deterministic_fallback=True,
             )
             if not gate_ok:
                 reason = "; ".join(gate_issues[:4])

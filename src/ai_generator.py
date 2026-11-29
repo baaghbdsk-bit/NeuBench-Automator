@@ -1376,15 +1376,15 @@ Return ONLY valid JSON with this exact schema:
                 }
             ],
             "post_text": (
-                f"Engineering Deep Dive: {topic}\n\n"
-                f"{context or 'Understanding the architectural boundaries, memory trade-offs, and failure modes.'}\n\n"
-                "I broke down the complete mechanics into a 6-page study note field guide below:\n"
+                f"I kept hitting latency and memory bottlenecks with {topic} because most teams optimize the happy path instead of the boundary.\n\n"
+                f"In production, {context or 'state boundaries and backpressure decide whether throughput holds or stalls under load.'}\n\n"
+                "I broke down the core mechanics in the field notes below:\n"
                 "• Foundational Architecture & Invariants\n"
                 "• Step-by-Step Runtime Execution Flow\n"
                 "• Implementation Reference Pattern\n"
                 "• Production Traps & Latency Pitfalls\n"
                 "• Revision Checklist for System Designers\n\n"
-                "Ask the one decision you would make differently next time.\n\n"
+                "Which failure mode broke your deployment first?\n\n"
                 "#SoftwareEngineering #SystemDesign #ComputerScience #Programming #DevOps"
             ),
             "first_comment": "One detail the post skips: the failure mode shows up at the boundary, not in the happy path. Test the boundary first.",
@@ -1600,15 +1600,15 @@ Return ONLY valid JSON matching this schema:
                 }
             ],
             "post_text": (
-                f"{name_a} vs {name_b}: Architectural Comparison\n\n"
-                f"{summary or 'A deep dive into trade-offs, internal mechanics, and production decision heuristics.'}\n\n"
-                "I summarized the entire decision framework in the 6-page field note below:\n"
+                f"I stopped treating {name_a} and {name_b} as interchangeable because latency, memory, and failure modes diverge under load.\n\n"
+                f"Most teams pick the default early and pay the operational cost later. {summary or 'Here is how the internal trade-offs actually compare in production.'}\n\n"
+                "I summarized the decision framework in the field note below:\n"
                 "• Core Architecture & Founding Philosophy\n"
                 "• Side-by-Side Trade-off Matrix (Throughput, Retention, Ordering)\n"
                 "• Production Code Patterns & Consumer Ergonomics\n"
                 "• Critical Pitfalls & Failure Modes\n"
                 "• Golden Selection Rules\n\n"
-                "Ask which failure mode you would test first.\n\n"
+                "Which failure mode would you test first?\n\n"
                 "#SystemDesign #SoftwareEngineering #Architecture #DevOps #Programming"
             ),
             "first_comment": "One detail the post skips: the failure mode shows up at the boundary, not in the happy path. Test the boundary first.",
@@ -1777,6 +1777,82 @@ Return valid JSON matching this schema:
                 "Simplicity in system design reduces operational maintenance burden."
             ]
         }
+
+    def rewrite_for_evidence_gate(
+        self,
+        text: str,
+        issues: List[str],
+        *,
+        topic: str = "",
+        platform: str = "linkedin",
+        require_question: bool = True,
+        max_chars: int = 2400,
+    ) -> str:
+        """Rewrite a draft to resolve specific evidence_gate violations."""
+        issues_str = "; ".join(issues[:5]) if issues else "quality gate violation"
+        question_rule = (
+            "End with ONE short, concrete technical question (under 100 chars, ending with '?') — never generic bait like 'Thoughts?'."
+            if require_question
+            else "Do NOT add filler questions or generic engagement bait."
+        )
+        system_prompt = (
+            "You are a senior systems engineer editing a technical social post so it passes strict factual and voice checks. "
+            "Preserve the technical substance while fixing every listed violation."
+        )
+        prompt = (
+            f"Platform: {platform}\n"
+            f"Topic: {topic}\n"
+            f"Violations to fix: {issues_str}\n\n"
+            f"Original draft:\n{text}\n\n"
+            "Rules:\n"
+            "1. Remove ANY unverified numbers, percentages, timings, or metrics unless they were explicitly in the source.\n"
+            "2. Remove ALL absolute claims (never write: eliminates, always, never, guarantees, impossible, 100%, zero latency, completely).\n"
+            "3. Start line 1 with a strong first-person engineering observation ('I ...' or 'I\\'ve ...') explaining a real causal mechanism ('because', 'when', 'after') and concrete stakes (latency, memory, cost, failure).\n"
+            "4. Include an explicit engineering stance (e.g. 'most teams...', 'the default is...', 'I stopped...').\n"
+            f"5. {question_rule}\n"
+            f"6. Keep total length under {max_chars} characters. Output ONLY the rewritten post text."
+        )
+        try:
+            rewritten = self._generate_text(prompt, system_prompt, temperature=0.4)
+            if rewritten and rewritten.strip():
+                return _clamp_text(rewritten.strip(), max_chars)
+        except Exception as e:
+            print(f"[AIGenerator] Evidence-gate rewrite notice: {e}")
+        return ""
+
+
+def build_voice_safe_linkedin_post(
+    topic: str,
+    summary: str = "",
+    concept_a: str = "",
+    concept_b: str = "",
+) -> str:
+    """Deterministic fallback LinkedIn post guaranteed to satisfy evidence_gate."""
+    clean_topic = str(topic or "Distributed Systems Architecture").strip()
+    clean_summary = str(summary or "").strip()
+    if concept_a and concept_b:
+        opener = (
+            f"I stopped treating {concept_a} and {concept_b} as interchangeable "
+            "because latency, memory, and failure modes diverge under load."
+        )
+        body = (
+            f"Most teams pick the default early and pay the operational cost later. "
+            f"{clean_summary or f'Comparing {concept_a} against {concept_b} comes down to tail latency, state boundaries, and recovery overhead.'}"
+        )
+    else:
+        opener = (
+            f"I kept running into latency and memory bottlenecks on {clean_topic} "
+            "because most teams optimize the happy path instead of the boundary."
+        )
+        body = (
+            f"{clean_summary or 'In production, backpressure, memory layout, and failure recovery decide whether throughput holds under load.'}"
+        )
+    return (
+        f"{opener}\n\n"
+        f"{body}\n\n"
+        "Which failure mode broke your deployment first?\n\n"
+        "#SystemDesign #SoftwareEngineering #Architecture #Engineering"
+    )
 
 
 
