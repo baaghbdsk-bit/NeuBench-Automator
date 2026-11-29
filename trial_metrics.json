@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-11-29T09:02:10.993039+00:00",
+    "last_updated": "2026-11-29T10:02:01.083140+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3243,
-    "original_posts_attempted": 984,
+    "total_cycles_executed": 3249,
+    "original_posts_attempted": 986,
     "original_posts_succeeded": 321,
-    "replies_attempted": 547,
+    "replies_attempted": 549,
     "replies_succeeded": 47,
     "reposts_attempted": 126,
     "reposts_succeeded": 16,
-    "actions_skipped": 1871,
+    "actions_skipped": 1877,
     "failed_operations": 210,
-    "ai_generation_requests": 1518,
+    "ai_generation_requests": 1520,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-26T03:34:44.184636+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@timkellogg.me",
-      "content_preview": "Pathways assumed static dataflow graphs could express dynamic routing, but orchestrating that across TPU pods required d",
-      "reason": "",
-      "duration_s": 5.08
-    },
-    {
-      "timestamp": "2026-11-26T03:45:12.671112+00:00",
-      "action_type": "linkedin_peer_comment",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn Viral Engagement",
-      "content_preview": "LinkedIn session expired or requires login. LinkedIn browser session expired or requires login.",
-      "reason": "",
-      "duration_s": 19.07
-    },
-    {
-      "timestamp": "2026-11-26T04:02:23.730616+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Goodbye Claude, Hello Pi",
-      "content_preview": "",
-      "reason": "weak voice 5/10: {'pov': 2, 'stakes': 1, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
-      "duration_s": 3.14
-    },
-    {
-      "timestamp": "2026-11-26T04:02:23.747013+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/1)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-11-26T04:02:35.379939+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "What is a Logit? The Raw Brainwaves of Neural Networks",
-      "content_preview": "I used to compute cross-entropy on softmax outputs until catastrophic cancellation wrecked gradient stability on small f",
-      "reason": "",
-      "duration_s": 11.63
-    },
-    {
-      "timestamp": "2026-11-26T04:03:56.009860+00:00",
-      "action_type": "quote_tweet",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/deepseek_ai/status/2112476496283775135",
-      "content_preview": "Dropping an inference framework named DeepInfer right after v4.1 flash is peak open-source fan service for guys who own ",
-      "reason": "",
-      "duration_s": 80.11
-    },
     {
       "timestamp": "2026-11-26T05:02:00.293735+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
       "duration_s": 15.46
+    },
+    {
+      "timestamp": "2026-11-29T10:01:52.731302+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "The AI wrapper startup",
+      "content_preview": "",
+      "reason": "unsourced number: 3%",
+      "duration_s": 1.09
+    },
+    {
+      "timestamp": "2026-11-29T10:01:52.753259+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-11-29T10:01:52.760291+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-11-29T10:01:57.131676+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-11-29T10:01:57.138646+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.84
+    },
+    {
+      "timestamp": "2026-11-29T10:02:01.083113+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "What I run on my $10 USD OpenStick homelab",
+      "content_preview": "",
+      "reason": "unsourced number: 4 minutes",
+      "duration_s": 7.78
     }
   ]
 }
