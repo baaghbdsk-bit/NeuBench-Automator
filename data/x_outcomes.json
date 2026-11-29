@@ -220,6 +220,26 @@
       "replies": null,
       "reposts": null,
       "profile_visits": null
+    },
+    {
+      "posted_at": "2026-11-29T14:02:20.710474+00:00",
+      "title": "What I run on my $10 USD OpenStick homelab",
+      "text": "I run Qwen on a $10 OpenStick plugged into my router because routing webhooks locally tests hardware limits.\n\nIt drops packets under heavy load and hallucinates JSON, but it costs nothing to idle. The default is flawed until your home server drops a cron job.",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
+    },
+    {
+      "posted_at": "2026-11-29T14:02:51.306152+00:00",
+      "title": "Context window marketing",
+      "text": "I’ve watched 1M-token prompts spike TTFT and still hallucinate variable names because raw context degrades reasoning. Context window marketing is a tax on teams skipping evals. I stopped dumping codebases into prompts; retrieval wins.",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
     }
   ]
 }

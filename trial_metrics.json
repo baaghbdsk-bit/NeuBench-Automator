@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-11-29T13:34:59.095463+00:00",
+    "last_updated": "2026-11-29T14:02:51.306765+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3277,
-    "original_posts_attempted": 996,
-    "original_posts_succeeded": 321,
-    "replies_attempted": 556,
+    "total_cycles_executed": 3283,
+    "original_posts_attempted": 998,
+    "original_posts_succeeded": 323,
+    "replies_attempted": 558,
     "replies_succeeded": 47,
     "reposts_attempted": 127,
     "reposts_succeeded": 16,
-    "actions_skipped": 1903,
+    "actions_skipped": 1907,
     "failed_operations": 210,
-    "ai_generation_requests": 1533,
+    "ai_generation_requests": 1535,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-26T09:02:01.368085+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Context window marketing",
-      "content_preview": "",
-      "reason": "unsourced number: 42 seconds",
-      "duration_s": 0.96
-    },
-    {
-      "timestamp": "2026-11-26T09:02:01.387662+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/1)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-11-26T09:02:13.089678+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "A Mesh for Every Moment",
-      "content_preview": "",
-      "reason": "unsourced number: 80GB; weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
-      "duration_s": 11.64
-    },
-    {
-      "timestamp": "2026-11-26T09:02:17.728229+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-11-26T09:02:17.735182+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.96
-    },
-    {
-      "timestamp": "2026-11-26T09:02:19.698354+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Goodbye Claude, Hello Pi",
-      "content_preview": "",
-      "reason": "unsourced number: 40ms; unsourced number: 15%",
-      "duration_s": 5.93
-    },
     {
       "timestamp": "2026-11-26T10:14:38.811373+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "weak voice 7/10: {'pov': 2, 'stakes': 1, 'stance': 2, 'specificity': 0, 'clean_open': 2}",
       "duration_s": 157.36
+    },
+    {
+      "timestamp": "2026-11-29T14:02:20.701406+00:00",
+      "action_type": "original_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "What I run on my $10 USD OpenStick homelab",
+      "content_preview": "I run Qwen on a $10 OpenStick plugged into my router because routing webhooks locally tests hardware limits.\n\nIt drops p",
+      "reason": "",
+      "duration_s": 28.64
+    },
+    {
+      "timestamp": "2026-11-29T14:02:20.730719+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-11-29T14:02:20.739088+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-11-29T14:02:25.326607+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-11-29T14:02:25.334567+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.86
+    },
+    {
+      "timestamp": "2026-11-29T14:02:51.298769+00:00",
+      "action_type": "original_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Context window marketing",
+      "content_preview": "I’ve watched 1M-token prompts spike TTFT and still hallucinate variable names because raw context degrades reasoning. Co",
+      "reason": "",
+      "duration_s": 29.82
     }
   ]
 }
