@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-11-30T05:01:56.453820+00:00",
+    "last_updated": "2026-11-30T06:02:10.694846+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3380,
-    "original_posts_attempted": 1028,
+    "total_cycles_executed": 3386,
+    "original_posts_attempted": 1030,
     "original_posts_succeeded": 328,
-    "replies_attempted": 583,
+    "replies_attempted": 585,
     "replies_succeeded": 48,
     "reposts_attempted": 132,
     "reposts_succeeded": 17,
-    "actions_skipped": 1992,
+    "actions_skipped": 1997,
     "failed_operations": 210,
-    "ai_generation_requests": 1550,
+    "ai_generation_requests": 1551,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-27T01:02:39.196202+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Local LLMs on laptops",
-      "content_preview": "",
-      "reason": "unsourced number: 8B model",
-      "duration_s": 6.04
-    },
-    {
-      "timestamp": "2026-11-27T01:43:32.379221+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@quantum-news.bsky.social",
-      "content_preview": "Curious how their ansatz scales with state dimension given the classical shadow overhead. Are they seeing gradient vanis",
-      "reason": "",
-      "duration_s": 1.74
-    },
-    {
-      "timestamp": "2026-11-27T01:54:29.955864+00:00",
-      "action_type": "linkedin_peer_comment",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn Viral Engagement",
-      "content_preview": "LinkedIn session expired or requires login. LinkedIn browser session expired or requires login.",
-      "reason": "",
-      "duration_s": 22.1
-    },
-    {
-      "timestamp": "2026-11-27T02:01:55.114502+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Startup AI budgets",
-      "content_preview": "",
-      "reason": "unsourced number: 405B model; unsourced number: 7B; weak voice 6/10: {'pov': 2, 'stakes': 1, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
-      "duration_s": 1.01
-    },
-    {
-      "timestamp": "2026-11-27T02:01:55.154786+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/1)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-11-27T02:02:00.063881+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "AI made self-hosting fun again",
-      "content_preview": "I stopped writing brittle regex parsers for local automation scripts and started piping raw model outputs into jq. Memor",
-      "reason": "",
-      "duration_s": 4.9
-    },
     {
       "timestamp": "2026-11-27T02:02:04.821298+00:00",
       "action_type": "reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 4.46
+    },
+    {
+      "timestamp": "2026-11-30T06:01:59.801630+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-11-30T06:01:59.822221+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-11-30T06:02:06.147946+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+      "content_preview": "I removed shared vocabulary tokens from our multimodal decision loop and watched cross-modal attention drift drop by hal",
+      "reason": "",
+      "duration_s": 6.31
+    },
+    {
+      "timestamp": "2026-11-30T06:02:10.675134+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-11-30T06:02:10.684520+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.88
+    },
+    {
+      "timestamp": "2026-11-30T06:02:10.694827+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 3.89
     }
   ]
 }
