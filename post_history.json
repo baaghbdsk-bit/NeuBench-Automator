@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:I'm not a fan of Deno's security model (2024)",
     "Tools Need Not Speak in Text: Latent Context Compression for Agents",
     "li:Inside AI Coding CLI Architecture: Preventing Secret Leaks in Context-Gathering Pipelines",
     "bsky:Vector Embeddings: How AI Gives Words Secret Map Coordinates",
@@ -499,7 +498,8 @@
     "The AI wrapper startup",
     "Agent memory needs its OpenTelemetry moment",
     "Kirlian Photography: Building Your Own Equipment",
-    "bsky:Researchers make AI text generation up to 7.5x faster without changing output"
+    "bsky:Researchers make AI text generation up to 7.5x faster without changing output",
+    "bsky:What is a Logit? The Raw Scores Behind Probabilities"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1191,7 +1191,8 @@
         "post:36f2173e42bb0f75df3c410f360ad13f64b3ce822e42abbaa9deeac85732f950",
         "post:0baa669ac86ad64c2ba36c73d47372f10a5a0d146e5ec416a0e112907327d828",
         "post:7f9ea76a58119f18558c8eef6f29e7930b0cce9b23107da4df89e5e6706f3d2b",
-        "post:4c4e0201a99df469fa368af9f4af404adf71256bc517d6e4589aa8d3aa718e10"
+        "post:4c4e0201a99df469fa368af9f4af404adf71256bc517d6e4589aa8d3aa718e10",
+        "post:2d250d0882720e44432021a1116fe392a327adf78f08e78c3f4702c9bae0fbca"
       ],
       "pending": [
         {
