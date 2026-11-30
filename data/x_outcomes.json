@@ -260,6 +260,26 @@
       "replies": null,
       "reposts": null,
       "profile_visits": null
+    },
+    {
+      "posted_at": "2026-11-30T01:02:24.102833+00:00",
+      "title": "The AI wrapper startup",
+      "text": "I killed our 3-node proxy router yesterday because a generic system prompt wrapper added useless TTFT latency before hitting the DB.\n\nA thin API wrapper is a UI feature, not a moat. Most teams forget the data model is the only defensible part left.",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
+    },
+    {
+      "posted_at": "2026-11-30T01:03:01.320480+00:00",
+      "title": "Agent memory needs its OpenTelemetry moment",
+      "text": "I spent yesterday debugging an agent that hallucinated a 3-week-old database schema because its vector store was a write-only swamp.\n\nAgent memory needs its OpenTelemetry moment. If you can't trace why an agent retrieved a stale embedding, your state machine is just a fancy RNG.",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
     }
   ]
 }

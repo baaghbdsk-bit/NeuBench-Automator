@@ -1,7 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:What is a Vector Embedding?",
-    "li:What is a Bloom Filter? The Probabilistic Shortcut Demystified",
     "tcs share price",
     "li:How AI Remembers: Giving Silicon Brains a Journal",
     "bsky:I'm not a fan of Deno's security model (2024)",
@@ -499,7 +497,9 @@
     "What I run on my $10 USD OpenStick homelab",
     "Context window marketing",
     "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
-    "Startup AI budgets"
+    "Startup AI budgets",
+    "The AI wrapper startup",
+    "Agent memory needs its OpenTelemetry moment"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -835,7 +835,9 @@
     "c56b5de85d3517617770ff11b676ee985ab20d7426b21c42e8db2fd7bcdb5467",
     "38cc2e44eccf95a637ef46943c638a4cd7161a2c18854da1e0aed7d797c0935c",
     "d3570aa52822bc82a3206dad835ef86de5dccba52f89ce566e8f1d6523916971",
-    "6e171303a0d651d65070456acc790e25e124d363ae8b95a41d91fb91a3849d43"
+    "6e171303a0d651d65070456acc790e25e124d363ae8b95a41d91fb91a3849d43",
+    "df50d9ddc835b31da81ab29b36330beac1d609e1ad18ba418d58619fcd667d8d",
+    "269d49e539131dd4fde99b822b5bc1c26b545f974bd39adc7d5081575da1b73b"
   ],
   "pending_x_actions": [],
   "platform_history": {
