@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "tcs share price",
     "li:How AI Remembers: Giving Silicon Brains a Journal",
     "bsky:I'm not a fan of Deno's security model (2024)",
     "Tools Need Not Speak in Text: Latent Context Compression for Agents",
@@ -499,7 +498,8 @@
     "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
     "Startup AI budgets",
     "The AI wrapper startup",
-    "Agent memory needs its OpenTelemetry moment"
+    "Agent memory needs its OpenTelemetry moment",
+    "Kirlian Photography: Building Your Own Equipment"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -551,7 +551,8 @@
     "https://x.com/OpenAI/status/2125334383490105601",
     "https://x.com/JeffDean/status/2123793677860696070",
     "https://x.com/ylecun/status/2119184445987287449",
-    "https://x.com/sama/status/2125638790593274259"
+    "https://x.com/sama/status/2125638790593274259",
+    "https://x.com/AndrewYNg/status/2104660347730969087"
   ],
   "reposted_urls": [
     "https://x.com/ndtv/status/2113019999380193613",
@@ -837,7 +838,8 @@
     "d3570aa52822bc82a3206dad835ef86de5dccba52f89ce566e8f1d6523916971",
     "6e171303a0d651d65070456acc790e25e124d363ae8b95a41d91fb91a3849d43",
     "df50d9ddc835b31da81ab29b36330beac1d609e1ad18ba418d58619fcd667d8d",
-    "269d49e539131dd4fde99b822b5bc1c26b545f974bd39adc7d5081575da1b73b"
+    "269d49e539131dd4fde99b822b5bc1c26b545f974bd39adc7d5081575da1b73b",
+    "26bf797125de457f5f8193634a162a774e0e1a74e1679a701aa35ff46f7ed485"
   ],
   "pending_x_actions": [],
   "platform_history": {
