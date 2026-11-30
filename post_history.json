@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "li:Inside AI Coding CLI Architecture: Preventing Secret Leaks in Context-Gathering Pipelines",
     "bsky:Vector Embeddings: How AI Gives Words Secret Map Coordinates",
     "Signed but Steerable: Measuring and Closing the Text-Vector Integrity Gap in Offline Retrieval-Augmented Generation",
     "li:How AI Agent Memory Engines Work: Deconstructing State Tracing, Episodic Recall, and Working Memory",
@@ -499,7 +498,8 @@
     "Kirlian Photography: Building Your Own Equipment",
     "bsky:Researchers make AI text generation up to 7.5x faster without changing output",
     "bsky:What is a Logit? The Raw Scores Behind Probabilities",
-    "bsky:LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model"
+    "bsky:LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+    "bsky:FiatLux: Video Relighting with Lightgrams and Reciprocal Illumination Learning"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1193,7 +1193,8 @@
         "post:7f9ea76a58119f18558c8eef6f29e7930b0cce9b23107da4df89e5e6706f3d2b",
         "post:4c4e0201a99df469fa368af9f4af404adf71256bc517d6e4589aa8d3aa718e10",
         "post:2d250d0882720e44432021a1116fe392a327adf78f08e78c3f4702c9bae0fbca",
-        "post:4f75249c17e69440ba7782fd4c263a5e8e222c2c3d28f06ab9d65a1ae2b4825f"
+        "post:4f75249c17e69440ba7782fd4c263a5e8e222c2c3d28f06ab9d65a1ae2b4825f",
+        "post:77b36426967b30a607af0e1069f5fa4595acb1aa0710f1895cb4722dc7d9c3d5"
       ],
       "pending": [
         {
