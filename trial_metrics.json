@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-11-30T03:02:18.562158+00:00",
+    "last_updated": "2026-11-30T04:03:27.631286+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3370,
-    "original_posts_attempted": 1025,
+    "total_cycles_executed": 3374,
+    "original_posts_attempted": 1026,
     "original_posts_succeeded": 328,
     "replies_attempted": 581,
     "replies_succeeded": 48,
-    "reposts_attempted": 131,
-    "reposts_succeeded": 16,
-    "actions_skipped": 1985,
+    "reposts_attempted": 132,
+    "reposts_succeeded": 17,
+    "actions_skipped": 1987,
     "failed_operations": 210,
-    "ai_generation_requests": 1547,
+    "ai_generation_requests": 1549,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-27T00:02:06.581844+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "What I run on my $10 USD OpenStick homelab",
-      "content_preview": "",
-      "reason": "unsourced number: 1B; unsourced number: 2 tokens",
-      "duration_s": 6.77
-    },
-    {
-      "timestamp": "2026-11-27T00:02:36.830712+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Single-Database Rewards Are Hackable: Counterfactual Execution for Trustworthy Text-to-SQL RL",
-      "content_preview": "",
-      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 2, 'stance': 0, 'specificity': 2, 'clean_open': 0}",
-      "duration_s": 4.86
-    },
-    {
-      "timestamp": "2026-11-27T00:02:41.629866+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-11-27T00:02:41.637921+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 4.08
-    },
     {
       "timestamp": "2026-11-27T00:02:42.681216+00:00",
       "action_type": "original_post",
@@ -5018,6 +4978,46 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 5.38
+    },
+    {
+      "timestamp": "2026-11-30T04:02:30.793043+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-11-30T04:02:30.808122+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-11-30T04:02:35.702234+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "content_preview": "I benchmarked lossless acceleration on long-context decoding and found the memory overhead killed the wall-clock gains o",
+      "reason": "",
+      "duration_s": 4.89
+    },
+    {
+      "timestamp": "2026-11-30T04:03:27.631247+00:00",
+      "action_type": "quote_tweet",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "https://x.com/cursor_ai/status/2088249881718919393",
+      "content_preview": "Can't wait to debug orbital mechanics at 3 AM because my tab-autocomplete decided to hard-burn the Falcon 9 into the Ind",
+      "reason": "",
+      "duration_s": 51.39
     }
   ]
 }

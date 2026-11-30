@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "li:How AI Remembers: Giving Silicon Brains a Journal",
     "bsky:I'm not a fan of Deno's security model (2024)",
     "Tools Need Not Speak in Text: Latent Context Compression for Agents",
     "li:Inside AI Coding CLI Architecture: Preventing Secret Leaks in Context-Gathering Pipelines",
@@ -499,7 +498,8 @@
     "Startup AI budgets",
     "The AI wrapper startup",
     "Agent memory needs its OpenTelemetry moment",
-    "Kirlian Photography: Building Your Own Equipment"
+    "Kirlian Photography: Building Your Own Equipment",
+    "bsky:Researchers make AI text generation up to 7.5x faster without changing output"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -572,7 +572,8 @@
     "https://x.com/IndianTechGuide/status/2118916386969813109",
     "https://x.com/karpathy/status/2116957135661945283",
     "https://x.com/deepseek_ai/status/2112476496283775135",
-    "https://x.com/deepseek_ai/status/2111375640717033777"
+    "https://x.com/deepseek_ai/status/2111375640717033777",
+    "https://x.com/cursor_ai/status/2088249881718919393"
   ],
   "posted_tweet_hashes": [
     "11f42a9ddef263b8808ee39941519feb81f42c6eb9ac12f1324c64ef9bd72035",
@@ -1189,7 +1190,8 @@
         "post:f6c2a81df2a3664f1c9efb49e66dd6ae7e0755eae362354fd7224634d34ea6ba",
         "post:36f2173e42bb0f75df3c410f360ad13f64b3ce822e42abbaa9deeac85732f950",
         "post:0baa669ac86ad64c2ba36c73d47372f10a5a0d146e5ec416a0e112907327d828",
-        "post:7f9ea76a58119f18558c8eef6f29e7930b0cce9b23107da4df89e5e6706f3d2b"
+        "post:7f9ea76a58119f18558c8eef6f29e7930b0cce9b23107da4df89e5e6706f3d2b",
+        "post:4c4e0201a99df469fa368af9f4af404adf71256bc517d6e4589aa8d3aa718e10"
       ],
       "pending": [
         {
