@@ -250,6 +250,16 @@
       "replies": null,
       "reposts": null,
       "profile_visits": null
+    },
+    {
+      "posted_at": "2026-11-30T00:02:29.763918+00:00",
+      "title": "Startup AI budgets",
+      "text": "I watched a seed team burn $40k routing dropdowns through Opus because we defaulted to frontier models for simple UI toggles, destroying our runway. Fine-tuned open weights handle most router logic for pennies. I stopped over-provisioning inference.",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
     }
   ]
 }
