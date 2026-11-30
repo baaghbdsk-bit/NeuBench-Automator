@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-11-30T08:01:52.424418+00:00",
+    "last_updated": "2026-11-30T08:35:41.509530+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3404,
+    "total_cycles_executed": 3405,
     "original_posts_attempted": 1036,
     "original_posts_succeeded": 328,
     "replies_attempted": 590,
@@ -19,16 +19,6 @@
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-27T05:02:10.235848+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "What I run on my $10 USD OpenStick homelab",
-      "content_preview": "",
-      "reason": "unsourced number: 1.4 tokens; weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 5.49
-    },
     {
       "timestamp": "2026-11-27T06:01:57.727905+00:00",
       "action_type": "original_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 3.95
+    },
+    {
+      "timestamp": "2026-11-30T08:35:41.509509+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@bayesianboy.bsky.social",
+      "content_preview": "When surrogate models bypass invariant validation to minimize latency, we trade rigorous physical constraints for ungrou",
+      "reason": "",
+      "duration_s": 2.04
     }
   ]
 }
