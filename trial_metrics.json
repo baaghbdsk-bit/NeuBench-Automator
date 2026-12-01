@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-01T16:02:00.148840+00:00",
+    "last_updated": "2026-12-01T16:05:15.576610+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3602,
+    "total_cycles_executed": 3603,
     "original_posts_attempted": 1100,
     "original_posts_succeeded": 332,
     "replies_attempted": 645,
@@ -19,16 +19,6 @@
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-28T12:01:52.083011+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-11-28T12:01:52.089689+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 3.87
+    },
+    {
+      "timestamp": "2026-12-01T16:05:15.576585+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@trade2spike.bsky.social",
+      "content_preview": "We use Inspect for stateful agent assertions and LM Eval for frozen base weights, but the real friction is test suite dr",
+      "reason": "",
+      "duration_s": 2.1
     }
   ]
 }
