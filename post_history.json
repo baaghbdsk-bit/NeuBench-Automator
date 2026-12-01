@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "StepX-OPD: Rethinking Multi-Teacher On-Policy Distillation in Diffusion Models",
     "li:Goodbye Claude, Hello Pi",
     "bsky:PagedAttention Demystified: Virtual Memory for LLM KV Cache",
     "barca",
@@ -499,7 +498,8 @@
     "oneplus coloros 17 update schedule",
     "tata motors share price",
     "hindalco share price",
-    "bosch share price"
+    "bosch share price",
+    "bsky:Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1200,7 +1200,8 @@
         "post:4c4e0201a99df469fa368af9f4af404adf71256bc517d6e4589aa8d3aa718e10",
         "post:2d250d0882720e44432021a1116fe392a327adf78f08e78c3f4702c9bae0fbca",
         "post:4f75249c17e69440ba7782fd4c263a5e8e222c2c3d28f06ab9d65a1ae2b4825f",
-        "post:77b36426967b30a607af0e1069f5fa4595acb1aa0710f1895cb4722dc7d9c3d5"
+        "post:77b36426967b30a607af0e1069f5fa4595acb1aa0710f1895cb4722dc7d9c3d5",
+        "post:d0939ec122b248f0c542d8d505a74c12bcb51d37663bec0cef92c39adfd55ee7"
       ],
       "pending": [
         {
