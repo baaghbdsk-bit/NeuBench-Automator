@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-11-30T23:02:14.540522+00:00",
+    "last_updated": "2026-12-01T00:03:04.413743+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3495,
-    "original_posts_attempted": 1065,
-    "original_posts_succeeded": 328,
-    "replies_attempted": 616,
+    "total_cycles_executed": 3501,
+    "original_posts_attempted": 1067,
+    "original_posts_succeeded": 330,
+    "replies_attempted": 617,
     "replies_succeeded": 49,
-    "reposts_attempted": 136,
+    "reposts_attempted": 137,
     "reposts_succeeded": 17,
-    "actions_skipped": 2103,
+    "actions_skipped": 2107,
     "failed_operations": 210,
-    "ai_generation_requests": 1553,
+    "ai_generation_requests": 1556,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-27T20:02:02.574840+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 4.83
-    },
-    {
-      "timestamp": "2026-11-27T20:02:03.561000+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "What I run on my $10 USD OpenStick homelab",
-      "content_preview": "",
-      "reason": "unsourced number: 3B model; unsourced number: 14 seconds; weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 5.82
-    },
-    {
-      "timestamp": "2026-11-27T20:54:36.182009+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Context window marketing",
-      "content_preview": "",
-      "reason": "unsourced number: 42 seconds; weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 0.98
-    },
-    {
-      "timestamp": "2026-11-27T20:54:36.205844+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (2/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-11-27T20:54:36.214364+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-11-27T20:54:41.075791+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
     {
       "timestamp": "2026-11-27T20:54:41.085137+00:00",
       "action_type": "quote_tweet",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 5.25
+    },
+    {
+      "timestamp": "2026-12-01T00:02:33.858561+00:00",
+      "action_type": "original_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "oneplus coloros 17 update schedule",
+      "content_preview": "I analyzed the ColorOS 17 rollout schedule because prolonged vendor update cycles force unnecessary kernel bloat onto ex",
+      "reason": "",
+      "duration_s": 23.47
+    },
+    {
+      "timestamp": "2026-12-01T00:02:33.878225+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-01T00:02:38.933252+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Cryptanalytic result from Anthropic: paper title leaked",
+      "content_preview": "",
+      "reason": "weak voice 4/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
+      "duration_s": 5.05
+    },
+    {
+      "timestamp": "2026-12-01T00:02:43.108450+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-01T00:02:43.113866+00:00",
+      "action_type": "quote_tweet",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unquoted trending tweet found",
+      "duration_s": 3.67
+    },
+    {
+      "timestamp": "2026-12-01T00:03:04.407753+00:00",
+      "action_type": "original_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "tata motors share price",
+      "content_preview": "I automated a trading script on a Tata Motors news spike at 9 AM and lost three hours of sleep debugging timezone mismat",
+      "reason": "",
+      "duration_s": 24.97
     }
   ]
 }
