@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-01T20:02:02.306889+00:00",
+    "last_updated": "2026-12-01T21:03:00.703771+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3627,
-    "original_posts_attempted": 1108,
+    "total_cycles_executed": 3631,
+    "original_posts_attempted": 1109,
     "original_posts_succeeded": 332,
-    "replies_attempted": 652,
-    "replies_succeeded": 50,
+    "replies_attempted": 653,
+    "replies_succeeded": 51,
     "reposts_attempted": 142,
     "reposts_succeeded": 17,
-    "actions_skipped": 2224,
+    "actions_skipped": 2227,
     "failed_operations": 210,
-    "ai_generation_requests": 1571,
+    "ai_generation_requests": 1572,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-28T17:02:36.180256+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "What I run on my $10 USD OpenStick homelab",
-      "content_preview": "",
-      "reason": "unsourced number: 8B; unsourced number: 0.8 tokens; weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 0.93
-    },
-    {
-      "timestamp": "2026-11-28T17:02:36.196164+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-11-28T17:02:36.202244+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-11-28T17:03:20.907202+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/ylecun/status/2119184445987287449",
-      "content_preview": "Bro is treating Twitter like Timehop while the rest of us are trying to figure out why Llama 4 still hallucinates on bas",
-      "reason": "",
-      "duration_s": 44.17
-    },
     {
       "timestamp": "2026-11-28T17:32:33.682697+00:00",
       "action_type": "bluesky_reply",
@@ -5018,6 +4978,46 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 4.68
+    },
+    {
+      "timestamp": "2026-12-01T21:02:17.940799+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-01T21:02:17.955398+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-01T21:02:17.960996+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-01T21:03:00.703735+00:00",
+      "action_type": "reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "https://x.com/karpathy/status/2125779541952246039",
+      "content_preview": "Bro paid thousands in API compute just to watch Georgia get nerfed by a NOAA hurricane update.",
+      "reason": "",
+      "duration_s": 42.24
     }
   ]
 }
