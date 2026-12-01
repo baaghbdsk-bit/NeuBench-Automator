@@ -254,6 +254,11 @@
       "timestamp": "2026-12-01T12:02:05.650848+00:00",
       "followers": null,
       "note": "follower count not found in profile page"
+    },
+    {
+      "timestamp": "2026-12-01T13:02:04.975560+00:00",
+      "followers": null,
+      "note": "follower count not found in profile page"
     }
   ]
 }
