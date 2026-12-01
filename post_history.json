@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "barca",
     "li:What I run on my $10 USD OpenStick homelab",
     "bsky:How I Fight AI Brain Fry",
     "Middle-class investment paranoia",
@@ -499,7 +498,8 @@
     "bosch share price",
     "bsky:Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
     "bsky:Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-    "bsky:What is a Logit? The Raw Scoring Engine Behind Neural Networks"
+    "bsky:What is a Logit? The Raw Scoring Engine Behind Neural Networks",
+    "bsky:What is KV Caching? The LLM Memory Trick That Stops AI from Re-Reading a Book Every Word"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1203,7 +1203,8 @@
         "post:77b36426967b30a607af0e1069f5fa4595acb1aa0710f1895cb4722dc7d9c3d5",
         "post:d0939ec122b248f0c542d8d505a74c12bcb51d37663bec0cef92c39adfd55ee7",
         "post:094e14dc2b576494b253a5b30c83eee3357872dc52627373b0b8cccaae8d9de7",
-        "post:35ea6e9b58f7874f36951679e6d83a285fdf19dab729053e0da9a93afe2ff0b7"
+        "post:35ea6e9b58f7874f36951679e6d83a285fdf19dab729053e0da9a93afe2ff0b7",
+        "post:a04ed9b91b26d9335affce14ac3d253c1ece128cc00642039a3bfe0d88dc17b3"
       ],
       "pending": [
         {

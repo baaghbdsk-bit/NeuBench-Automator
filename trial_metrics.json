@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-01T08:02:06.299949+00:00",
+    "last_updated": "2026-12-01T09:02:09.394347+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3554,
-    "original_posts_attempted": 1084,
+    "total_cycles_executed": 3560,
+    "original_posts_attempted": 1086,
     "original_posts_succeeded": 332,
-    "replies_attempted": 631,
+    "replies_attempted": 633,
     "replies_succeeded": 50,
     "reposts_attempted": 139,
     "reposts_succeeded": 17,
-    "actions_skipped": 2153,
+    "actions_skipped": 2158,
     "failed_operations": 210,
-    "ai_generation_requests": 1570,
+    "ai_generation_requests": 1571,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-28T05:01:53.343840+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-11-28T05:01:57.762997+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "content_preview": "I tested a deep cross-attention layer and found it shifts the bottleneck entirely from compute to memory bandwidth durin",
-      "reason": "",
-      "duration_s": 4.41
-    },
-    {
-      "timestamp": "2026-11-28T05:02:02.481334+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-11-28T05:02:02.489747+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 4.01
-    },
-    {
-      "timestamp": "2026-11-28T05:02:03.182212+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Benchmark scores vs real latency",
-      "content_preview": "",
-      "reason": "unsourced number: 400ms",
-      "duration_s": 4.7
-    },
-    {
-      "timestamp": "2026-11-28T06:02:00.976970+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Benchmark scores vs real latency",
-      "content_preview": "",
-      "reason": "unsourced number: 400ms",
-      "duration_s": 6.16
-    },
     {
       "timestamp": "2026-11-28T06:02:01.000842+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 3.98
+    },
+    {
+      "timestamp": "2026-12-01T09:01:58.325000+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-01T09:01:58.347245+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-01T09:02:03.030458+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "What is KV Caching? The LLM Memory Trick That Stops AI from Re-Reading a Book Every Word",
+      "content_preview": "I used to think memory bloat was the main KV cache bottleneck until unsloth's grouped-query attention profiling showed m",
+      "reason": "",
+      "duration_s": 4.68
+    },
+    {
+      "timestamp": "2026-12-01T09:02:09.377655+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-01T09:02:09.385629+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 5.57
+    },
+    {
+      "timestamp": "2026-12-01T09:02:09.394327+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 5.58
     }
   ]
 }
