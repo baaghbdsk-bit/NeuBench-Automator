@@ -1,74 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-01T02:03:28.494751+00:00",
+    "last_updated": "2026-12-01T03:03:04.694256+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3518,
-    "original_posts_attempted": 1072,
+    "total_cycles_executed": 3523,
+    "original_posts_attempted": 1074,
     "original_posts_succeeded": 332,
-    "replies_attempted": 622,
+    "replies_attempted": 623,
     "replies_succeeded": 50,
     "reposts_attempted": 137,
     "reposts_succeeded": 17,
-    "actions_skipped": 2120,
+    "actions_skipped": 2125,
     "failed_operations": 210,
-    "ai_generation_requests": 1563,
+    "ai_generation_requests": 1565,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-27T23:01:57.882857+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-11-27T23:01:57.889689+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.91
-    },
-    {
-      "timestamp": "2026-11-27T23:01:58.880545+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Benchmark scores vs real latency",
-      "content_preview": "",
-      "reason": "unsourced number: 4.2 seconds",
-      "duration_s": 4.9
-    },
-    {
-      "timestamp": "2026-11-27T23:27:22.420225+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "petertl.bsky.social",
-      "content_preview": "",
-      "reason": "unsourced number: 70B",
-      "duration_s": 1.97
-    },
-    {
-      "timestamp": "2026-11-27T23:41:22.908890+00:00",
-      "action_type": "linkedin_peer_comment",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn Viral Engagement",
-      "content_preview": "LinkedIn session expired or requires login. LinkedIn browser session expired or requires login.",
-      "reason": "",
-      "duration_s": 13.19
-    },
     {
       "timestamp": "2026-11-28T00:01:57.343942+00:00",
       "action_type": "original_post",
@@ -5018,6 +4968,56 @@
       "content_preview": "Nothing says 'we built a god' quite like needing a hall monitor to stop it from eating the math department.",
       "reason": "",
       "duration_s": 48.26
+    },
+    {
+      "timestamp": "2026-12-01T03:02:30.052939+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-01T03:02:30.067931+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-01T03:02:35.510835+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "CrowdGPT – A Collaboratively Trained AI",
+      "content_preview": "",
+      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 2, 'specificity': 0, 'clean_open': 2}",
+      "duration_s": 5.44
+    },
+    {
+      "timestamp": "2026-12-01T03:03:04.686816+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "huggingface",
+      "content_preview": "",
+      "reason": "unsourced number: 3 time",
+      "duration_s": 28.64
+    },
+    {
+      "timestamp": "2026-12-01T03:03:04.694238+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 28.65
     }
   ]
 }
