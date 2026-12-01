@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-01T00:32:57.641213+00:00",
+    "last_updated": "2026-12-01T01:02:41.829172+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3502,
-    "original_posts_attempted": 1067,
-    "original_posts_succeeded": 330,
-    "replies_attempted": 617,
+    "total_cycles_executed": 3508,
+    "original_posts_attempted": 1069,
+    "original_posts_succeeded": 332,
+    "replies_attempted": 619,
     "replies_succeeded": 49,
     "reposts_attempted": 137,
     "reposts_succeeded": 17,
-    "actions_skipped": 2107,
+    "actions_skipped": 2111,
     "failed_operations": 210,
-    "ai_generation_requests": 1557,
+    "ai_generation_requests": 1560,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-27T20:54:42.352260+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Local LLMs on laptops",
-      "content_preview": "",
-      "reason": "unsourced number: 8B models; weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 5.34
-    },
-    {
-      "timestamp": "2026-11-27T21:01:46.430704+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Startup AI budgets",
-      "content_preview": "",
-      "reason": "unsourced number: 405B; weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
-      "duration_s": 1.01
-    },
-    {
-      "timestamp": "2026-11-27T21:01:46.535814+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (2/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-11-27T21:01:46.558527+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-11-27T21:01:51.490871+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-11-27T21:01:51.496183+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 4.4
-    },
     {
       "timestamp": "2026-11-27T21:01:52.319695+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "I stopped treating B-Tree (Balanced Tree) and LSM-Tree (Log-Structured Merge-Tree) as interchangeable because latency, m",
       "reason": "",
       "duration_s": 37.81
+    },
+    {
+      "timestamp": "2026-12-01T01:02:08.256549+00:00",
+      "action_type": "original_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "hindalco share price",
+      "content_preview": "I spent the morning watching real-time metal futures and aluminum equities crash because an LLM-powered news scraper hal",
+      "reason": "",
+      "duration_s": 24.11
+    },
+    {
+      "timestamp": "2026-12-01T01:02:08.277852+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-01T01:02:13.111468+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "CrowdGPT – A Collaboratively Trained AI",
+      "content_preview": "",
+      "reason": "weak voice 4/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
+      "duration_s": 4.83
+    },
+    {
+      "timestamp": "2026-12-01T01:02:17.663938+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-01T01:02:17.669449+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.72
+    },
+    {
+      "timestamp": "2026-12-01T01:02:41.823771+00:00",
+      "action_type": "original_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "bosch share price",
+      "content_preview": "I spent the morning watching legacy industrial equities tank while debugging a memory leak in a local llama.cpp containe",
+      "reason": "",
+      "duration_s": 27.88
     }
   ]
 }

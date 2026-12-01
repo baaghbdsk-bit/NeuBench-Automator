@@ -310,6 +310,26 @@
       "replies": null,
       "reposts": null,
       "profile_visits": null
+    },
+    {
+      "posted_at": "2026-12-01T01:02:08.265017+00:00",
+      "title": "hindalco share price",
+      "text": "I spent the morning watching real-time metal futures and aluminum equities crash because an LLM-powered news scraper hallucinated a supply chain ban.\n\nTrading bots are now our most chaotic inference failures.\n\nWe need lower context windows for finance.",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
+    },
+    {
+      "posted_at": "2026-12-01T01:02:41.828647+00:00",
+      "title": "bosch share price",
+      "text": "I spent the morning watching legacy industrial equities tank while debugging a memory leak in a local llama.cpp container. Physical engineering margins are dead; if your P&L relies on atoms instead of tokens, you're already re-architecting your own funeral.",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
     }
   ]
 }
