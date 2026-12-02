@@ -1,8 +1,5 @@
 {
   "posted_tweets": [
-    "li:What I run on my $10 USD OpenStick homelab",
-    "bsky:How I Fight AI Brain Fry",
-    "Middle-class investment paranoia",
     "li:The Shortcut vs. The Librarian: Static Prompting vs. Dynamic RAG",
     "bsky:What is KV Cache in Large Language Models?",
     "south carolina vs unc",
@@ -499,7 +496,10 @@
     "bsky:Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
     "bsky:Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
     "bsky:What is a Logit? The Raw Scoring Engine Behind Neural Networks",
-    "bsky:What is KV Caching? The LLM Memory Trick That Stops AI from Re-Reading a Book Every Word"
+    "bsky:What is KV Caching? The LLM Memory Trick That Stops AI from Re-Reading a Book Every Word",
+    "sbi share price",
+    "bsky:What is a KV Cache in Large Language Models?",
+    "tcs share price"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -849,7 +849,9 @@
     "29b9f3a3d6462269cbb985b63f62ad2c2b549729f23287464867fb0831c79ebe",
     "ecf593c6d7285de76b58fc9d0d53729b98b072262080f0a71c0b2b2549058f74",
     "c7790fdba3bb2d942608b6d36d3ca5837c72bf6e4259eaae5d1d03862447e526",
-    "506fd20e525c4996718d6e3e169e649f0ab3dde5a84c44fd3c0f9baadd636d9b"
+    "506fd20e525c4996718d6e3e169e649f0ab3dde5a84c44fd3c0f9baadd636d9b",
+    "734399e15359bfca956435537dd8cc13e4077b0cc050f71566a781e2b3cbe3ff",
+    "11d8cdaa5a948c98f100ec512e76dde1615399bedf6fb6a0ec324e59a7f8383f"
   ],
   "pending_x_actions": [],
   "platform_history": {
@@ -1207,7 +1209,8 @@
         "post:d0939ec122b248f0c542d8d505a74c12bcb51d37663bec0cef92c39adfd55ee7",
         "post:094e14dc2b576494b253a5b30c83eee3357872dc52627373b0b8cccaae8d9de7",
         "post:35ea6e9b58f7874f36951679e6d83a285fdf19dab729053e0da9a93afe2ff0b7",
-        "post:a04ed9b91b26d9335affce14ac3d253c1ece128cc00642039a3bfe0d88dc17b3"
+        "post:a04ed9b91b26d9335affce14ac3d253c1ece128cc00642039a3bfe0d88dc17b3",
+        "post:5dbc1794a3ec11c27064055ccf1bc283332dd2de3569ca8ffe299184edd21886"
       ],
       "pending": [
         {

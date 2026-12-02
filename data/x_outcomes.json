@@ -330,6 +330,26 @@
       "replies": null,
       "reposts": null,
       "profile_visits": null
+    },
+    {
+      "posted_at": "2026-12-02T01:17:18.107370+00:00",
+      "title": "sbi share price",
+      "text": "I wasted hours debugging a scraping agent tracking SBI share price when a sudden DOM layout shift on Google Finance caused a false panic loop. The default is to keep humans in the loop.",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
+    },
+    {
+      "posted_at": "2026-12-02T01:18:21.143065+00:00",
+      "title": "tcs share price",
+      "text": "I spent the morning watching traders panic-sell TCS while my automated pipeline choked on a 429 rate limit because half the Indian tech sector is suddenly writing custom scrapers.\n\nManual trading bots are just vibe-based LLM agents now, and they're leaking capital faster than an ",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
     }
   ]
 }
