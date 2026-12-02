@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:Goldman Sachs is pulling Claude Code from its bankers and traders",
     "star wars ahsoka season 2",
     "li:Agent Memory & Observability: Why AI Agents Need Their Own OpenTelemetry",
     "bsky:Demystifying MVCC: How Databases Read and Write Simultaneously Without Locking",
@@ -499,7 +498,8 @@
     "Tools Need Not Speak in Text: Latent Context Compression for Agents",
     "Signed but Steerable: Measuring and Closing the Text-Vector Integrity Gap in Offline Retrieval-Augmented Generation",
     "bsky:Amazon Ergo: A fast, cost-effective open-weights model",
-    "bsky:Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training"
+    "bsky:Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
+    "bsky:OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1214,7 +1214,8 @@
         "post:a04ed9b91b26d9335affce14ac3d253c1ece128cc00642039a3bfe0d88dc17b3",
         "post:5dbc1794a3ec11c27064055ccf1bc283332dd2de3569ca8ffe299184edd21886",
         "post:8aca246008aa59eb7238e2295d282ffe489c317dbd3e8af7c330b63d7d0c5def",
-        "post:daadf51134c8e3f0e15413b00855eed9efcf46ee346c8a1db5079ac82aae1116"
+        "post:daadf51134c8e3f0e15413b00855eed9efcf46ee346c8a1db5079ac82aae1116",
+        "post:fcc6ff81c7df1906912cac28726252011bd4b1bf215bdfe15602a8eea3eb3d9c"
       ],
       "pending": [
         {
