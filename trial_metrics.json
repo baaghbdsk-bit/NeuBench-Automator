@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-02T05:01:55.402441+00:00",
+    "last_updated": "2026-12-02T06:02:11.814542+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3681,
-    "original_posts_attempted": 1125,
+    "total_cycles_executed": 3687,
+    "original_posts_attempted": 1127,
     "original_posts_succeeded": 336,
-    "replies_attempted": 666,
+    "replies_attempted": 668,
     "replies_succeeded": 52,
     "reposts_attempted": 144,
     "reposts_succeeded": 18,
-    "actions_skipped": 2268,
+    "actions_skipped": 2274,
     "failed_operations": 210,
-    "ai_generation_requests": 1587,
+    "ai_generation_requests": 1588,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-29T01:01:45.482061+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "The AI wrapper startup",
-      "content_preview": "",
-      "reason": "weak voice 4/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
-      "duration_s": 0.86
-    },
-    {
-      "timestamp": "2026-11-29T01:01:45.500272+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-11-29T01:01:50.747425+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "content_preview": "I watched task framing shift agentic tool loops from deterministic file reads to endless search heuristics.\n\nThe consequ",
-      "reason": "",
-      "duration_s": 5.24
-    },
-    {
-      "timestamp": "2026-11-29T01:01:55.167129+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-11-29T01:01:55.174077+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.87
-    },
-    {
-      "timestamp": "2026-11-29T01:01:55.925316+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Context window marketing",
-      "content_preview": "",
-      "reason": "unsourced number: 48 seconds",
-      "duration_s": 4.62
-    },
     {
       "timestamp": "2026-11-29T02:01:54.952038+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 4.23
+    },
+    {
+      "timestamp": "2026-12-02T06:02:02.120226+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-02T06:02:02.151818+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.02
+    },
+    {
+      "timestamp": "2026-12-02T06:02:06.860356+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+      "content_preview": "",
+      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
+      "duration_s": 4.7
+    },
+    {
+      "timestamp": "2026-12-02T06:02:11.796700+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-02T06:02:11.805993+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 4.19
+    },
+    {
+      "timestamp": "2026-12-02T06:02:11.814527+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 4.2
     }
   ]
 }
