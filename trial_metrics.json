@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-02T22:01:57.637615+00:00",
+    "last_updated": "2026-12-02T23:02:03.590812+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3781,
-    "original_posts_attempted": 1158,
+    "total_cycles_executed": 3787,
+    "original_posts_attempted": 1160,
     "original_posts_succeeded": 336,
-    "replies_attempted": 693,
+    "replies_attempted": 695,
     "replies_succeeded": 52,
     "reposts_attempted": 148,
     "reposts_succeeded": 19,
-    "actions_skipped": 2365,
+    "actions_skipped": 2371,
     "failed_operations": 210,
     "ai_generation_requests": 1593,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-29T14:02:25.334567+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.86
-    },
-    {
-      "timestamp": "2026-11-29T14:02:51.298769+00:00",
-      "action_type": "original_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "Context window marketing",
-      "content_preview": "I’ve watched 1M-token prompts spike TTFT and still hallucinate variable names because raw context degrades reasoning. Co",
-      "reason": "",
-      "duration_s": 29.82
-    },
-    {
-      "timestamp": "2026-11-29T15:02:20.343698+00:00",
-      "action_type": "original_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
-      "content_preview": "I watched an agent dump plaintext API keys into 1,122 public repos because humans got tired of hitting Y. We keep buildi",
-      "reason": "",
-      "duration_s": 24.36
-    },
-    {
-      "timestamp": "2026-11-29T15:02:20.371998+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-11-29T15:02:20.379555+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-11-29T15:02:24.729101+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
     {
       "timestamp": "2026-11-29T15:02:24.848125+00:00",
       "action_type": "reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 3.99
+    },
+    {
+      "timestamp": "2026-12-02T23:01:58.683974+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-02T23:01:58.706838+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-02T23:01:58.715328+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-02T23:02:03.574074+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-02T23:02:03.582272+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 4.09
+    },
+    {
+      "timestamp": "2026-12-02T23:02:03.590796+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 4.09
     }
   ]
 }
