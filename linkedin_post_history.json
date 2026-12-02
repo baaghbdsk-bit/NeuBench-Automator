@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-01T00:32:57.630380+00:00",
+  "last_success_at": "2026-12-02T09:40:31.920850+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1312,6 +1312,16 @@
       "posted_at": "2026-12-01T00:32:57.630380+00:00",
       "post_urn": "urn:li:share:7533327242014187520",
       "visual_format": "text_only"
+    },
+    {
+      "topic_key": "title:179aa87687e14546e9714d2638420c86",
+      "title": "GPUDirect RDMA vs.传统主机代理内存复制：分布式大规模AI训练的致命瓶颈",
+      "url": "",
+      "content_hash": "839b4d86e1a2c79635ef6bb8c5e4a82f",
+      "status": "success",
+      "posted_at": "2026-12-02T09:40:31.920850+00:00",
+      "post_urn": "urn:li:share:7533827429593862144",
+      "visual_format": "animated_flow_gif"
     }
   ],
   "posted_titles": [
@@ -1445,6 +1455,7 @@
     "li:Continuous Paging for GPU Memory: Unpacking vLLM's PagedAttention Architecture",
     "li:CPU vs GPU: The Brain vs. The Mega-Artist",
     "li:DPX vs FlashAttention: Algorithmic Memory Bandwidth Mitigation in LLM Inference",
-    "li:B-Tree vs. LSM-Tree: The Storage Engine Showdown for High-Throughput Backends"
+    "li:B-Tree vs. LSM-Tree: The Storage Engine Showdown for High-Throughput Backends",
+    "li:GPUDirect RDMA vs.传统主机代理内存复制：分布式大规模AI训练的致命瓶颈"
   ]
 }

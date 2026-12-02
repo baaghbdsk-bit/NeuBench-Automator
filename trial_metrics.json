@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-02T09:13:09.791984+00:00",
+    "last_updated": "2026-12-02T09:40:31.929923+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3704,
+    "total_cycles_executed": 3705,
     "original_posts_attempted": 1133,
     "original_posts_succeeded": 336,
     "replies_attempted": 672,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 18,
     "actions_skipped": 2290,
     "failed_operations": 210,
-    "ai_generation_requests": 1590,
+    "ai_generation_requests": 1591,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-29T04:03:05.224553+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "What I run on my $10 USD OpenStick homelab",
-      "content_preview": "",
-      "reason": "unsourced number: 8B; unsourced number: 45 seconds; weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 5.5
-    },
     {
       "timestamp": "2026-11-29T05:01:51.945080+00:00",
       "action_type": "original_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 44.13
+    },
+    {
+      "timestamp": "2026-12-02T09:40:31.929902+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "I watched our distributed training run stall at scale because we routed tensor parallel gradients through the host CPU, ",
+      "reason": "",
+      "duration_s": 81.53
     }
   ]
 }

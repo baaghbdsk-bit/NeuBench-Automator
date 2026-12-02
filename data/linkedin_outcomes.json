@@ -143,6 +143,19 @@
       "saves": null,
       "profile_views": null,
       "follower_delta": null
+    },
+    {
+      "posted_at": "2026-12-02T09:40:31.920850+00:00",
+      "title": "GPUDirect RDMA vs.传统主机代理内存复制：分布式大规模AI训练的致命瓶颈",
+      "post_urn": "urn:li:share:7533827429593862144",
+      "visual_format": "animated_flow_gif",
+      "measure_due_at": "2026-12-04T09:40:31.920850+00:00",
+      "impressions": null,
+      "reactions": null,
+      "comments": null,
+      "saves": null,
+      "profile_views": null,
+      "follower_delta": null
     }
   ]
 }
