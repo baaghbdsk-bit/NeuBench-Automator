@@ -350,6 +350,26 @@
       "replies": null,
       "reposts": null,
       "profile_visits": null
+    },
+    {
+      "posted_at": "2026-12-02T01:43:34.670517+00:00",
+      "title": "Tools Need Not Speak in Text: Latent Context Compression for Agents",
+      "text": "I've watched multi-step agents inflate execution costs because they re-read massive JSON blobs from database tools. Most teams ignore this, but passing raw text into context is unsustainable until we adopt compressed latent states.",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
+    },
+    {
+      "posted_at": "2026-12-02T01:44:09.686490+00:00",
+      "title": "Signed but Steerable: Measuring and Closing the Text-Vector Integrity Gap in Offline Retrieval-Augmented Generation",
+      "text": "I spent yesterday debugging an offline RAG edge sync where a signed knowledge pack quietly swapped vector semantics while keeping the hash valid. Cryptographic signatures prove authorship, not that your embedding model actually generated those coordinates. Recomputing vectors on ",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
     }
   ]
 }

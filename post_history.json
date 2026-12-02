@@ -1,7 +1,5 @@
 {
   "posted_tweets": [
-    "li:The Shortcut vs. The Librarian: Static Prompting vs. Dynamic RAG",
-    "bsky:What is KV Cache in Large Language Models?",
     "south carolina vs unc",
     "li:Agentic Memory Stores vs. Traditional RAG: The Architecture of AI Recall",
     "bsky:Goldman Sachs is pulling Claude Code from its bankers and traders",
@@ -499,7 +497,9 @@
     "bsky:What is KV Caching? The LLM Memory Trick That Stops AI from Re-Reading a Book Every Word",
     "sbi share price",
     "bsky:What is a KV Cache in Large Language Models?",
-    "tcs share price"
+    "tcs share price",
+    "Tools Need Not Speak in Text: Latent Context Compression for Agents",
+    "Signed but Steerable: Measuring and Closing the Text-Vector Integrity Gap in Offline Retrieval-Augmented Generation"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -851,7 +851,9 @@
     "c7790fdba3bb2d942608b6d36d3ca5837c72bf6e4259eaae5d1d03862447e526",
     "506fd20e525c4996718d6e3e169e649f0ab3dde5a84c44fd3c0f9baadd636d9b",
     "734399e15359bfca956435537dd8cc13e4077b0cc050f71566a781e2b3cbe3ff",
-    "11d8cdaa5a948c98f100ec512e76dde1615399bedf6fb6a0ec324e59a7f8383f"
+    "11d8cdaa5a948c98f100ec512e76dde1615399bedf6fb6a0ec324e59a7f8383f",
+    "c21d42d609e062b93a754de27232082aa475292b28b01f1f305e72efe6f73a90",
+    "74a743b39582c168028eef5a8bf0a7bbe22f6b8888fb4131a6fcd06a75bdc251"
   ],
   "pending_x_actions": [],
   "platform_history": {
