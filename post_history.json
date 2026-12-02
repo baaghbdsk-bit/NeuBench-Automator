@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "south carolina vs unc",
     "li:Agentic Memory Stores vs. Traditional RAG: The Architecture of AI Recall",
     "bsky:Goldman Sachs is pulling Claude Code from its bankers and traders",
     "star wars ahsoka season 2",
@@ -499,7 +498,8 @@
     "bsky:What is a KV Cache in Large Language Models?",
     "tcs share price",
     "Tools Need Not Speak in Text: Latent Context Compression for Agents",
-    "Signed but Steerable: Measuring and Closing the Text-Vector Integrity Gap in Offline Retrieval-Augmented Generation"
+    "Signed but Steerable: Measuring and Closing the Text-Vector Integrity Gap in Offline Retrieval-Augmented Generation",
+    "bsky:Amazon Ergo: A fast, cost-effective open-weights model"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1212,7 +1212,8 @@
         "post:094e14dc2b576494b253a5b30c83eee3357872dc52627373b0b8cccaae8d9de7",
         "post:35ea6e9b58f7874f36951679e6d83a285fdf19dab729053e0da9a93afe2ff0b7",
         "post:a04ed9b91b26d9335affce14ac3d253c1ece128cc00642039a3bfe0d88dc17b3",
-        "post:5dbc1794a3ec11c27064055ccf1bc283332dd2de3569ca8ffe299184edd21886"
+        "post:5dbc1794a3ec11c27064055ccf1bc283332dd2de3569ca8ffe299184edd21886",
+        "post:8aca246008aa59eb7238e2295d282ffe489c317dbd3e8af7c330b63d7d0c5def"
       ],
       "pending": [
         {
