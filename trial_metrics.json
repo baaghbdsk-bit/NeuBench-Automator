@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-02T03:02:06.819306+00:00",
+    "last_updated": "2026-12-02T03:24:57.349614+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3668,
+    "total_cycles_executed": 3669,
     "original_posts_attempted": 1121,
     "original_posts_succeeded": 336,
     "replies_attempted": 663,
     "replies_succeeded": 52,
     "reposts_attempted": 143,
     "reposts_succeeded": 18,
-    "actions_skipped": 2256,
+    "actions_skipped": 2257,
     "failed_operations": 210,
     "ai_generation_requests": 1585,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-28T22:02:11.778421+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Startup AI budgets",
-      "content_preview": "",
-      "reason": "unsourced number: 70B; weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
-      "duration_s": 4.72
-    },
     {
       "timestamp": "2026-11-28T23:02:34.579620+00:00",
       "action_type": "original_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 4.71
+    },
+    {
+      "timestamp": "2026-12-02T03:24:57.349584+00:00",
+      "action_type": "linkedin_peer_comment",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn Viral Engagement",
+      "content_preview": "LinkedIn session expired or requires login. LinkedIn browser session expired or requires login.",
+      "reason": "",
+      "duration_s": 20.59
     }
   ]
 }
