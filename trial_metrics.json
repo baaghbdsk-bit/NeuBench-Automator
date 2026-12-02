@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-02T09:40:31.929923+00:00",
+    "last_updated": "2026-12-02T10:02:21.953355+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3705,
-    "original_posts_attempted": 1133,
+    "total_cycles_executed": 3711,
+    "original_posts_attempted": 1135,
     "original_posts_succeeded": 336,
-    "replies_attempted": 672,
+    "replies_attempted": 674,
     "replies_succeeded": 52,
     "reposts_attempted": 145,
     "reposts_succeeded": 18,
-    "actions_skipped": 2290,
+    "actions_skipped": 2296,
     "failed_operations": 210,
     "ai_generation_requests": 1591,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-29T05:01:51.945080+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "What I run on my $10 USD OpenStick homelab",
-      "content_preview": "",
-      "reason": "unsourced number: 1B model; unsourced number: 14 seconds; unsourced number: 40%",
-      "duration_s": 5.85
-    },
-    {
-      "timestamp": "2026-11-29T05:01:51.960252+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-11-29T05:02:12.316625+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-      "content_preview": "I tested a 278-word Markdown rules file as an agent control and watched four coding agents hallucinate compliance while ",
-      "reason": "",
-      "duration_s": 20.35
-    },
-    {
-      "timestamp": "2026-11-29T05:02:18.463206+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-11-29T05:02:18.469459+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 4.94
-    },
-    {
-      "timestamp": "2026-11-29T05:02:19.270467+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "What I run on my $10 USD OpenStick homelab",
-      "content_preview": "",
-      "reason": "unsourced number: 0.5B model; unsourced number: 8 seconds; weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 5.74
-    },
     {
       "timestamp": "2026-11-29T06:02:04.765430+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "I watched our distributed training run stall at scale because we routed tensor parallel gradients through the host CPU, ",
       "reason": "",
       "duration_s": 81.53
+    },
+    {
+      "timestamp": "2026-12-02T10:02:16.474923+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-02T10:02:16.503813+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-02T10:02:16.509348+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-02T10:02:21.846609+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-02T10:02:21.912650+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 4.9
+    },
+    {
+      "timestamp": "2026-12-02T10:02:21.953345+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 4.94
     }
   ]
 }
