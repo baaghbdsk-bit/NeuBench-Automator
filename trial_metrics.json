@@ -1,74 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-02T20:03:07.455084+00:00",
+    "last_updated": "2026-12-02T21:04:18.730739+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3770,
-    "original_posts_attempted": 1154,
+    "total_cycles_executed": 3775,
+    "original_posts_attempted": 1156,
     "original_posts_succeeded": 336,
-    "replies_attempted": 690,
+    "replies_attempted": 691,
     "replies_succeeded": 52,
     "reposts_attempted": 148,
     "reposts_succeeded": 19,
-    "actions_skipped": 2354,
+    "actions_skipped": 2359,
     "failed_operations": 210,
-    "ai_generation_requests": 1592,
+    "ai_generation_requests": 1593,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-29T13:29:38.154737+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": true,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 156.21
-    },
-    {
-      "timestamp": "2026-11-29T13:29:39.164757+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": true,
-      "target": "The AI wrapper startup",
-      "content_preview": "",
-      "reason": "weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
-      "duration_s": 157.22
-    },
-    {
-      "timestamp": "2026-11-29T13:31:40.532518+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": true,
-      "target": "Startup AI budgets",
-      "content_preview": "",
-      "reason": "weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
-      "duration_s": 1.95
-    },
-    {
-      "timestamp": "2026-11-29T13:32:21.069030+00:00",
-      "action_type": "linkedin_post",
-      "status": "success",
-      "is_dry_run": true,
-      "target": "LinkedIn B2B",
-      "content_preview": "I recently had to rip out a B-Tree storage engine because write amplification quietly saturated our disk IOPS during a t",
-      "reason": "",
-      "duration_s": 40.52
-    },
-    {
-      "timestamp": "2026-11-29T13:32:21.078882+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": true,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-11-29T13:34:57.222690+00:00",
       "action_type": "reply",
@@ -5018,6 +4968,56 @@
       "content_preview": "Bro spent 4 years optimizing his morning routine just to prompt wrapper an open-source Llama model.",
       "reason": "",
       "duration_s": 52.27
+    },
+    {
+      "timestamp": "2026-12-02T21:03:13.644450+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-02T21:03:13.659862+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-02T21:03:13.666088+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-02T21:04:18.724006+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "AnthropicAI",
+      "content_preview": "",
+      "reason": "unsourced number: 150k tokens",
+      "duration_s": 64.54
+    },
+    {
+      "timestamp": "2026-12-02T21:04:18.730723+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 64.55
     }
   ]
 }
