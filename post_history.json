@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "erin andrews",
     "trent mcduffie",
     "li:Agentic Observability Telemetry",
     "bsky:KetchUp – Open-source SketchUp alternative built with Rust and WebGPU",
@@ -499,7 +498,8 @@
     "bsky:OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding",
     "StepX-OPD: Rethinking Multi-Teacher On-Policy Distillation in Diffusion Models",
     "bsky:Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-    "bsky:What is a Logit? The Raw Probabilities Behind LLMs"
+    "bsky:What is a Logit? The Raw Probabilities Behind LLMs",
+    "bsky:OpenAI reverses Cursor cutoff after new deal with SpaceX"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1220,7 +1220,8 @@
         "post:daadf51134c8e3f0e15413b00855eed9efcf46ee346c8a1db5079ac82aae1116",
         "post:fcc6ff81c7df1906912cac28726252011bd4b1bf215bdfe15602a8eea3eb3d9c",
         "post:50289595f693f0c550249f8cb65bc9263c287d931d5813bb0c0ab0e52011804c",
-        "post:c5d0387734b51fe65ccc6eec3024bb7e662d3263137d5d4b4f8c10d048a4438a"
+        "post:c5d0387734b51fe65ccc6eec3024bb7e662d3263137d5d4b4f8c10d048a4438a",
+        "post:54ac1adc82664969215613ed4c986d560e4d621494ffe35f1066b96fb6dcef98"
       ],
       "pending": [
         {
