@@ -1,7 +1,5 @@
 {
   "posted_tweets": [
-    "star wars ahsoka season 2",
-    "li:Agent Memory & Observability: Why AI Agents Need Their Own OpenTelemetry",
     "bsky:Demystifying MVCC: How Databases Read and Write Simultaneously Without Locking",
     "erin andrews",
     "trent mcduffie",
@@ -499,7 +497,9 @@
     "Signed but Steerable: Measuring and Closing the Text-Vector Integrity Gap in Offline Retrieval-Augmented Generation",
     "bsky:Amazon Ergo: A fast, cost-effective open-weights model",
     "bsky:Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
-    "bsky:OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding"
+    "bsky:OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding",
+    "StepX-OPD: Rethinking Multi-Teacher On-Policy Distillation in Diffusion Models",
+    "bsky:Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -854,7 +854,8 @@
     "734399e15359bfca956435537dd8cc13e4077b0cc050f71566a781e2b3cbe3ff",
     "11d8cdaa5a948c98f100ec512e76dde1615399bedf6fb6a0ec324e59a7f8383f",
     "c21d42d609e062b93a754de27232082aa475292b28b01f1f305e72efe6f73a90",
-    "74a743b39582c168028eef5a8bf0a7bbe22f6b8888fb4131a6fcd06a75bdc251"
+    "74a743b39582c168028eef5a8bf0a7bbe22f6b8888fb4131a6fcd06a75bdc251",
+    "02b61dfc89a725ca63f8ff4b8fe9ccee001cb072442f956a8d665f30bd9dbba5"
   ],
   "pending_x_actions": [],
   "platform_history": {
@@ -1216,7 +1217,8 @@
         "post:5dbc1794a3ec11c27064055ccf1bc283332dd2de3569ca8ffe299184edd21886",
         "post:8aca246008aa59eb7238e2295d282ffe489c317dbd3e8af7c330b63d7d0c5def",
         "post:daadf51134c8e3f0e15413b00855eed9efcf46ee346c8a1db5079ac82aae1116",
-        "post:fcc6ff81c7df1906912cac28726252011bd4b1bf215bdfe15602a8eea3eb3d9c"
+        "post:fcc6ff81c7df1906912cac28726252011bd4b1bf215bdfe15602a8eea3eb3d9c",
+        "post:50289595f693f0c550249f8cb65bc9263c287d931d5813bb0c0ab0e52011804c"
       ],
       "pending": [
         {
