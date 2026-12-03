@@ -1,11 +1,6 @@
 {
   "history": [
     {
-      "timestamp": "2026-11-30T07:02:13.736539+00:00",
-      "followers": null,
-      "note": "follower count not found in profile page"
-    },
-    {
       "timestamp": "2026-11-30T07:10:16.806896+00:00",
       "followers": null,
       "note": "follower count not found in profile page"
@@ -449,6 +444,11 @@
       "timestamp": "2026-12-03T21:02:07.972226+00:00",
       "followers": null,
       "note": "follower count not found in profile page"
+    },
+    {
+      "timestamp": "2026-12-03T22:03:45.718310+00:00",
+      "followers": 20,
+      "note": ""
     }
   ]
 }
