@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:Demystifying MVCC: How Databases Read and Write Simultaneously Without Locking",
     "erin andrews",
     "trent mcduffie",
     "li:Agentic Observability Telemetry",
@@ -499,7 +498,8 @@
     "bsky:Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
     "bsky:OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding",
     "StepX-OPD: Rethinking Multi-Teacher On-Policy Distillation in Diffusion Models",
-    "bsky:Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed"
+    "bsky:Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+    "bsky:What is a Logit? The Raw Probabilities Behind LLMs"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1219,7 +1219,8 @@
         "post:8aca246008aa59eb7238e2295d282ffe489c317dbd3e8af7c330b63d7d0c5def",
         "post:daadf51134c8e3f0e15413b00855eed9efcf46ee346c8a1db5079ac82aae1116",
         "post:fcc6ff81c7df1906912cac28726252011bd4b1bf215bdfe15602a8eea3eb3d9c",
-        "post:50289595f693f0c550249f8cb65bc9263c287d931d5813bb0c0ab0e52011804c"
+        "post:50289595f693f0c550249f8cb65bc9263c287d931d5813bb0c0ab0e52011804c",
+        "post:c5d0387734b51fe65ccc6eec3024bb7e662d3263137d5d4b4f8c10d048a4438a"
       ],
       "pending": [
         {
