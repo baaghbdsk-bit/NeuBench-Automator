@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-02T09:40:31.920850+00:00",
+  "last_success_at": "2026-12-03T14:02:47.086797+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1322,6 +1322,16 @@
       "posted_at": "2026-12-02T09:40:31.920850+00:00",
       "post_urn": "urn:li:share:7533827429593862144",
       "visual_format": "animated_flow_gif"
+    },
+    {
+      "topic_key": "title:bc5d0529beb43f87487e68c48ab68a36",
+      "title": "GPUDirect RDMA vs. Host-Memory Proxy: Zero-Copy Distributed AI Fabric",
+      "url": "",
+      "content_hash": "b96fa71c80e4da334c6c76869a587d62",
+      "status": "success",
+      "posted_at": "2026-12-03T14:02:47.086797+00:00",
+      "post_urn": "urn:li:share:7534255815235481600",
+      "visual_format": "animated_flow_gif"
     }
   ],
   "posted_titles": [
@@ -1456,6 +1466,7 @@
     "li:CPU vs GPU: The Brain vs. The Mega-Artist",
     "li:DPX vs FlashAttention: Algorithmic Memory Bandwidth Mitigation in LLM Inference",
     "li:B-Tree vs. LSM-Tree: The Storage Engine Showdown for High-Throughput Backends",
-    "li:GPUDirect RDMA vs.传统主机代理内存复制：分布式大规模AI训练的致命瓶颈"
+    "li:GPUDirect RDMA vs.传统主机代理内存复制：分布式大规模AI训练的致命瓶颈",
+    "li:GPUDirect RDMA vs. Host-Memory Proxy: Zero-Copy Distributed AI Fabric"
   ]
 }
