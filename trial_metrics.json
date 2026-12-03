@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-03T09:02:29.467390+00:00",
+    "last_updated": "2026-12-03T10:03:19.078064+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3852,
-    "original_posts_attempted": 1181,
+    "total_cycles_executed": 3856,
+    "original_posts_attempted": 1182,
     "original_posts_succeeded": 337,
-    "replies_attempted": 713,
-    "replies_succeeded": 53,
+    "replies_attempted": 714,
+    "replies_succeeded": 54,
     "reposts_attempted": 151,
     "reposts_succeeded": 19,
-    "actions_skipped": 2431,
+    "actions_skipped": 2434,
     "failed_operations": 210,
-    "ai_generation_requests": 1606,
+    "ai_generation_requests": 1608,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-30T00:14:11.481322+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@ryanlcooper.com",
-      "content_preview": "Network partition resilience often degrades non-linearly when cellular backhauls transition to multi-hop mesh routing in",
-      "reason": "",
-      "duration_s": 1.81
-    },
-    {
-      "timestamp": "2026-11-30T00:41:45.299727+00:00",
-      "action_type": "linkedin_peer_comment",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn Viral Engagement",
-      "content_preview": "LinkedIn session expired or requires login. LinkedIn browser session expired or requires login.",
-      "reason": "",
-      "duration_s": 13.01
-    },
-    {
-      "timestamp": "2026-11-30T01:02:24.093878+00:00",
-      "action_type": "original_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "The AI wrapper startup",
-      "content_preview": "I killed our 3-node proxy router yesterday because a generic system prompt wrapper added useless TTFT latency before hit",
-      "reason": "",
-      "duration_s": 29.83
-    },
-    {
-      "timestamp": "2026-11-30T01:02:24.124073+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-11-30T01:02:28.245836+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +4978,46 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 5.21
+    },
+    {
+      "timestamp": "2026-12-03T10:02:25.136371+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-03T10:02:25.160863+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-03T10:02:29.821008+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Agent harnesses need their eBPF",
+      "content_preview": "",
+      "reason": "unsourced number: 2ms",
+      "duration_s": 4.65
+    },
+    {
+      "timestamp": "2026-12-03T10:03:19.077996+00:00",
+      "action_type": "reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "https://x.com/AnthropicAI/status/2128328091781226844",
+      "content_preview": "Cool statement, let me know how the post-quantum migration goes once you finish debugging why Claude still hallucinates ",
+      "reason": "",
+      "duration_s": 48.44
     }
   ]
 }
