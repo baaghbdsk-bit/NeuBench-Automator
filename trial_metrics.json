@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-03T11:02:28.324929+00:00",
+    "last_updated": "2026-12-03T12:02:20.820808+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 3862,
-    "original_posts_attempted": 1184,
+    "total_cycles_executed": 3868,
+    "original_posts_attempted": 1186,
     "original_posts_succeeded": 337,
-    "replies_attempted": 716,
+    "replies_attempted": 717,
     "replies_succeeded": 54,
-    "reposts_attempted": 151,
+    "reposts_attempted": 152,
     "reposts_succeeded": 19,
-    "actions_skipped": 2440,
+    "actions_skipped": 2446,
     "failed_operations": 210,
-    "ai_generation_requests": 1609,
+    "ai_generation_requests": 1610,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-11-30T02:02:52.674922+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Claude and I found a dwarf planet candidate",
-      "content_preview": "",
-      "reason": "weak voice 4/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
-      "duration_s": 4.64
-    },
-    {
-      "timestamp": "2026-11-30T02:03:34.587906+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/AndrewYNg/status/2104660347730969087",
-      "content_preview": "Nothing builds character quite like shipping a cybersecurity agent harness that treats a sandbox like an optional DLC.",
-      "reason": "",
-      "duration_s": 41.38
-    },
-    {
-      "timestamp": "2026-11-30T03:02:07.479637+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-11-30T03:02:07.542669+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-11-30T03:02:12.544576+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
-      "content_preview": "",
-      "reason": "unsourced number: 800ms",
-      "duration_s": 5.0
-    },
-    {
-      "timestamp": "2026-11-30T03:02:18.546828+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
     {
       "timestamp": "2026-11-30T03:02:18.554878+00:00",
       "action_type": "reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.92
+    },
+    {
+      "timestamp": "2026-12-03T12:02:03.843815+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-03T12:02:03.864192+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-03T12:02:15.617828+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "What is a Vector Embedding?",
+      "content_preview": "",
+      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 2, 'specificity': 2, 'clean_open': 0}",
+      "duration_s": 11.75
+    },
+    {
+      "timestamp": "2026-12-03T12:02:20.809182+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-03T12:02:20.814718+00:00",
+      "action_type": "quote_tweet",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unquoted trending tweet found",
+      "duration_s": 4.7
+    },
+    {
+      "timestamp": "2026-12-03T12:02:20.820792+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 4.71
     }
   ]
 }
