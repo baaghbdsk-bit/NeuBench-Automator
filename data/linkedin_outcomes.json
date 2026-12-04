@@ -182,6 +182,19 @@
       "saves": null,
       "profile_views": null,
       "follower_delta": null
+    },
+    {
+      "posted_at": "2026-12-04T20:00:39.671070+00:00",
+      "title": "Agentic Workflows vs. Traditional RAG: The Evolution of LLM Problem-Solving",
+      "post_urn": "urn:li:ugcPost:7534708267445493760",
+      "visual_format": "notebook_carousel",
+      "measure_due_at": "2026-12-06T20:00:39.671070+00:00",
+      "impressions": null,
+      "reactions": null,
+      "comments": null,
+      "saves": null,
+      "profile_views": null,
+      "follower_delta": null
     }
   ]
 }
