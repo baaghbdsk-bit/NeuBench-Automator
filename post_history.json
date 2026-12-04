@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "pelicans vs clippers",
     "li:Inside an AI Coding Agent: How It Reads Your Code (And Why 'Super-Permissions' Can Leak Secrets)",
     "fbi season 9 cast changes",
     "జాతకం",
@@ -499,7 +498,8 @@
     "bsky:Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
     "bsky:What is a Logit? The Raw Scoring Engine Behind Modern AI Classifiers",
     "bsky:What is KV Caching? The LLM's Secret Memory Trick",
-    "bsky:Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing"
+    "bsky:Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+    "bsky:T. Rowe Price raises $880M for late-stage startups"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -559,7 +559,8 @@
     "https://x.com/OpenAI/status/2127474840118702200",
     "https://x.com/GoogleDeepMind/status/2127810443485851867",
     "https://x.com/AnthropicAI/status/2128328091781226844",
-    "https://x.com/sama/status/2127481816756216165"
+    "https://x.com/sama/status/2127481816756216165",
+    "https://x.com/sama/status/2127482054468386835"
   ],
   "reposted_urls": [
     "https://x.com/ndtv/status/2113019999380193613",
@@ -1227,7 +1228,8 @@
         "post:033fddfb00709fb1c5e094cc2cae573ce737346a944468494b389d84ea92a6a3",
         "post:febe661772907efd80a168ed67f1cd165b43828c9be4c1db1f5c8ea68c46a813",
         "post:14296910df93462e72e994a2503b3b7f5d8367ee1c22712743f1bcf14f5e2629",
-        "post:9579906bc0168685602cf2bfc916996a82efa911514f7769126105ae10771829"
+        "post:9579906bc0168685602cf2bfc916996a82efa911514f7769126105ae10771829",
+        "post:d2e0985119b9d6c835d98e2d72937bbd58a20b704a08554333f403d1bb845b98"
       ],
       "pending": [
         {
