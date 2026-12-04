@@ -486,6 +486,15 @@
       "replies": null,
       "reposts": null,
       "quotes": null
+    },
+    {
+      "posted_at": "2026-12-04T01:17:38.872966+00:00",
+      "title": "What is a Logit? The Raw Scoring Engine Behind Modern AI Classifiers",
+      "post_ref": "Post published to Bluesky successfully! (URI: at://did:plc:g63e3oxmiwmv24oviigzzbro/app.bsky.feed.post/3n3smm7dwve2j)",
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "quotes": null
     }
   ]
 }
