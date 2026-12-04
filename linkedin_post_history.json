@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-03T14:02:47.086797+00:00",
+  "last_success_at": "2026-12-04T08:49:18.208916+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1332,6 +1332,16 @@
       "posted_at": "2026-12-03T14:02:47.086797+00:00",
       "post_urn": "urn:li:share:7534255815235481600",
       "visual_format": "animated_flow_gif"
+    },
+    {
+      "topic_key": "title:30e3dd21d7535592f313f226842806d6",
+      "title": "NCCL Ring-AllReduce vs. Hierarchical Tree-AllReduce: Scaling LLM Distributed Training Bottlenecks",
+      "url": "",
+      "content_hash": "82b3c575c9f5970fa4e22b4e28739585",
+      "status": "success",
+      "posted_at": "2026-12-04T08:49:18.208916+00:00",
+      "post_urn": "urn:li:share:7534539313854771200",
+      "visual_format": "text_only"
     }
   ],
   "posted_titles": [
@@ -1467,6 +1477,7 @@
     "li:DPX vs FlashAttention: Algorithmic Memory Bandwidth Mitigation in LLM Inference",
     "li:B-Tree vs. LSM-Tree: The Storage Engine Showdown for High-Throughput Backends",
     "li:GPUDirect RDMA vs.传统主机代理内存复制：分布式大规模AI训练的致命瓶颈",
-    "li:GPUDirect RDMA vs. Host-Memory Proxy: Zero-Copy Distributed AI Fabric"
+    "li:GPUDirect RDMA vs. Host-Memory Proxy: Zero-Copy Distributed AI Fabric",
+    "li:NCCL Ring-AllReduce vs. Hierarchical Tree-AllReduce: Scaling LLM Distributed Training Bottlenecks"
   ]
 }
