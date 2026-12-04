@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-04T15:02:11.915775+00:00",
+    "last_updated": "2026-12-04T15:17:19.829878+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4020,
+    "total_cycles_executed": 4021,
     "original_posts_attempted": 1236,
     "original_posts_succeeded": 337,
     "replies_attempted": 761,
     "replies_succeeded": 56,
     "reposts_attempted": 158,
     "reposts_succeeded": 19,
-    "actions_skipped": 2588,
+    "actions_skipped": 2589,
     "failed_operations": 210,
     "ai_generation_requests": 1625,
     "ai_generation_failures": 50,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-01T03:02:35.510835+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "CrowdGPT – A Collaboratively Trained AI",
-      "content_preview": "",
-      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 2, 'specificity': 0, 'clean_open': 2}",
-      "duration_s": 5.44
-    },
     {
       "timestamp": "2026-12-01T03:03:04.686816+00:00",
       "action_type": "reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 4.1
+    },
+    {
+      "timestamp": "2026-12-04T15:17:19.829845+00:00",
+      "action_type": "linkedin_peer_comment",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn Viral Engagement",
+      "content_preview": "LinkedIn session expired or requires login. LinkedIn browser session expired or requires login.",
+      "reason": "",
+      "duration_s": 20.47
     }
   ]
 }
