@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:KetchUp – Open-source SketchUp alternative built with Rust and WebGPU",
     "gary sinise",
     "pelicans vs clippers",
     "li:Inside an AI Coding Agent: How It Reads Your Code (And Why 'Super-Permissions' Can Leak Secrets)",
@@ -499,7 +498,8 @@
     "bsky:What is a Logit? The Raw Probabilities Behind LLMs",
     "bsky:OpenAI reverses Cursor cutoff after new deal with SpaceX",
     "bsky:Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
-    "bsky:What is a Logit? The Raw Scoring Engine Behind Modern AI Classifiers"
+    "bsky:What is a Logit? The Raw Scoring Engine Behind Modern AI Classifiers",
+    "bsky:What is KV Caching? The LLM's Secret Memory Trick"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1225,7 +1225,8 @@
         "post:c5d0387734b51fe65ccc6eec3024bb7e662d3263137d5d4b4f8c10d048a4438a",
         "post:54ac1adc82664969215613ed4c986d560e4d621494ffe35f1066b96fb6dcef98",
         "post:033fddfb00709fb1c5e094cc2cae573ce737346a944468494b389d84ea92a6a3",
-        "post:febe661772907efd80a168ed67f1cd165b43828c9be4c1db1f5c8ea68c46a813"
+        "post:febe661772907efd80a168ed67f1cd165b43828c9be4c1db1f5c8ea68c46a813",
+        "post:14296910df93462e72e994a2503b3b7f5d8367ee1c22712743f1bcf14f5e2629"
       ],
       "pending": [
         {
