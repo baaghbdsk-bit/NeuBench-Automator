@@ -1,74 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-05T03:02:28.928569+00:00",
+    "last_updated": "2026-12-05T04:02:58.440141+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4099,
-    "original_posts_attempted": 1260,
+    "total_cycles_executed": 4104,
+    "original_posts_attempted": 1262,
     "original_posts_succeeded": 337,
     "replies_attempted": 781,
     "replies_succeeded": 58,
-    "reposts_attempted": 162,
+    "reposts_attempted": 163,
     "reposts_succeeded": 19,
-    "actions_skipped": 2662,
-    "failed_operations": 210,
-    "ai_generation_requests": 1632,
-    "ai_generation_failures": 50,
+    "actions_skipped": 2665,
+    "failed_operations": 211,
+    "ai_generation_requests": 1634,
+    "ai_generation_failures": 51,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-01T16:02:00.134555+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-01T16:02:00.141950+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 3.87
-    },
-    {
-      "timestamp": "2026-12-01T16:02:00.148827+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 3.87
-    },
-    {
-      "timestamp": "2026-12-01T16:05:15.576585+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@trade2spike.bsky.social",
-      "content_preview": "We use Inspect for stateful agent assertions and LM Eval for frozen base weights, but the real friction is test suite dr",
-      "reason": "",
-      "duration_s": 2.1
-    },
-    {
-      "timestamp": "2026-12-01T17:02:29.870507+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-01T17:02:29.913414+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4968,56 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 4.05
+    },
+    {
+      "timestamp": "2026-12-05T04:01:55.883945+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-05T04:01:55.905769+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-05T04:02:03.926778+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "content_preview": "I watched an automated formalization pipeline loop infinitely on a four-dimensional homotopy equivalence because the tac",
+      "reason": "",
+      "duration_s": 8.01
+    },
+    {
+      "timestamp": "2026-12-05T04:02:58.429915+00:00",
+      "action_type": "quote_tweet",
+      "status": "failed",
+      "is_dry_run": false,
+      "target": "https://x.com/sama/status/2127481816756216165",
+      "content_preview": "",
+      "reason": "AI generation failed: All Gemini models failed: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
+      "duration_s": 53.74
+    },
+    {
+      "timestamp": "2026-12-05T04:02:58.440122+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 53.75
     }
   ]
 }
