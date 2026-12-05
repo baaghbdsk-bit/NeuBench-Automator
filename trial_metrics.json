@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-05T10:02:16.059834+00:00",
+    "last_updated": "2026-12-05T11:01:57.516498+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4146,
-    "original_posts_attempted": 1276,
+    "total_cycles_executed": 4152,
+    "original_posts_attempted": 1278,
     "original_posts_succeeded": 337,
-    "replies_attempted": 793,
+    "replies_attempted": 795,
     "replies_succeeded": 58,
     "reposts_attempted": 164,
     "reposts_succeeded": 19,
-    "actions_skipped": 2704,
+    "actions_skipped": 2710,
     "failed_operations": 211,
     "ai_generation_requests": 1642,
     "ai_generation_failures": 51,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-02T01:17:18.121899+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-02T01:17:23.163521+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "What is a KV Cache in Large Language Models?",
-      "content_preview": "I used to think token generation was mostly compute-bound until I watched KV caching trade quadratic memory for linear s",
-      "reason": "",
-      "duration_s": 5.04
-    },
-    {
-      "timestamp": "2026-12-02T01:17:54.755805+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "AnthropicAI",
-      "content_preview": "",
-      "reason": "unsourced number: 12k tokens",
-      "duration_s": 31.03
-    },
-    {
-      "timestamp": "2026-12-02T01:18:21.137609+00:00",
-      "action_type": "original_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "tcs share price",
-      "content_preview": "I spent the morning watching traders panic-sell TCS while my automated pipeline choked on a 429 rate limit because half ",
-      "reason": "",
-      "duration_s": 57.42
-    },
-    {
-      "timestamp": "2026-12-02T01:43:34.662976+00:00",
-      "action_type": "original_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "Tools Need Not Speak in Text: Latent Context Compression for Agents",
-      "content_preview": "I've watched multi-step agents inflate execution costs because they re-read massive JSON blobs from database tools. Most",
-      "reason": "",
-      "duration_s": 24.55
-    },
-    {
-      "timestamp": "2026-12-02T01:43:34.687604+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-02T01:43:39.431754+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 4.68
+    },
+    {
+      "timestamp": "2026-12-05T11:01:52.706076+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-05T11:01:52.728892+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-05T11:01:52.737274+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-05T11:01:57.499384+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-05T11:01:57.507343+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 4.04
+    },
+    {
+      "timestamp": "2026-12-05T11:01:57.516475+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 4.04
     }
   ]
 }
