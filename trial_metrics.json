@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-05T19:39:38.912355+00:00",
+    "last_updated": "2026-12-05T20:01:48.434761+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4199,
-    "original_posts_attempted": 1292,
+    "total_cycles_executed": 4205,
+    "original_posts_attempted": 1294,
     "original_posts_succeeded": 337,
-    "replies_attempted": 807,
+    "replies_attempted": 808,
     "replies_succeeded": 59,
-    "reposts_attempted": 166,
+    "reposts_attempted": 167,
     "reposts_succeeded": 20,
-    "actions_skipped": 2753,
+    "actions_skipped": 2759,
     "failed_operations": 211,
     "ai_generation_requests": 1645,
     "ai_generation_failures": 51,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-02T09:12:25.129290+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-02T09:12:25.143807+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-02T09:12:25.149775+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-02T09:13:09.785265+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "karpathy",
-      "content_preview": "",
-      "reason": "unsourced number: 4 hours",
-      "duration_s": 44.12
-    },
-    {
-      "timestamp": "2026-12-02T09:13:09.791966+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 44.13
-    },
-    {
-      "timestamp": "2026-12-02T09:40:31.929902+00:00",
-      "action_type": "linkedin_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "LinkedIn B2B",
-      "content_preview": "I watched our distributed training run stall at scale because we routed tensor parallel gradients through the host CPU, ",
-      "reason": "",
-      "duration_s": 81.53
-    },
     {
       "timestamp": "2026-12-02T10:02:16.474923+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "I used to think CUDA kernel launches were synchronous checkpoints until a silent driver queue overflow flattened our inf",
       "reason": "",
       "duration_s": 45.82
+    },
+    {
+      "timestamp": "2026-12-05T20:01:44.087468+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-05T20:01:44.101796+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-05T20:01:44.106982+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-05T20:01:48.420704+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-05T20:01:48.429015+00:00",
+      "action_type": "quote_tweet",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unquoted trending tweet found",
+      "duration_s": 3.9
+    },
+    {
+      "timestamp": "2026-12-05T20:01:48.434751+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 3.9
     }
   ]
 }
