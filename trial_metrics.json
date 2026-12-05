@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-05T19:02:00.827886+00:00",
+    "last_updated": "2026-12-05T19:39:38.912355+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4198,
+    "total_cycles_executed": 4199,
     "original_posts_attempted": 1292,
     "original_posts_succeeded": 337,
     "replies_attempted": 807,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 20,
     "actions_skipped": 2753,
     "failed_operations": 211,
-    "ai_generation_requests": 1644,
+    "ai_generation_requests": 1645,
     "ai_generation_failures": 51,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-02T08:01:51.981940+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 3.87
-    },
     {
       "timestamp": "2026-12-02T09:12:25.129290+00:00",
       "action_type": "original_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 5.29
+    },
+    {
+      "timestamp": "2026-12-05T19:39:38.912330+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "I used to think CUDA kernel launches were synchronous checkpoints until a silent driver queue overflow flattened our inf",
+      "reason": "",
+      "duration_s": 45.82
     }
   ]
 }

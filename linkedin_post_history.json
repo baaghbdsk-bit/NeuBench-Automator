@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-04T20:00:39.671070+00:00",
+  "last_success_at": "2026-12-05T19:39:38.904951+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1352,6 +1352,16 @@
       "posted_at": "2026-12-04T20:00:39.671070+00:00",
       "post_urn": "urn:li:ugcPost:7534708267445493760",
       "visual_format": "notebook_carousel"
+    },
+    {
+      "topic_key": "title:1f969a8b821e1e476a91d90f2df9a471",
+      "title": "What is Asynchronous Kernel Launch and Stream Semantics in CUDA?",
+      "url": "",
+      "content_hash": "8864447db06d575ead527f84bca0eb7e",
+      "status": "success",
+      "posted_at": "2026-12-05T19:39:38.904951+00:00",
+      "post_urn": "urn:li:share:7535065364968312832",
+      "visual_format": "animated_flow_gif"
     }
   ],
   "posted_titles": [
@@ -1489,6 +1499,7 @@
     "li:GPUDirect RDMA vs.传统主机代理内存复制：分布式大规模AI训练的致命瓶颈",
     "li:GPUDirect RDMA vs. Host-Memory Proxy: Zero-Copy Distributed AI Fabric",
     "li:NCCL Ring-AllReduce vs. Hierarchical Tree-AllReduce: Scaling LLM Distributed Training Bottlenecks",
-    "li:Agentic Workflows vs. Traditional RAG: The Evolution of LLM Problem-Solving"
+    "li:Agentic Workflows vs. Traditional RAG: The Evolution of LLM Problem-Solving",
+    "li:What is Asynchronous Kernel Launch and Stream Semantics in CUDA?"
   ]
 }
