@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-05T14:01:50.634030+00:00",
+    "last_updated": "2026-12-05T15:02:07.036607+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4171,
-    "original_posts_attempted": 1284,
+    "total_cycles_executed": 4177,
+    "original_posts_attempted": 1286,
     "original_posts_succeeded": 337,
-    "replies_attempted": 800,
+    "replies_attempted": 802,
     "replies_succeeded": 58,
     "reposts_attempted": 165,
     "reposts_succeeded": 19,
-    "actions_skipped": 2728,
+    "actions_skipped": 2734,
     "failed_operations": 211,
     "ai_generation_requests": 1642,
     "ai_generation_failures": 51,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-02T04:01:59.792244+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
-      "content_preview": "I used to think updating VLA fast weights online for episodic memory was viable, but action-loss gradients alone destroy",
-      "reason": "",
-      "duration_s": 5.33
-    },
-    {
-      "timestamp": "2026-12-02T04:02:04.240885+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-02T04:02:04.246983+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 3.88
-    },
-    {
-      "timestamp": "2026-12-02T04:02:04.252885+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 3.88
-    },
-    {
-      "timestamp": "2026-12-02T05:01:45.408364+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-02T05:01:45.422461+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-02T05:01:50.684736+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.99
+    },
+    {
+      "timestamp": "2026-12-05T15:02:02.038024+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-05T15:02:02.162711+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-05T15:02:02.169893+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-05T15:02:07.015064+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-05T15:02:07.023717+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 4.18
+    },
+    {
+      "timestamp": "2026-12-05T15:02:07.036552+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 4.19
     }
   ]
 }
