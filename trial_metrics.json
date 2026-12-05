@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-05T11:56:34.939084+00:00",
+    "last_updated": "2026-12-05T12:02:14.553525+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4153,
-    "original_posts_attempted": 1278,
+    "total_cycles_executed": 4159,
+    "original_posts_attempted": 1280,
     "original_posts_succeeded": 337,
-    "replies_attempted": 795,
+    "replies_attempted": 796,
     "replies_succeeded": 58,
-    "reposts_attempted": 164,
+    "reposts_attempted": 165,
     "reposts_succeeded": 19,
-    "actions_skipped": 2710,
+    "actions_skipped": 2716,
     "failed_operations": 211,
     "ai_generation_requests": 1642,
     "ai_generation_failures": 51,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-02T01:43:43.690474+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-02T01:43:43.740374+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.74
-    },
-    {
-      "timestamp": "2026-12-02T01:44:09.680102+00:00",
-      "action_type": "original_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "Signed but Steerable: Measuring and Closing the Text-Vector Integrity Gap in Offline Retrieval-Augmented Generation",
-      "content_preview": "I spent yesterday debugging an offline RAG edge sync where a signed knowledge pack quietly swapped vector semantics whil",
-      "reason": "",
-      "duration_s": 29.68
-    },
-    {
-      "timestamp": "2026-12-02T02:02:04.710943+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-02T02:02:04.728731+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-02T02:02:09.884412+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "content_preview": "I swapped our routing layer to test a distilled open-weights model and watched the tail latency drop while p99 memory fr",
-      "reason": "",
-      "duration_s": 5.15
-    },
     {
       "timestamp": "2026-12-02T02:02:14.420046+00:00",
       "action_type": "reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "Wafer-scale SRAM avoids off-chip memory hops, but routing deterministic state across the interconnect for multi-turn age",
       "reason": "",
       "duration_s": 4.94
+    },
+    {
+      "timestamp": "2026-12-05T12:02:08.412857+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-05T12:02:08.435093+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-05T12:02:08.443488+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-05T12:02:14.533309+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-05T12:02:14.543589+00:00",
+      "action_type": "quote_tweet",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unquoted trending tweet found",
+      "duration_s": 5.39
+    },
+    {
+      "timestamp": "2026-12-05T12:02:14.553503+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 5.4
     }
   ]
 }
