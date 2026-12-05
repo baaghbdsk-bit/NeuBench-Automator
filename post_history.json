@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "జాతకం",
     "li:Agentic Memory Observability: Why AI Agents Need an OpenTelemetry Moment",
     "bsky:What is a Vector Embedding? The Secret GPS of AI",
     "simmons bears",
@@ -499,7 +498,8 @@
     "bsky:Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
     "bsky:T. Rowe Price raises $880M for late-stage startups",
     "bsky:OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-    "bsky:OpenAI's matrix multiplication paper solved a harder problem in computer science"
+    "bsky:OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "bsky:What is a Vector Embedding?"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1233,7 +1233,8 @@
         "post:9579906bc0168685602cf2bfc916996a82efa911514f7769126105ae10771829",
         "post:d2e0985119b9d6c835d98e2d72937bbd58a20b704a08554333f403d1bb845b98",
         "post:b73a0bf98d5457ca5298c685542da879713365f7bbe7da23a75e234749d38e22",
-        "post:637571c1187bd93a217669714572c61eb99e253c299a29a48719608e96a733ff"
+        "post:637571c1187bd93a217669714572c61eb99e253c299a29a48719608e96a733ff",
+        "post:eab395318a7fd4303d25b5a447df1e9301a531ef315cf4bb85c62cf6972079c9"
       ],
       "pending": [
         {
