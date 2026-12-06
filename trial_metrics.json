@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-06T07:02:55.542201+00:00",
+    "last_updated": "2026-12-06T08:02:00.662654+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4282,
-    "original_posts_attempted": 1318,
+    "total_cycles_executed": 4288,
+    "original_posts_attempted": 1320,
     "original_posts_succeeded": 337,
-    "replies_attempted": 829,
+    "replies_attempted": 830,
     "replies_succeeded": 61,
-    "reposts_attempted": 170,
+    "reposts_attempted": 171,
     "reposts_succeeded": 20,
-    "actions_skipped": 2829,
+    "actions_skipped": 2835,
     "failed_operations": 211,
-    "ai_generation_requests": 1656,
+    "ai_generation_requests": 1657,
     "ai_generation_failures": 51,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-02T23:01:58.706838+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-02T23:01:58.715328+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-02T23:02:03.574074+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-02T23:02:03.582272+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 4.09
-    },
-    {
-      "timestamp": "2026-12-02T23:02:03.590796+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 4.09
-    },
-    {
-      "timestamp": "2026-12-03T00:02:43.997866+00:00",
-      "action_type": "original_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "StepX-OPD: Rethinking Multi-Teacher On-Policy Distillation in Diffusion Models",
-      "content_preview": "I wasted three days trying to merge preference alignment and fast sampling in a diffusion pipeline before dropping multi",
-      "reason": "",
-      "duration_s": 27.42
-    },
     {
       "timestamp": "2026-12-03T00:02:45.291345+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "Can’t wait for five labs to fine-tune this on synthetic text and claim they solved oncology by Tuesday.",
       "reason": "",
       "duration_s": 42.36
+    },
+    {
+      "timestamp": "2026-12-06T08:01:50.248237+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-06T08:01:50.270539+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-06T08:01:55.636706+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "content_preview": "",
+      "reason": "unsourced number: 80x; weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
+      "duration_s": 5.36
+    },
+    {
+      "timestamp": "2026-12-06T08:02:00.644398+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-06T08:02:00.653097+00:00",
+      "action_type": "quote_tweet",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unquoted trending tweet found",
+      "duration_s": 4.29
+    },
+    {
+      "timestamp": "2026-12-06T08:02:00.662638+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 4.3
     }
   ]
 }
