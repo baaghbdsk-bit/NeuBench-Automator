@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-06T06:02:16.521116+00:00",
+    "last_updated": "2026-12-06T06:39:23.847727+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4272,
-    "original_posts_attempted": 1315,
+    "total_cycles_executed": 4278,
+    "original_posts_attempted": 1317,
     "original_posts_succeeded": 337,
-    "replies_attempted": 826,
+    "replies_attempted": 828,
     "replies_succeeded": 60,
     "reposts_attempted": 170,
     "reposts_succeeded": 20,
-    "actions_skipped": 2821,
+    "actions_skipped": 2826,
     "failed_operations": 211,
-    "ai_generation_requests": 1653,
+    "ai_generation_requests": 1654,
     "ai_generation_failures": 51,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-02T21:03:13.666088+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-02T21:04:18.724006+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "AnthropicAI",
-      "content_preview": "",
-      "reason": "unsourced number: 150k tokens",
-      "duration_s": 64.54
-    },
-    {
-      "timestamp": "2026-12-02T21:04:18.730723+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 64.55
-    },
-    {
-      "timestamp": "2026-12-02T22:01:52.954810+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-02T22:01:52.974822+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-02T22:01:52.982378+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-02T22:01:57.621176+00:00",
       "action_type": "reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 4.68
+    },
+    {
+      "timestamp": "2026-12-06T06:39:13.254316+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-06T06:39:13.277765+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-06T06:39:18.112367+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+      "content_preview": "I used to think LLM agents were overkill for scene reconstruction until I watched one drop coordinate consistency across",
+      "reason": "",
+      "duration_s": 4.83
+    },
+    {
+      "timestamp": "2026-12-06T06:39:23.832323+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-06T06:39:23.839521+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 5.06
+    },
+    {
+      "timestamp": "2026-12-06T06:39:23.847704+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 5.07
     }
   ]
 }
