@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-06T19:02:20.783837+00:00",
+    "last_updated": "2026-12-06T19:37:07.899024+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4355,
+    "total_cycles_executed": 4356,
     "original_posts_attempted": 1341,
     "original_posts_succeeded": 337,
     "replies_attempted": 849,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 20,
     "actions_skipped": 2899,
     "failed_operations": 211,
-    "ai_generation_requests": 1660,
+    "ai_generation_requests": 1661,
     "ai_generation_failures": 51,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-03T10:03:19.077996+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/AnthropicAI/status/2128328091781226844",
-      "content_preview": "Cool statement, let me know how the post-quantum migration goes once you finish debugging why Claude still hallucinates ",
-      "reason": "",
-      "duration_s": 48.44
-    },
     {
       "timestamp": "2026-12-03T11:02:19.260223+00:00",
       "action_type": "original_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 5.27
+    },
+    {
+      "timestamp": "2026-12-06T19:37:07.898997+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "I spent an afternoon debugging a phantom touch bug on a prototype glass panel, and I finally realized we were treating c",
+      "reason": "",
+      "duration_s": 29.5
     }
   ]
 }

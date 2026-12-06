@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-05T19:39:38.904951+00:00",
+  "last_success_at": "2026-12-06T19:37:07.890952+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1362,6 +1362,16 @@
       "posted_at": "2026-12-05T19:39:38.904951+00:00",
       "post_urn": "urn:li:share:7535065364968312832",
       "visual_format": "animated_flow_gif"
+    },
+    {
+      "topic_key": "title:22fe298ce290e2389bbbcce7326bae2b",
+      "title": "How a Touchscreen Knows Where Your Finger Is: The Magic of Capacitive Sensing",
+      "url": "",
+      "content_hash": "81dce1c736dbc910722442ee1883a10b",
+      "status": "success",
+      "posted_at": "2026-12-06T19:37:07.890952+00:00",
+      "post_urn": "urn:li:share:7535427119393271808",
+      "visual_format": "text_only"
     }
   ],
   "posted_titles": [
@@ -1500,6 +1510,7 @@
     "li:GPUDirect RDMA vs. Host-Memory Proxy: Zero-Copy Distributed AI Fabric",
     "li:NCCL Ring-AllReduce vs. Hierarchical Tree-AllReduce: Scaling LLM Distributed Training Bottlenecks",
     "li:Agentic Workflows vs. Traditional RAG: The Evolution of LLM Problem-Solving",
-    "li:What is Asynchronous Kernel Launch and Stream Semantics in CUDA?"
+    "li:What is Asynchronous Kernel Launch and Stream Semantics in CUDA?",
+    "li:How a Touchscreen Knows Where Your Finger Is: The Magic of Capacitive Sensing"
   ]
 }

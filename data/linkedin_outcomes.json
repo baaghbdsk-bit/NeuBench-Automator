@@ -208,6 +208,19 @@
       "saves": null,
       "profile_views": null,
       "follower_delta": null
+    },
+    {
+      "posted_at": "2026-12-06T19:37:07.890952+00:00",
+      "title": "How a Touchscreen Knows Where Your Finger Is: The Magic of Capacitive Sensing",
+      "post_urn": "urn:li:share:7535427119393271808",
+      "visual_format": "text_only",
+      "measure_due_at": "2026-12-08T19:37:07.890952+00:00",
+      "impressions": null,
+      "reactions": null,
+      "comments": null,
+      "saves": null,
+      "profile_views": null,
+      "follower_delta": null
     }
   ]
 }
