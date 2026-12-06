@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "simmons bears",
     "cairo santos",
     "li:Agent Memory Architecture: Why AI Needs Its OpenTelemetry Moment",
     "bsky:What is a Logit? The Raw Quantities Driving Neural Networks",
@@ -499,7 +498,8 @@
     "bsky:OpenAI's matrix multiplication paper solved a harder problem in computer science",
     "bsky:What is a Vector Embedding?",
     "bsky:What is KV Cache in Large Language Models?",
-    "bsky:The bitter lesson for agent memory"
+    "bsky:The bitter lesson for agent memory",
+    "bsky:OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1239,7 +1239,8 @@
         "post:637571c1187bd93a217669714572c61eb99e253c299a29a48719608e96a733ff",
         "post:eab395318a7fd4303d25b5a447df1e9301a531ef315cf4bb85c62cf6972079c9",
         "post:efa1613c79362939cb786fa4dae79321f67731fb40837760d5f626164a464c9e",
-        "post:577fea1609ced5c639b685eb8e52ecfd6a3702434b8eb10127d051f518484408"
+        "post:577fea1609ced5c639b685eb8e52ecfd6a3702434b8eb10127d051f518484408",
+        "post:6c98dedeb8cd5a60c5144bd6f0400f291bf4bff3de1d99ec6fb57f49311d2d6e"
       ],
       "pending": [
         {
