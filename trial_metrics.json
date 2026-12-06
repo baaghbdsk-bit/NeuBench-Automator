@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-06T18:01:56.295228+00:00",
+    "last_updated": "2026-12-06T18:09:09.963645+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4348,
+    "total_cycles_executed": 4349,
     "original_posts_attempted": 1339,
     "original_posts_succeeded": 337,
     "replies_attempted": 847,
     "replies_succeeded": 62,
     "reposts_attempted": 173,
     "reposts_succeeded": 20,
-    "actions_skipped": 2892,
+    "actions_skipped": 2893,
     "failed_operations": 211,
     "ai_generation_requests": 1660,
     "ai_generation_failures": 51,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-03T09:02:23.463878+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction",
-      "content_preview": "",
-      "reason": "weak voice 5/10: {'pov': 2, 'stakes': 1, 'stance': 0, 'specificity': 2, 'clean_open': 0}",
-      "duration_s": 4.67
-    },
     {
       "timestamp": "2026-12-03T09:02:29.448460+00:00",
       "action_type": "reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 4.19
+    },
+    {
+      "timestamp": "2026-12-06T18:09:09.963611+00:00",
+      "action_type": "linkedin_peer_comment",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn Viral Engagement",
+      "content_preview": "LinkedIn session expired or requires login. LinkedIn browser session expired or requires login.",
+      "reason": "",
+      "duration_s": 12.09
     }
   ]
 }
