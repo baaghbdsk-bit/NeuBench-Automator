@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-06T02:01:52.852874+00:00",
+    "last_updated": "2026-12-06T02:21:12.691105+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4249,
+    "total_cycles_executed": 4250,
     "original_posts_attempted": 1308,
     "original_posts_succeeded": 337,
     "replies_attempted": 820,
@@ -19,16 +19,6 @@
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-02T17:02:05.959043+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-02T17:02:05.966125+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.84
+    },
+    {
+      "timestamp": "2026-12-06T02:21:12.691085+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@diaperfox.bsky.social",
+      "content_preview": "Type-in listings forced you to internalize memory layouts before writing logic. Today's abstraction layers hide those sp",
+      "reason": "",
+      "duration_s": 2.03
     }
   ]
 }
