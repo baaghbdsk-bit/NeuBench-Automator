@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "li:Agent Memory Architecture: Why AI Needs Its OpenTelemetry Moment",
     "bsky:What is a Logit? The Raw Quantities Driving Neural Networks",
     "shakira",
     "connor hellebuyck",
@@ -499,7 +498,8 @@
     "bsky:What is KV Cache in Large Language Models?",
     "bsky:The bitter lesson for agent memory",
     "bsky:OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-    "bsky:ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments"
+    "bsky:ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+    "bsky:YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1243,7 +1243,8 @@
         "post:efa1613c79362939cb786fa4dae79321f67731fb40837760d5f626164a464c9e",
         "post:577fea1609ced5c639b685eb8e52ecfd6a3702434b8eb10127d051f518484408",
         "post:6c98dedeb8cd5a60c5144bd6f0400f291bf4bff3de1d99ec6fb57f49311d2d6e",
-        "post:8fb5efe228296ecdf9d0b79ba350139d6bc5dba05d420180a882da9f3be76ad4"
+        "post:8fb5efe228296ecdf9d0b79ba350139d6bc5dba05d420180a882da9f3be76ad4",
+        "post:69de704c8a732a6c62c9a764bc8df03529436f4432dcbc5afadc3d6b2753ed38"
       ],
       "pending": [
         {

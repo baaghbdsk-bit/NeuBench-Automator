@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-06T09:03:31.916926+00:00",
+    "last_updated": "2026-12-06T10:02:16.019015+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4293,
-    "original_posts_attempted": 1321,
+    "total_cycles_executed": 4299,
+    "original_posts_attempted": 1323,
     "original_posts_succeeded": 337,
-    "replies_attempted": 831,
+    "replies_attempted": 833,
     "replies_succeeded": 62,
     "reposts_attempted": 171,
     "reposts_succeeded": 20,
-    "actions_skipped": 2839,
+    "actions_skipped": 2844,
     "failed_operations": 211,
-    "ai_generation_requests": 1659,
+    "ai_generation_requests": 1660,
     "ai_generation_failures": 51,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-03T01:02:34.932295+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-03T01:02:34.947219+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-03T01:02:39.998300+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Waymo is opening its robotaxi services to teens in 6 more cities",
-      "content_preview": "",
-      "reason": "weak voice 4/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
-      "duration_s": 5.05
-    },
-    {
-      "timestamp": "2026-12-03T01:03:33.034701+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/GoogleDeepMind/status/2127810443485851867",
-      "content_preview": "Can't wait to prompt engineering a cure for cancer only for it to hallucinate a glowing green protein and tell me my cel",
-      "reason": "",
-      "duration_s": 52.51
-    },
-    {
-      "timestamp": "2026-12-03T02:02:04.792835+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-03T02:02:04.815063+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-03T02:02:08.919424+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "Same energy as hoarding 400 open browser tabs of documentation for a framework you will never use.",
       "reason": "",
       "duration_s": 78.27
+    },
+    {
+      "timestamp": "2026-12-06T10:01:49.248711+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-06T10:01:49.271294+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-06T10:02:10.845682+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "content_preview": "I tried routing generated stems through our content filter and watched latency triple when checking mel-spectrogram diff",
+      "reason": "",
+      "duration_s": 21.57
+    },
+    {
+      "timestamp": "2026-12-06T10:02:15.993246+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-06T10:02:16.004670+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 4.4
+    },
+    {
+      "timestamp": "2026-12-06T10:02:16.018974+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 4.41
     }
   ]
 }
