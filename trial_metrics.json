@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-07T14:06:41.677878+00:00",
+    "last_updated": "2026-12-07T15:03:28.236243+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4475,
-    "original_posts_attempted": 1378,
+    "total_cycles_executed": 4479,
+    "original_posts_attempted": 1379,
     "original_posts_succeeded": 337,
-    "replies_attempted": 878,
-    "replies_succeeded": 66,
+    "replies_attempted": 879,
+    "replies_succeeded": 67,
     "reposts_attempted": 179,
     "reposts_succeeded": 21,
-    "actions_skipped": 3007,
+    "actions_skipped": 3010,
     "failed_operations": 212,
-    "ai_generation_requests": 1674,
+    "ai_generation_requests": 1675,
     "ai_generation_failures": 52,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-04T08:02:06.638098+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-04T08:02:06.647122+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 4.0
-    },
-    {
-      "timestamp": "2026-12-04T08:02:06.657570+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 4.01
-    },
-    {
-      "timestamp": "2026-12-04T08:49:18.218580+00:00",
-      "action_type": "linkedin_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "LinkedIn B2B",
-      "content_preview": "I wasted three days debugging a silent p99 tail latency regression on a large training run by assuming Ring-AllReduce wa",
-      "reason": "",
-      "duration_s": 38.25
-    },
     {
       "timestamp": "2026-12-04T09:02:45.495024+00:00",
       "action_type": "original_post",
@@ -5018,6 +4978,46 @@
       "content_preview": "LinkedIn session expired or requires login. LinkedIn browser session expired or requires login.",
       "reason": "",
       "duration_s": 14.86
+    },
+    {
+      "timestamp": "2026-12-07T15:02:44.882036+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-07T15:02:44.897949+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-07T15:02:44.904049+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-07T15:03:28.236206+00:00",
+      "action_type": "reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "https://x.com/paulg/status/2129529457778028678",
+      "content_preview": "Bro took the most dystopian capitalist answer and made it sound like an efficiency benchmark.",
+      "reason": "",
+      "duration_s": 42.82
     }
   ]
 }
