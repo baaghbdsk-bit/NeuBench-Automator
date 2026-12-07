@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-07T14:02:35.074295+00:00",
+    "last_updated": "2026-12-07T14:06:41.677878+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4474,
+    "total_cycles_executed": 4475,
     "original_posts_attempted": 1378,
     "original_posts_succeeded": 337,
     "replies_attempted": 878,
     "replies_succeeded": 66,
     "reposts_attempted": 179,
     "reposts_succeeded": 21,
-    "actions_skipped": 3006,
+    "actions_skipped": 3007,
     "failed_operations": 212,
     "ai_generation_requests": 1674,
     "ai_generation_failures": 52,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-04T08:02:01.940318+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores",
-      "content_preview": "",
-      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 4.4
-    },
     {
       "timestamp": "2026-12-04T08:02:06.638098+00:00",
       "action_type": "reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 4.95
+    },
+    {
+      "timestamp": "2026-12-07T14:06:41.677847+00:00",
+      "action_type": "linkedin_peer_comment",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn Viral Engagement",
+      "content_preview": "LinkedIn session expired or requires login. LinkedIn browser session expired or requires login.",
+      "reason": "",
+      "duration_s": 14.86
     }
   ]
 }
