@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:What is a Logit? The Raw Quantities Driving Neural Networks",
     "shakira",
     "connor hellebuyck",
     "li:Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
@@ -499,7 +498,8 @@
     "bsky:The bitter lesson for agent memory",
     "bsky:OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
     "bsky:ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
-    "bsky:YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"
+    "bsky:YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "bsky:Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -590,7 +590,8 @@
     "https://x.com/cursor_ai/status/2088249881718919393",
     "https://x.com/karpathy/status/2125779541952246039",
     "https://x.com/swyx/status/1281424520100737025",
-    "https://x.com/GoogleDeepMind/status/2127810443485851867"
+    "https://x.com/GoogleDeepMind/status/2127810443485851867",
+    "https://x.com/sama/status/2129644484980085159"
   ],
   "posted_tweet_hashes": [
     "11f42a9ddef263b8808ee39941519feb81f42c6eb9ac12f1324c64ef9bd72035",
@@ -1244,7 +1245,8 @@
         "post:577fea1609ced5c639b685eb8e52ecfd6a3702434b8eb10127d051f518484408",
         "post:6c98dedeb8cd5a60c5144bd6f0400f291bf4bff3de1d99ec6fb57f49311d2d6e",
         "post:8fb5efe228296ecdf9d0b79ba350139d6bc5dba05d420180a882da9f3be76ad4",
-        "post:69de704c8a732a6c62c9a764bc8df03529436f4432dcbc5afadc3d6b2753ed38"
+        "post:69de704c8a732a6c62c9a764bc8df03529436f4432dcbc5afadc3d6b2753ed38",
+        "post:bdf0101bdd05e8d87dd78864588eeb19fbe1e2b55b6c2879bbf888da15d86aa7"
       ],
       "pending": [
         {
