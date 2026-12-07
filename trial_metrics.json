@@ -1,74 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-07T03:03:34.762663+00:00",
+    "last_updated": "2026-12-07T04:02:56.594509+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4409,
-    "original_posts_attempted": 1357,
+    "total_cycles_executed": 4414,
+    "original_posts_attempted": 1359,
     "original_posts_succeeded": 337,
     "replies_attempted": 862,
     "replies_succeeded": 63,
-    "reposts_attempted": 176,
+    "reposts_attempted": 177,
     "reposts_succeeded": 21,
-    "actions_skipped": 2946,
+    "actions_skipped": 2951,
     "failed_operations": 211,
-    "ai_generation_requests": 1667,
+    "ai_generation_requests": 1669,
     "ai_generation_failures": 51,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-03T22:02:42.948681+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-03T22:02:42.964686+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-03T22:02:42.970391+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-03T22:03:41.679907+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/sama/status/2127481816756216165",
-      "content_preview": "Wild that 4 years ago we had a bumbling preview and today we have GPT-5 still hallucinating my grandma's birthday while ",
-      "reason": "",
-      "duration_s": 58.2
-    },
-    {
-      "timestamp": "2026-12-03T23:02:07.189806+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-03T23:02:07.211967+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4968,56 @@
       "content_preview": "Blink twice if the AGI safety committee made you write this while staring at a wall of H100 invoices.",
       "reason": "",
       "duration_s": 60.66
+    },
+    {
+      "timestamp": "2026-12-07T04:02:24.992554+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-07T04:02:25.007334+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-07T04:02:29.467456+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Making open-source models reliable research assistants for mathematicians",
+      "content_preview": "",
+      "reason": "weak voice 2/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 0, 'clean_open': 0}",
+      "duration_s": 4.45
+    },
+    {
+      "timestamp": "2026-12-07T04:02:56.585792+00:00",
+      "action_type": "quote_tweet",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "AnthropicAI",
+      "content_preview": "",
+      "reason": "unsourced number: 47 seconds",
+      "duration_s": 26.6
+    },
+    {
+      "timestamp": "2026-12-07T04:02:56.594487+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 26.61
     }
   ]
 }
