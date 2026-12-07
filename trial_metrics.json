@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-07T13:03:38.364211+00:00",
+    "last_updated": "2026-12-07T13:24:00.482535+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4467,
+    "total_cycles_executed": 4468,
     "original_posts_attempted": 1376,
     "original_posts_succeeded": 337,
     "replies_attempted": 876,
     "replies_succeeded": 66,
     "reposts_attempted": 179,
     "reposts_succeeded": 21,
-    "actions_skipped": 2999,
+    "actions_skipped": 3000,
     "failed_operations": 212,
     "ai_generation_requests": 1674,
     "ai_generation_failures": 52,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-04T07:38:49.953551+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-04T07:38:59.390450+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 41.5
+    },
+    {
+      "timestamp": "2026-12-07T13:24:00.482502+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "animeserbia.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 2.03
     }
   ]
 }
