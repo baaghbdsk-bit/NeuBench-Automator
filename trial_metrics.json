@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-07T07:02:17.501780+00:00",
+    "last_updated": "2026-12-07T07:09:06.171388+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4430,
-    "original_posts_attempted": 1364,
+    "total_cycles_executed": 4434,
+    "original_posts_attempted": 1365,
     "original_posts_succeeded": 337,
-    "replies_attempted": 867,
-    "replies_succeeded": 64,
+    "replies_attempted": 868,
+    "replies_succeeded": 65,
     "reposts_attempted": 177,
     "reposts_succeeded": 21,
-    "actions_skipped": 2965,
+    "actions_skipped": 2968,
     "failed_operations": 211,
-    "ai_generation_requests": 1671,
+    "ai_generation_requests": 1672,
     "ai_generation_failures": 51,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-04T01:17:44.848060+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 5.2
-    },
-    {
-      "timestamp": "2026-12-04T02:02:00.646105+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-04T02:02:00.666444+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-04T02:02:09.959635+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs",
-      "content_preview": "",
-      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 9.29
-    },
     {
       "timestamp": "2026-12-04T02:02:14.674350+00:00",
       "action_type": "reply",
@@ -5018,6 +4978,46 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 4.04
+    },
+    {
+      "timestamp": "2026-12-07T07:08:23.513364+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-07T07:08:23.534627+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-07T07:08:23.541820+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-07T07:09:06.171345+00:00",
+      "action_type": "reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "https://x.com/demishassabis/status/2125663033993437651",
+      "content_preview": "Nothing says \"we solved reasoning\" quite like naming your fallback model after an energy drink found on the bottom shelf",
+      "reason": "",
+      "duration_s": 42.13
     }
   ]
 }
