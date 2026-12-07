@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-07T00:03:03.802234+00:00",
+    "last_updated": "2026-12-07T00:34:55.442661+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4391,
+    "total_cycles_executed": 4392,
     "original_posts_attempted": 1352,
     "original_posts_succeeded": 337,
     "replies_attempted": 857,
     "replies_succeeded": 62,
     "reposts_attempted": 176,
     "reposts_succeeded": 21,
-    "actions_skipped": 2932,
+    "actions_skipped": 2933,
     "failed_operations": 211,
     "ai_generation_requests": 1663,
     "ai_generation_failures": 51,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-03T19:23:45.957142+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-03T19:23:45.972482+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "Paying $20/month to an AI so it can figure out how to cancel your $15/month AI subscriptions is peak 2026 macroeconomics",
       "reason": "",
       "duration_s": 48.74
+    },
+    {
+      "timestamp": "2026-12-07T00:34:55.442634+00:00",
+      "action_type": "linkedin_peer_comment",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn Viral Engagement",
+      "content_preview": "LinkedIn session expired or requires login. LinkedIn browser session expired or requires login.",
+      "reason": "",
+      "duration_s": 12.69
     }
   ]
 }
