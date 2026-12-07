@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "connor hellebuyck",
     "li:Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
     "bsky:The Last Mile to the Real World: Agent-Native Primitives as Reusable Building Blocks for Solving Real-World Tasks",
     "ben stiller",
@@ -499,7 +498,8 @@
     "bsky:ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
     "bsky:YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
     "bsky:Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "bsky:LLM UI smells and how to avoid them"
+    "bsky:LLM UI smells and how to avoid them",
+    "bsky:What is a Logit? The Raw Scoring Engine Behind AI Decision-Making"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -566,7 +566,8 @@
     "https://x.com/OpenAI/status/2128337212819357795",
     "https://x.com/AndrewYNg/status/2127895067151225017",
     "https://x.com/demishassabis/status/2127850794989109276",
-    "https://x.com/paulg/status/2128885562673185243"
+    "https://x.com/paulg/status/2128885562673185243",
+    "https://x.com/AnthropicAI/status/2129264898932899987"
   ],
   "reposted_urls": [
     "https://x.com/ndtv/status/2113019999380193613",
@@ -1247,7 +1248,8 @@
         "post:8fb5efe228296ecdf9d0b79ba350139d6bc5dba05d420180a882da9f3be76ad4",
         "post:69de704c8a732a6c62c9a764bc8df03529436f4432dcbc5afadc3d6b2753ed38",
         "post:bdf0101bdd05e8d87dd78864588eeb19fbe1e2b55b6c2879bbf888da15d86aa7",
-        "post:fbcb40e35845ed1f942e53b16d8d0f2b1285f63966496a90b515ec78655e1168"
+        "post:fbcb40e35845ed1f942e53b16d8d0f2b1285f63966496a90b515ec78655e1168",
+        "post:07d9b61c791224f7eb5f065d0d4cd347779a10525b653c647bef558f18fe612e"
       ],
       "pending": [
         {
