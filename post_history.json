@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "ben stiller",
     "darius acuff jr.",
     "li:Agent memory needs its OpenTelemetry moment",
     "bsky:A Critique of GPUI",
@@ -499,7 +498,8 @@
     "bsky:LLM UI smells and how to avoid them",
     "bsky:What is a Logit? The Raw Scoring Engine Behind AI Decision-Making",
     "bsky:Robots Should Not Start Over",
-    "bsky:PAT: A Local Physical Agent That Teaches Its Own VLA"
+    "bsky:PAT: A Local Physical Agent That Teaches Its Own VLA",
+    "bsky:Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1256,7 +1256,8 @@
         "post:fbcb40e35845ed1f942e53b16d8d0f2b1285f63966496a90b515ec78655e1168",
         "post:07d9b61c791224f7eb5f065d0d4cd347779a10525b653c647bef558f18fe612e",
         "post:34b419717978352dfbbe9df196b6052eec1de96109062b34dfd5816118998f86",
-        "post:a9897abb2def5475a3f78ba64232bd0fab38988d0bcbdf280b15d2f1d624eb10"
+        "post:a9897abb2def5475a3f78ba64232bd0fab38988d0bcbdf280b15d2f1d624eb10",
+        "post:55a28bcd0a47756790f8286ed2308bab857945f8c81182580a63baf3ecab47b4"
       ],
       "pending": [
         {
