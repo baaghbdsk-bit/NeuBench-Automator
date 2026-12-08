@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-08T08:03:23.662739+00:00",
+    "last_updated": "2026-12-08T09:03:29.276523+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4583,
-    "original_posts_attempted": 1412,
+    "total_cycles_executed": 4587,
+    "original_posts_attempted": 1413,
     "original_posts_succeeded": 337,
-    "replies_attempted": 906,
-    "replies_succeeded": 69,
+    "replies_attempted": 907,
+    "replies_succeeded": 70,
     "reposts_attempted": 184,
     "reposts_succeeded": 22,
-    "actions_skipped": 3105,
+    "actions_skipped": 3108,
     "failed_operations": 213,
-    "ai_generation_requests": 1690,
+    "ai_generation_requests": 1692,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-05T00:02:05.104672+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 3.88
-    },
-    {
-      "timestamp": "2026-12-05T01:02:29.501521+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-05T01:02:29.516272+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-05T01:02:44.443844+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "content_preview": "",
-      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 14.92
-    },
     {
       "timestamp": "2026-12-05T01:04:06.730466+00:00",
       "action_type": "reply",
@@ -5018,6 +4978,46 @@
       "content_preview": "Step 1: Write a prompt. Step 2: Hope the model doesn't hallucinate. There's your entire AI engineering curriculum.",
       "reason": "",
       "duration_s": 44.6
+    },
+    {
+      "timestamp": "2026-12-08T09:02:04.537362+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-08T09:02:04.551965+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-08T09:02:10.853460+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Demystifying FlashAttention: IO-Awareness in Transformer Memory Hierarchies",
+      "content_preview": "",
+      "reason": "unsourced number: 90%",
+      "duration_s": 6.3
+    },
+    {
+      "timestamp": "2026-12-08T09:03:29.276478+00:00",
+      "action_type": "reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "https://x.com/sama/status/2129286759980941733",
+      "content_preview": "Nothing brings two rival non-profits together quite like realizing enterprise sales pay better than saving humanity.",
+      "reason": "",
+      "duration_s": 77.91
     }
   ]
 }
