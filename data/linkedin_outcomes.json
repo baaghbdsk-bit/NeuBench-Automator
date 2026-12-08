@@ -234,6 +234,19 @@
       "saves": null,
       "profile_views": null,
       "follower_delta": null
+    },
+    {
+      "posted_at": "2026-12-08T22:43:37.054569+00:00",
+      "title": "How Continuous Batching Powers Real-Time LLM Inference",
+      "post_urn": "urn:li:share:7536198827062763521",
+      "visual_format": "text_only",
+      "measure_due_at": "2026-12-10T22:43:37.054569+00:00",
+      "impressions": null,
+      "reactions": null,
+      "comments": null,
+      "saves": null,
+      "profile_views": null,
+      "follower_delta": null
     }
   ]
 }

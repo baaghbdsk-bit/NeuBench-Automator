@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-08T00:56:10.773376+00:00",
+  "last_success_at": "2026-12-08T22:43:37.054569+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1382,6 +1382,16 @@
       "posted_at": "2026-12-08T00:56:10.773376+00:00",
       "post_urn": "urn:li:share:7535869799781023745",
       "visual_format": "animated_flow_gif"
+    },
+    {
+      "topic_key": "title:ce01ef6900a01a823d6798d89f090eb9",
+      "title": "How Continuous Batching Powers Real-Time LLM Inference",
+      "url": "",
+      "content_hash": "8aa7deec6875f65208ebe6ead72730b9",
+      "status": "success",
+      "posted_at": "2026-12-08T22:43:37.054569+00:00",
+      "post_urn": "urn:li:share:7536198827062763521",
+      "visual_format": "text_only"
     }
   ],
   "posted_titles": [
@@ -1522,6 +1532,7 @@
     "li:Agentic Workflows vs. Traditional RAG: The Evolution of LLM Problem-Solving",
     "li:What is Asynchronous Kernel Launch and Stream Semantics in CUDA?",
     "li:How a Touchscreen Knows Where Your Finger Is: The Magic of Capacitive Sensing",
-    "li:Zero-Copy Pipeline Parallelism: Pipelining Megawatt LLM Inference Without Inter-GPU Memory Copies"
+    "li:Zero-Copy Pipeline Parallelism: Pipelining Megawatt LLM Inference Without Inter-GPU Memory Copies",
+    "li:How Continuous Batching Powers Real-Time LLM Inference"
   ]
 }
