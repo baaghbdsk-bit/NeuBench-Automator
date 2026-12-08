@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-08T09:03:29.276523+00:00",
+    "last_updated": "2026-12-08T10:02:20.954836+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4587,
-    "original_posts_attempted": 1413,
+    "total_cycles_executed": 4593,
+    "original_posts_attempted": 1415,
     "original_posts_succeeded": 337,
-    "replies_attempted": 907,
+    "replies_attempted": 909,
     "replies_succeeded": 70,
     "reposts_attempted": 184,
     "reposts_succeeded": 22,
-    "actions_skipped": 3108,
+    "actions_skipped": 3114,
     "failed_operations": 213,
-    "ai_generation_requests": 1692,
+    "ai_generation_requests": 1693,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-05T01:04:06.730466+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/MistralAI/status/2128490064321679480",
-      "content_preview": "Can’t wait to benchmark Crashtral on my local Mac Studio just to watch it hallucinate a frontal collision into a nonexis",
-      "reason": "",
-      "duration_s": 81.74
-    },
-    {
-      "timestamp": "2026-12-05T02:02:20.149070+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-05T02:02:20.164083+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-05T02:02:27.507178+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "content_preview": "",
-      "reason": "weak voice 3/10: {'pov': 2, 'stakes': 1, 'stance': 0, 'specificity': 0, 'clean_open': 0}",
-      "duration_s": 7.34
-    },
-    {
-      "timestamp": "2026-12-05T02:03:16.941939+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/AIatMeta/status/2119853591703998787",
-      "content_preview": "Another \"small and efficient\" model that somehow requires an H200 cluster just to remember its own system prompt.",
-      "reason": "",
-      "duration_s": 48.93
-    },
-    {
-      "timestamp": "2026-12-05T02:54:49.949753+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@opfuchs.gay",
-      "content_preview": "Which specific paper or architecture do you find most applicable to current inference latency bottlenecks? #MachineLearn",
-      "reason": "",
-      "duration_s": 1.96
-    },
     {
       "timestamp": "2026-12-05T03:02:03.042415+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "Nothing brings two rival non-profits together quite like realizing enterprise sales pay better than saving humanity.",
       "reason": "",
       "duration_s": 77.91
+    },
+    {
+      "timestamp": "2026-12-08T10:01:58.968555+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-08T10:01:58.991376+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-08T10:02:15.981213+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "VSurf: Feed-forward Visual Surface Learning with Structured Scene States",
+      "content_preview": "",
+      "reason": "weak voice 5/10: {'pov': 2, 'stakes': 1, 'stance': 0, 'specificity': 2, 'clean_open': 0}",
+      "duration_s": 16.98
+    },
+    {
+      "timestamp": "2026-12-08T10:02:20.936577+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-08T10:02:20.945086+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 4.14
+    },
+    {
+      "timestamp": "2026-12-08T10:02:20.954804+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 4.15
     }
   ]
 }
