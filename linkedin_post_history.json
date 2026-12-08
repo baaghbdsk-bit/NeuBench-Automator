@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-06T19:37:07.890952+00:00",
+  "last_success_at": "2026-12-08T00:56:10.773376+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1372,6 +1372,16 @@
       "posted_at": "2026-12-06T19:37:07.890952+00:00",
       "post_urn": "urn:li:share:7535427119393271808",
       "visual_format": "text_only"
+    },
+    {
+      "topic_key": "title:1229393a7df82a9782a3556901d93368",
+      "title": "Zero-Copy Pipeline Parallelism: Pipelining Megawatt LLM Inference Without Inter-GPU Memory Copies",
+      "url": "",
+      "content_hash": "6f42d5221ab9726cd25d4476368f2910",
+      "status": "success",
+      "posted_at": "2026-12-08T00:56:10.773376+00:00",
+      "post_urn": "urn:li:share:7535869799781023745",
+      "visual_format": "animated_flow_gif"
     }
   ],
   "posted_titles": [
@@ -1511,6 +1521,7 @@
     "li:NCCL Ring-AllReduce vs. Hierarchical Tree-AllReduce: Scaling LLM Distributed Training Bottlenecks",
     "li:Agentic Workflows vs. Traditional RAG: The Evolution of LLM Problem-Solving",
     "li:What is Asynchronous Kernel Launch and Stream Semantics in CUDA?",
-    "li:How a Touchscreen Knows Where Your Finger Is: The Magic of Capacitive Sensing"
+    "li:How a Touchscreen Knows Where Your Finger Is: The Magic of Capacitive Sensing",
+    "li:Zero-Copy Pipeline Parallelism: Pipelining Megawatt LLM Inference Without Inter-GPU Memory Copies"
   ]
 }

@@ -221,6 +221,19 @@
       "saves": null,
       "profile_views": null,
       "follower_delta": null
+    },
+    {
+      "posted_at": "2026-12-08T00:56:10.773376+00:00",
+      "title": "Zero-Copy Pipeline Parallelism: Pipelining Megawatt LLM Inference Without Inter-GPU Memory Copies",
+      "post_urn": "urn:li:share:7535869799781023745",
+      "visual_format": "animated_flow_gif",
+      "measure_due_at": "2026-12-10T00:56:10.773376+00:00",
+      "impressions": null,
+      "reactions": null,
+      "comments": null,
+      "saves": null,
+      "profile_views": null,
+      "follower_delta": null
     }
   ]
 }

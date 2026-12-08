@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-08T00:02:08.971986+00:00",
+    "last_updated": "2026-12-08T00:56:10.781138+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4531,
+    "total_cycles_executed": 4532,
     "original_posts_attempted": 1396,
     "original_posts_succeeded": 337,
     "replies_attempted": 893,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 21,
     "actions_skipped": 3060,
     "failed_operations": 212,
-    "ai_generation_requests": 1677,
+    "ai_generation_requests": 1678,
     "ai_generation_failures": 52,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-04T17:02:16.057142+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.84
-    },
     {
       "timestamp": "2026-12-04T17:02:16.064668+00:00",
       "action_type": "original_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 4.16
+    },
+    {
+      "timestamp": "2026-12-08T00:56:10.781122+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "I spent last week ripping traditional host-device staging buffers out of our inference loop because PCIe bottlenecks wer",
+      "reason": "",
+      "duration_s": 84.11
     }
   ]
 }
