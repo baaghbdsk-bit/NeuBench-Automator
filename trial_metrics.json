@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-08T04:36:02.838235+00:00",
+    "last_updated": "2026-12-08T05:03:22.300665+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4563,
-    "original_posts_attempted": 1406,
+    "total_cycles_executed": 4567,
+    "original_posts_attempted": 1407,
     "original_posts_succeeded": 337,
-    "replies_attempted": 901,
-    "replies_succeeded": 68,
+    "replies_attempted": 902,
+    "replies_succeeded": 69,
     "reposts_attempted": 183,
     "reposts_succeeded": 21,
-    "actions_skipped": 3088,
+    "actions_skipped": 3091,
     "failed_operations": 213,
-    "ai_generation_requests": 1684,
+    "ai_generation_requests": 1686,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-04T21:02:10.707278+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 5.01
-    },
-    {
-      "timestamp": "2026-12-04T21:02:10.716447+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 5.01
-    },
-    {
-      "timestamp": "2026-12-04T22:01:50.696386+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-04T22:01:50.720430+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (2/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-04T22:01:50.730904+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +4978,46 @@
       "content_preview": "LinkedIn session expired or requires login. LinkedIn browser session expired or requires login.",
       "reason": "",
       "duration_s": 17.71
+    },
+    {
+      "timestamp": "2026-12-08T05:02:31.352554+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-08T05:02:31.369593+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-08T05:02:35.855764+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "JELLO: Learning to Loop Diffusion Transformers for Reward Alignment",
+      "content_preview": "",
+      "reason": "weak voice 5/10: {'pov': 2, 'stakes': 1, 'stance': 0, 'specificity': 2, 'clean_open': 0}",
+      "duration_s": 4.48
+    },
+    {
+      "timestamp": "2026-12-08T05:03:22.300631+00:00",
+      "action_type": "reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "https://x.com/sama/status/2129644484980085159",
+      "content_preview": "Nothing says economic freedom like paying a trillion-dollar company twenty bucks a month so its digital assistant can ca",
+      "reason": "",
+      "duration_s": 45.91
     }
   ]
 }
