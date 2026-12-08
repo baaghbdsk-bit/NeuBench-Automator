@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "li:Agent memory needs its OpenTelemetry moment",
     "bsky:A Critique of GPUI",
     "అశుతోష్ శర్మ",
     "li:CPU vs. GPU: The Marathon Runner vs. The Mega-Crowd of Artists",
@@ -499,7 +498,8 @@
     "bsky:Robots Should Not Start Over",
     "bsky:PAT: A Local Physical Agent That Teaches Its Own VLA",
     "bsky:Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
-    "bsky:Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons"
+    "bsky:Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons",
+    "bsky:DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1261,7 +1261,8 @@
         "post:34b419717978352dfbbe9df196b6052eec1de96109062b34dfd5816118998f86",
         "post:a9897abb2def5475a3f78ba64232bd0fab38988d0bcbdf280b15d2f1d624eb10",
         "post:55a28bcd0a47756790f8286ed2308bab857945f8c81182580a63baf3ecab47b4",
-        "post:8b188b0e8f532a966f96495fa631e5f0ba30e6c46907801cd00fcf05a6a9e8e8"
+        "post:8b188b0e8f532a966f96495fa631e5f0ba30e6c46907801cd00fcf05a6a9e8e8",
+        "post:883cdb2a200450d7a20073c0e1146bc9ba891a1207d58f0e880ecb799b8d72b0"
       ],
       "pending": [
         {
