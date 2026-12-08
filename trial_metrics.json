@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-08T04:02:13.492241+00:00",
+    "last_updated": "2026-12-08T04:23:53.312647+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4561,
+    "total_cycles_executed": 4562,
     "original_posts_attempted": 1406,
     "original_posts_succeeded": 337,
     "replies_attempted": 901,
@@ -19,16 +19,6 @@
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-04T21:02:04.962673+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-04T21:02:10.699248+00:00",
       "action_type": "reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 4.08
+    },
+    {
+      "timestamp": "2026-12-08T04:23:53.312615+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@animeserbia.bsky.social",
+      "content_preview": "Unstructured knowledge graphs built from fan wikis are surprisingly good stress tests for relation extraction pipelines.",
+      "reason": "",
+      "duration_s": 2.71
     }
   ]
 }
