@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-08T18:24:41.476653+00:00",
+    "last_updated": "2026-12-08T18:59:23.066500+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4648,
+    "total_cycles_executed": 4649,
     "original_posts_attempted": 1433,
     "original_posts_succeeded": 337,
     "replies_attempted": 925,
     "replies_succeeded": 70,
     "reposts_attempted": 186,
     "reposts_succeeded": 22,
-    "actions_skipped": 3167,
+    "actions_skipped": 3168,
     "failed_operations": 213,
     "ai_generation_requests": 1694,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-05T11:01:52.737274+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-05T11:01:57.499384+00:00",
       "action_type": "reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "Offloading execution to local deterministic runtimes while restricting the LLM to tool selection is the right split for ",
       "reason": "",
       "duration_s": 3.44
+    },
+    {
+      "timestamp": "2026-12-08T18:59:23.066472+00:00",
+      "action_type": "linkedin_peer_comment",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn Viral Engagement",
+      "content_preview": "LinkedIn session expired or requires login. LinkedIn browser session expired or requires login.",
+      "reason": "",
+      "duration_s": 29.98
     }
   ]
 }
