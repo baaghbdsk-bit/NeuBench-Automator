@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-08T04:23:53.312647+00:00",
+    "last_updated": "2026-12-08T04:36:02.838235+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4562,
+    "total_cycles_executed": 4563,
     "original_posts_attempted": 1406,
     "original_posts_succeeded": 337,
     "replies_attempted": 901,
     "replies_succeeded": 68,
     "reposts_attempted": 183,
     "reposts_succeeded": 21,
-    "actions_skipped": 3087,
+    "actions_skipped": 3088,
     "failed_operations": 213,
     "ai_generation_requests": 1684,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-04T21:02:10.699248+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
     {
       "timestamp": "2026-12-04T21:02:10.707278+00:00",
       "action_type": "reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "Unstructured knowledge graphs built from fan wikis are surprisingly good stress tests for relation extraction pipelines.",
       "reason": "",
       "duration_s": 2.71
+    },
+    {
+      "timestamp": "2026-12-08T04:36:02.838204+00:00",
+      "action_type": "linkedin_peer_comment",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn Viral Engagement",
+      "content_preview": "LinkedIn session expired or requires login. LinkedIn browser session expired or requires login.",
+      "reason": "",
+      "duration_s": 17.71
     }
   ]
 }
