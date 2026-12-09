@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "li:CPU vs. GPU: The Marathon Runner vs. The Mega-Crowd of Artists",
     "bsky:Frontier3DBench: Benchmarking Coding Agents for 3D Creation across Objects, Scenes, and Interactive Open Worlds",
     "michaella love is blind",
     "li:Agentic Workflows vs. Static RAG: The Evolution of AI Problem-Solving",
@@ -499,7 +498,8 @@
     "bsky:Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons",
     "bsky:DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
     "bsky:Constant-Storage Procedural Neural Synthesis via Complex Quadratic Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation",
-    "bsky:What is a Logit? The Raw Probabilities Behind AI"
+    "bsky:What is a Logit? The Raw Probabilities Behind AI",
+    "bsky:What is a KV Cache? The Secret to Fast LLM Generation"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1265,7 +1265,8 @@
         "post:8b188b0e8f532a966f96495fa631e5f0ba30e6c46907801cd00fcf05a6a9e8e8",
         "post:883cdb2a200450d7a20073c0e1146bc9ba891a1207d58f0e880ecb799b8d72b0",
         "post:8b9dbfa4174ddc20894e74ea4d8a8c7e338aba70b8476947311faed1d04e8f66",
-        "post:921f720375bed93324edcc13ba11b7a5ad0cafbfde44be19fb19ded9cd2f3e80"
+        "post:921f720375bed93324edcc13ba11b7a5ad0cafbfde44be19fb19ded9cd2f3e80",
+        "post:ce823021db1c5941462382985e1b346e9f1036551fbcbd93b2f1f2104390624f"
       ],
       "pending": [
         {
