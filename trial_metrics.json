@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-09T10:02:06.868293+00:00",
+    "last_updated": "2026-12-09T11:02:12.818660+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4744,
-    "original_posts_attempted": 1464,
+    "total_cycles_executed": 4750,
+    "original_posts_attempted": 1466,
     "original_posts_succeeded": 337,
-    "replies_attempted": 951,
+    "replies_attempted": 953,
     "replies_succeeded": 71,
     "reposts_attempted": 190,
     "reposts_succeeded": 22,
-    "actions_skipped": 3257,
+    "actions_skipped": 3263,
     "failed_operations": 213,
     "ai_generation_requests": 1705,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-06T02:01:43.238158+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-06T02:01:48.473828+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "The bitter lesson for agent memory",
-      "content_preview": "I stopped indexing full chat histories into vector DBs for agents because semantic search kept missing crucial procedura",
-      "reason": "",
-      "duration_s": 5.23
-    },
-    {
-      "timestamp": "2026-12-06T02:01:52.818038+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-06T02:01:52.831561+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.82
-    },
-    {
-      "timestamp": "2026-12-06T02:01:52.852852+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 3.84
-    },
-    {
-      "timestamp": "2026-12-06T02:21:12.691085+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@diaperfox.bsky.social",
-      "content_preview": "Type-in listings forced you to internalize memory layouts before writing logic. Today's abstraction layers hide those sp",
-      "reason": "",
-      "duration_s": 2.03
-    },
     {
       "timestamp": "2026-12-06T03:01:54.150336+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 4.05
+    },
+    {
+      "timestamp": "2026-12-09T11:02:07.906168+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T11:02:07.946823+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-09T11:02:07.959633+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T11:02:12.782335+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-09T11:02:12.810414+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 4.25
+    },
+    {
+      "timestamp": "2026-12-09T11:02:12.818640+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 4.26
     }
   ]
 }
