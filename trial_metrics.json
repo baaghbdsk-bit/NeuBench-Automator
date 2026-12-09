@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-09T15:02:07.117586+00:00",
+    "last_updated": "2026-12-09T16:02:26.727086+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4772,
-    "original_posts_attempted": 1473,
+    "total_cycles_executed": 4778,
+    "original_posts_attempted": 1475,
     "original_posts_succeeded": 337,
-    "replies_attempted": 959,
+    "replies_attempted": 960,
     "replies_succeeded": 72,
-    "reposts_attempted": 191,
+    "reposts_attempted": 192,
     "reposts_succeeded": 22,
-    "actions_skipped": 3284,
+    "actions_skipped": 3290,
     "failed_operations": 213,
     "ai_generation_requests": 1706,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-06T06:39:13.254316+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-06T06:39:13.277765+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-06T06:39:18.112367+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
-      "content_preview": "I used to think LLM agents were overkill for scene reconstruction until I watched one drop coordinate consistency across",
-      "reason": "",
-      "duration_s": 4.83
-    },
-    {
-      "timestamp": "2026-12-06T06:39:23.832323+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-06T06:39:23.839521+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 5.06
-    },
-    {
-      "timestamp": "2026-12-06T06:39:23.847704+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 5.07
-    },
     {
       "timestamp": "2026-12-06T07:02:08.525454+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.91
+    },
+    {
+      "timestamp": "2026-12-09T16:02:20.435153+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T16:02:20.461157+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-09T16:02:20.469774+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T16:02:26.707856+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-09T16:02:26.717055+00:00",
+      "action_type": "quote_tweet",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unquoted trending tweet found",
+      "duration_s": 5.43
+    },
+    {
+      "timestamp": "2026-12-09T16:02:26.727068+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 5.44
     }
   ]
 }
