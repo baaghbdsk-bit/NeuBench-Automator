@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-09T05:02:00.927367+00:00",
+    "last_updated": "2026-12-09T05:45:06.921057+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4719,
+    "total_cycles_executed": 4720,
     "original_posts_attempted": 1456,
     "original_posts_succeeded": 337,
     "replies_attempted": 944,
     "replies_succeeded": 71,
     "reposts_attempted": 189,
     "reposts_succeeded": 22,
-    "actions_skipped": 3232,
+    "actions_skipped": 3233,
     "failed_operations": 213,
     "ai_generation_requests": 1703,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-05T22:01:43.955823+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-05T22:01:43.963056+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 4.15
+    },
+    {
+      "timestamp": "2026-12-09T05:45:06.921028+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "techcrunch.com",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 2.04
     }
   ]
 }
