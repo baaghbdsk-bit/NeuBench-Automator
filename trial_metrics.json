@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-10T12:02:11.305412+00:00",
+    "last_updated": "2026-12-10T13:03:06.107298+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4908,
-    "original_posts_attempted": 1517,
+    "total_cycles_executed": 4912,
+    "original_posts_attempted": 1518,
     "original_posts_succeeded": 337,
-    "replies_attempted": 996,
-    "replies_succeeded": 72,
+    "replies_attempted": 997,
+    "replies_succeeded": 73,
     "reposts_attempted": 198,
     "reposts_succeeded": 22,
-    "actions_skipped": 3414,
+    "actions_skipped": 3417,
     "failed_operations": 213,
-    "ai_generation_requests": 1714,
+    "ai_generation_requests": 1715,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-07T03:03:34.762623+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/AnthropicAI/status/2129264898932899987",
-      "content_preview": "Blink twice if the AGI safety committee made you write this while staring at a wall of H100 invoices.",
-      "reason": "",
-      "duration_s": 60.66
-    },
-    {
-      "timestamp": "2026-12-07T04:02:24.992554+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-07T04:02:25.007334+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-07T04:02:29.467456+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Making open-source models reliable research assistants for mathematicians",
-      "content_preview": "",
-      "reason": "weak voice 2/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 0, 'clean_open': 0}",
-      "duration_s": 4.45
-    },
     {
       "timestamp": "2026-12-07T04:02:56.585792+00:00",
       "action_type": "quote_tweet",
@@ -5018,6 +4978,46 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 5.18
+    },
+    {
+      "timestamp": "2026-12-10T13:02:08.410224+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-10T13:02:08.436917+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-10T13:02:08.445479+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-10T13:03:06.107247+00:00",
+      "action_type": "reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "https://x.com/OpenAI/status/2130769873542205743",
+      "content_preview": "Can’t wait to read the 40-page ESG report explaining why my prompt asking it to rewrite an email in a pirate voice requi",
+      "reason": "",
+      "duration_s": 56.93
     }
   ]
 }
