@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-10T01:02:09.058275+00:00",
+    "last_updated": "2026-12-10T01:53:45.582102+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4840,
+    "total_cycles_executed": 4841,
     "original_posts_attempted": 1495,
     "original_posts_succeeded": 337,
     "replies_attempted": 977,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 22,
     "actions_skipped": 3350,
     "failed_operations": 213,
-    "ai_generation_requests": 1708,
+    "ai_generation_requests": 1709,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-06T17:01:46.164515+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.81
-    },
     {
       "timestamp": "2026-12-06T17:01:46.171394+00:00",
       "action_type": "original_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 4.01
+    },
+    {
+      "timestamp": "2026-12-10T01:53:45.582087+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "I broke my production vector search pipeline last month because I trusted the default HNSW graph construction parameters",
+      "reason": "",
+      "duration_s": 26.68
     }
   ]
 }

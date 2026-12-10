@@ -247,6 +247,19 @@
       "saves": null,
       "profile_views": null,
       "follower_delta": null
+    },
+    {
+      "posted_at": "2026-12-10T01:53:45.574930+00:00",
+      "title": "How Embedding Models and Vector Databases Work Under the Hood",
+      "post_urn": "urn:li:ugcPost:7536609065360076800",
+      "visual_format": "notebook_carousel",
+      "measure_due_at": "2026-12-12T01:53:45.574930+00:00",
+      "impressions": null,
+      "reactions": null,
+      "comments": null,
+      "saves": null,
+      "profile_views": null,
+      "follower_delta": null
     }
   ]
 }

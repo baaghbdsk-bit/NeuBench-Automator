@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-08T22:43:37.054569+00:00",
+  "last_success_at": "2026-12-10T01:53:45.574930+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1392,6 +1392,16 @@
       "posted_at": "2026-12-08T22:43:37.054569+00:00",
       "post_urn": "urn:li:share:7536198827062763521",
       "visual_format": "text_only"
+    },
+    {
+      "topic_key": "title:dbe3271085cc8ab002d48c6e629fc28e",
+      "title": "How Embedding Models and Vector Databases Work Under the Hood",
+      "url": "",
+      "content_hash": "320431bcccdf3dd0eb761a58a537dea7",
+      "status": "success",
+      "posted_at": "2026-12-10T01:53:45.574930+00:00",
+      "post_urn": "urn:li:ugcPost:7536609065360076800",
+      "visual_format": "notebook_carousel"
     }
   ],
   "posted_titles": [
@@ -1533,6 +1543,7 @@
     "li:What is Asynchronous Kernel Launch and Stream Semantics in CUDA?",
     "li:How a Touchscreen Knows Where Your Finger Is: The Magic of Capacitive Sensing",
     "li:Zero-Copy Pipeline Parallelism: Pipelining Megawatt LLM Inference Without Inter-GPU Memory Copies",
-    "li:How Continuous Batching Powers Real-Time LLM Inference"
+    "li:How Continuous Batching Powers Real-Time LLM Inference",
+    "li:How Embedding Models and Vector Databases Work Under the Hood"
   ]
 }
