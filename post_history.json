@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "michaella love is blind",
     "li:Agentic Workflows vs. Static RAG: The Evolution of AI Problem-Solving",
     "bsky:Demystifying GPU Tensor Cores and Mixed-Precision MMA",
     "steve sarkisian texas longhorns comments",
@@ -499,7 +498,8 @@
     "bsky:Constant-Storage Procedural Neural Synthesis via Complex Quadratic Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation",
     "bsky:What is a Logit? The Raw Probabilities Behind AI",
     "bsky:What is a KV Cache? The Secret to Fast LLM Generation",
-    "bsky:What is a Logit? The Raw Engine Behind AI Probabilities"
+    "bsky:What is a Logit? The Raw Engine Behind AI Probabilities",
+    "bsky:One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1268,7 +1268,8 @@
         "post:8b9dbfa4174ddc20894e74ea4d8a8c7e338aba70b8476947311faed1d04e8f66",
         "post:921f720375bed93324edcc13ba11b7a5ad0cafbfde44be19fb19ded9cd2f3e80",
         "post:ce823021db1c5941462382985e1b346e9f1036551fbcbd93b2f1f2104390624f",
-        "post:b731eba7fff12c094a6ce107ed9664244cf6b7964e29230b28a4d3d89432fda5"
+        "post:b731eba7fff12c094a6ce107ed9664244cf6b7964e29230b28a4d3d89432fda5",
+        "post:a1bbb05640ac7b99d4258ead35336c70bb62adb372fc2e5c0cd5d5caad14ef55"
       ],
       "pending": [
         {
