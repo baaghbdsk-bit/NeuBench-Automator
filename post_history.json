@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "steve sarkisian texas longhorns comments",
     "li:Demystifying Bloom Filters: The Space-Efficient Data Structure That Never Says No",
     "bsky:SplatAnything: Gaussian Spacing Normalization for Feed-forward 3DGS across Arbitrary Scenes",
     "kaviya maran",
@@ -499,7 +498,8 @@
     "bsky:What is a Logit? The Raw Engine Behind AI Probabilities",
     "bsky:One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens",
     "bsky:Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-    "bsky:AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z"
+    "bsky:AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+    "bsky:WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1271,7 +1271,8 @@
         "post:b731eba7fff12c094a6ce107ed9664244cf6b7964e29230b28a4d3d89432fda5",
         "post:a1bbb05640ac7b99d4258ead35336c70bb62adb372fc2e5c0cd5d5caad14ef55",
         "post:e28e2f79f5674b02123bf2c2be601346fb3e4a475b9bc0bca1217221dbf96cba",
-        "post:f420b51ba893a57937a3f6048ab8066614803ce7e1db32b2211797aadb47b84a"
+        "post:f420b51ba893a57937a3f6048ab8066614803ce7e1db32b2211797aadb47b84a",
+        "post:e3855427134c148c0ebabeba969c7ff6a1d5f609fc1a0af2dc1acfede350765d"
       ],
       "pending": [
         {
