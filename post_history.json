@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "kaviya maran",
     "li:What is Ring-AllReduce? The Low-Bandwidth Primitive Powering Distributed GPU Training",
     "bsky:Demystifying Rotary Position Embeddings (RoPE): How Modern LLMs Keep Track of Token Order",
     "top",
@@ -499,7 +498,8 @@
     "bsky:AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
     "bsky:WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
     "bsky:Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
-    "bsky:Demystifying GPU Pipeline Stalls and Warp Divergence"
+    "bsky:Demystifying GPU Pipeline Stalls and Warp Divergence",
+    "bsky:Demystifying GPU Memory Fragmentation: The Silent Killer of LLM Serving"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1277,7 +1277,8 @@
         "post:f420b51ba893a57937a3f6048ab8066614803ce7e1db32b2211797aadb47b84a",
         "post:e3855427134c148c0ebabeba969c7ff6a1d5f609fc1a0af2dc1acfede350765d",
         "post:ec02a6feb1d271a9d212b45cd0215a7499089c69341e98cb39fea10d307fc614",
-        "post:8816e9c30ee4ca75c4a814841cc07b62d23fc4c7ed92d8b92bc94d6a99dd3150"
+        "post:8816e9c30ee4ca75c4a814841cc07b62d23fc4c7ed92d8b92bc94d6a99dd3150",
+        "post:daa38a1a0238fc32b44d742dc4999242371e72fb44bcb5db0c966c3a0cf7e999"
       ],
       "pending": [
         {

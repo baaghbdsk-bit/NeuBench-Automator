@@ -756,6 +756,15 @@
       "replies": null,
       "reposts": null,
       "quotes": null
+    },
+    {
+      "posted_at": "2026-12-11T03:02:05.911474+00:00",
+      "title": "Demystifying GPU Memory Fragmentation: The Silent Killer of LLM Serving",
+      "post_ref": "Post published to Bluesky successfully! (URI: at://did:plc:g63e3oxmiwmv24oviigzzbro/app.bsky.feed.post/3n4efpgbobs2y)",
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "quotes": null
     }
   ]
 }
