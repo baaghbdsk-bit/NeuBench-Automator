@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-11T04:02:39.616183+00:00",
+    "last_updated": "2026-12-11T04:56:55.563471+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5004,
+    "total_cycles_executed": 5005,
     "original_posts_attempted": 1548,
     "original_posts_succeeded": 337,
     "replies_attempted": 1023,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 22,
     "actions_skipped": 3504,
     "failed_operations": 213,
-    "ai_generation_requests": 1722,
+    "ai_generation_requests": 1723,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-07T20:02:09.389837+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.02
-    },
     {
       "timestamp": "2026-12-07T20:02:09.399336+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.87
+    },
+    {
+      "timestamp": "2026-12-11T04:56:55.563455+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "I dropped my HNSW index down to a single layer because the memory overhead was eating our worker nodes alive. When you s",
+      "reason": "",
+      "duration_s": 48.18
     }
   ]
 }
