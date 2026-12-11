@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-11T00:02:07.302659+00:00",
+    "last_updated": "2026-12-11T01:02:55.495543+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 4982,
-    "original_posts_attempted": 1541,
+    "total_cycles_executed": 4986,
+    "original_posts_attempted": 1542,
     "original_posts_succeeded": 337,
-    "replies_attempted": 1017,
-    "replies_succeeded": 74,
+    "replies_attempted": 1018,
+    "replies_succeeded": 75,
     "reposts_attempted": 201,
     "reposts_succeeded": 22,
-    "actions_skipped": 3485,
+    "actions_skipped": 3487,
     "failed_operations": 213,
-    "ai_generation_requests": 1717,
+    "ai_generation_requests": 1719,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-07T16:02:49.809375+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-07T16:02:50.059689+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 5.64
-    },
-    {
-      "timestamp": "2026-12-07T16:02:50.121311+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 5.7
-    },
-    {
-      "timestamp": "2026-12-07T17:08:26.275201+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-07T17:08:26.293352+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4978,46 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.81
+    },
+    {
+      "timestamp": "2026-12-11T01:02:13.576622+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-11T01:02:13.592328+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-11T01:02:18.650880+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Demystifying GPU Pipeline Stalls and Warp Divergence",
+      "content_preview": "I used to think branch prediction solved warp divergence like it does on CPUs. It doesn't; SIMT hardware just masks dive",
+      "reason": "",
+      "duration_s": 5.05
+    },
+    {
+      "timestamp": "2026-12-11T01:02:55.495506+00:00",
+      "action_type": "reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "https://x.com/sama/status/2129287327281508447",
+      "content_preview": "The billionaire equivalent of opening the notes app to say \"wow.",
+      "reason": "",
+      "duration_s": 36.32
     }
   ]
 }
