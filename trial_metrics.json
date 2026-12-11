@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-11T07:02:04.713782+00:00",
+    "last_updated": "2026-12-11T07:47:06.390111+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5024,
+    "total_cycles_executed": 5025,
     "original_posts_attempted": 1554,
     "original_posts_succeeded": 337,
     "replies_attempted": 1029,
     "replies_succeeded": 75,
     "reposts_attempted": 202,
     "reposts_succeeded": 22,
-    "actions_skipped": 3521,
+    "actions_skipped": 3522,
     "failed_operations": 213,
     "ai_generation_requests": 1726,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-07T23:03:19.077330+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/JeffDean/status/2128384715107537258",
-      "content_preview": "Bro’s leading Google’s AI division and getting bottlenecked by a guy named Gary with a core drill and a 3-week permit qu",
-      "reason": "",
-      "duration_s": 49.71
-    },
     {
       "timestamp": "2026-12-08T00:01:58.054036+00:00",
       "action_type": "original_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.73
+    },
+    {
+      "timestamp": "2026-12-11T07:47:06.390076+00:00",
+      "action_type": "linkedin_peer_comment",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn Viral Engagement",
+      "content_preview": "LinkedIn session expired or requires login. LinkedIn browser session expired or requires login.",
+      "reason": "",
+      "duration_s": 11.8
     }
   ]
 }
