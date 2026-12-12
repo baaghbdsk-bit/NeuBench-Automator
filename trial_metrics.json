@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-12T19:06:16.003855+00:00",
+    "last_updated": "2026-12-12T19:10:43.650058+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5254,
+    "total_cycles_executed": 5255,
     "original_posts_attempted": 1628,
     "original_posts_succeeded": 337,
     "replies_attempted": 1094,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 22,
     "actions_skipped": 3742,
     "failed_operations": 213,
-    "ai_generation_requests": 1735,
+    "ai_generation_requests": 1736,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-09T12:02:03.370279+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 4.01
-    },
     {
       "timestamp": "2026-12-09T12:02:03.378671+00:00",
       "action_type": "original_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 4.15
+    },
+    {
+      "timestamp": "2026-12-12T19:10:43.650029+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "I wasted three days debugging memory bloat in production before I finally accepted that HNSW graph construction is an ag",
+      "reason": "",
+      "duration_s": 29.64
     }
   ]
 }

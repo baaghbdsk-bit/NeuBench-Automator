@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-12T04:43:17.225014+00:00",
+  "last_success_at": "2026-12-12T19:10:43.641187+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1422,6 +1422,16 @@
       "posted_at": "2026-12-12T04:43:17.225014+00:00",
       "post_urn": "urn:li:ugcPost:7537376503550926849",
       "visual_format": "notebook_carousel"
+    },
+    {
+      "topic_key": "title:ad0913f2bf8cb9b65a0456a69ce40ad8",
+      "title": "How Vector Database HNSW Indexes Work Under the Hood",
+      "url": "",
+      "content_hash": "d5b4e5ce1688487a76c28bdab3d21cbc",
+      "status": "success",
+      "posted_at": "2026-12-12T19:10:43.641187+00:00",
+      "post_urn": "urn:li:ugcPost:7537594801878331392",
+      "visual_format": "notebook_carousel"
     }
   ],
   "posted_titles": [
@@ -1566,6 +1576,7 @@
     "li:How Continuous Batching Powers Real-Time LLM Inference",
     "li:How Embedding Models and Vector Databases Work Under the Hood",
     "li:How Vector Database HNSW Indexes Work Under the Hood",
-    "li:How Vector Database HNSW Indexing Works Under the Hood"
+    "li:How Vector Database HNSW Indexing Works Under the Hood",
+    "li:How Vector Database HNSW Indexes Work Under the Hood"
   ]
 }
