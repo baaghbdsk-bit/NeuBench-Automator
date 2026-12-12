@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-11T04:56:55.554413+00:00",
+  "last_success_at": "2026-12-12T04:43:17.225014+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1412,6 +1412,16 @@
       "posted_at": "2026-12-11T04:56:55.554413+00:00",
       "post_urn": "urn:li:share:7537017548190658560",
       "visual_format": "animated_flow_gif"
+    },
+    {
+      "topic_key": "title:557e0fa97b8f231375d51bfacbe1fe39",
+      "title": "How Vector Database HNSW Indexing Works Under the Hood",
+      "url": "",
+      "content_hash": "231d43f5b3ecf1df902939e20afc1767",
+      "status": "success",
+      "posted_at": "2026-12-12T04:43:17.225014+00:00",
+      "post_urn": "urn:li:ugcPost:7537376503550926849",
+      "visual_format": "notebook_carousel"
     }
   ],
   "posted_titles": [
@@ -1555,6 +1565,7 @@
     "li:Zero-Copy Pipeline Parallelism: Pipelining Megawatt LLM Inference Without Inter-GPU Memory Copies",
     "li:How Continuous Batching Powers Real-Time LLM Inference",
     "li:How Embedding Models and Vector Databases Work Under the Hood",
-    "li:How Vector Database HNSW Indexes Work Under the Hood"
+    "li:How Vector Database HNSW Indexes Work Under the Hood",
+    "li:How Vector Database HNSW Indexing Works Under the Hood"
   ]
 }

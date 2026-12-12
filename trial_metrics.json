@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-12T04:02:00.602254+00:00",
+    "last_updated": "2026-12-12T04:43:17.233210+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5149,
+    "total_cycles_executed": 5150,
     "original_posts_attempted": 1594,
     "original_posts_succeeded": 337,
     "replies_attempted": 1063,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 22,
     "actions_skipped": 3640,
     "failed_operations": 213,
-    "ai_generation_requests": 1733,
+    "ai_generation_requests": 1734,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-08T19:02:00.285841+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-08T19:02:00.307822+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.75
+    },
+    {
+      "timestamp": "2026-12-12T04:43:17.233186+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "I wasted three days debugging a silent recall drop in production because I trusted default HNSW index parameters without",
+      "reason": "",
+      "duration_s": 47.27
     }
   ]
 }
