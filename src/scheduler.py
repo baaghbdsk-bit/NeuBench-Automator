@@ -2529,13 +2529,15 @@ class AutomaterEngine:
         console.print(f"\n[bold cyan]🚀 Starting 6-Hour Broadcast Cycle at {start_iso} (Dry Run: {self.safety.dry_run})...[/bold cyan]")
         
         results = {"x": False, "linkedin": False, "bluesky": False}
+        had_exception = False
 
-        # 1. 𝕏 (Twitter) - Unfiltered, Sarcastic, Roasting Hot Take
+        # 1. 𝕏 (Twitter) - Unfiltered, Sarcastic, Roasting Hot Debate Take
         try:
             console.print("[bold magenta]🐦 1. Dispatching to 𝕏 (Unfiltered Sarcastic / Hot Debate Take)...[/bold magenta]")
             if self._omnichannel_budget_ok("original_post"):
                 results["x"] = self._execute_original_post(time.time())
         except Exception as e:
+            had_exception = True
             console.print(f"[red]𝕏 Error: {e}[/red]")
 
         # 2. LinkedIn - Professional Educational Article with Looping GIF
@@ -2544,6 +2546,7 @@ class AutomaterEngine:
             if self._omnichannel_budget_ok("linkedin_post"):
                 results["linkedin"] = self._execute_linkedin_post(time.time())
         except Exception as e:
+            had_exception = True
             console.print(f"[red]LinkedIn Error: {e}[/red]")
 
         # 3. Bluesky - Professional Technical Summary with Matching Looping GIF
@@ -2552,8 +2555,10 @@ class AutomaterEngine:
             if self._omnichannel_budget_ok("bluesky_post"):
                 results["bluesky"] = self._execute_bluesky_post(time.time())
         except Exception as e:
+            had_exception = True
             console.print(f"[red]Bluesky Error: {e}[/red]")
 
+        self.last_cycle_all_skipped = (not any(results.values())) and (not had_exception)
         duration = round(time.time() - start_time, 1)
         console.print(f"\n[bold green]🏁 6-Hour Broadcast Cycle Complete in {duration}s! Results: {results}[/bold green]\n")
         return results

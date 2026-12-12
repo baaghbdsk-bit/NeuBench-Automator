@@ -159,7 +159,11 @@ def main():
     elif args.action in ("run-once", "post-all", "omnichannel"):
         console.print(f"[bold cyan]🚀 Running 6-Hour Broadcast Cycle across 𝕏, LinkedIn & Bluesky (Dry Run: {args.dry_run})...[/bold cyan]")
         results = engine.run_six_hour_omnichannel_cycle()
-        if not any(results.values()) and not engine.safety.dry_run:
+        if (
+            not any(results.values())
+            and not engine.safety.dry_run
+            and not getattr(engine, "last_cycle_all_skipped", False)
+        ):
             sys.exit(1)
 
     elif args.action == "post":
