@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-12T02:02:04.540566+00:00",
+    "last_updated": "2026-12-12T02:47:48.250495+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5136,
+    "total_cycles_executed": 5137,
     "original_posts_attempted": 1590,
     "original_posts_succeeded": 337,
     "replies_attempted": 1060,
     "replies_succeeded": 77,
     "reposts_attempted": 207,
     "reposts_succeeded": 22,
-    "actions_skipped": 3628,
+    "actions_skipped": 3629,
     "failed_operations": 213,
     "ai_generation_requests": 1731,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-08T17:55:28.789561+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-08T17:55:28.797815+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.82
+    },
+    {
+      "timestamp": "2026-12-12T02:47:48.250469+00:00",
+      "action_type": "linkedin_peer_comment",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn Viral Engagement",
+      "content_preview": "LinkedIn session expired or requires login. LinkedIn browser session expired or requires login.",
+      "reason": "",
+      "duration_s": 11.85
     }
   ]
 }
