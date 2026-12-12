@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:Demystifying Rotary Position Embeddings (RoPE): How Modern LLMs Keep Track of Token Order",
     "top",
     "li:How Noise-Canceling Headphones Create 'Anti-Sound' to Delete Noise",
     "bsky:Static Recovery Is Not Dynamic Stability: Dynamics-Aware Benchmarking of Protein Motif Scaffolding",
@@ -499,7 +498,8 @@
     "bsky:Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
     "bsky:Demystifying GPU Pipeline Stalls and Warp Divergence",
     "bsky:Demystifying GPU Memory Fragmentation: The Silent Killer of LLM Serving",
-    "bsky:US govt and frontier AI labs plotting to kill off open-weight AI models?"
+    "bsky:US govt and frontier AI labs plotting to kill off open-weight AI models?",
+    "bsky:EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1281,7 +1281,8 @@
         "post:ec02a6feb1d271a9d212b45cd0215a7499089c69341e98cb39fea10d307fc614",
         "post:8816e9c30ee4ca75c4a814841cc07b62d23fc4c7ed92d8b92bc94d6a99dd3150",
         "post:daa38a1a0238fc32b44d742dc4999242371e72fb44bcb5db0c966c3a0cf7e999",
-        "post:41a19490ef03908b9f8a271202607b85456867875c1137a9d0f39370b35708c5"
+        "post:41a19490ef03908b9f8a271202607b85456867875c1137a9d0f39370b35708c5",
+        "post:c40647bd2bfeaf3656ab11c864fc6eea57f82b5ab252c8c1d89ebb5566dc917f"
       ],
       "pending": [
         {
