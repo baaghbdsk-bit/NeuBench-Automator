@@ -31,6 +31,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   run-automater:
@@ -172,6 +173,20 @@ jobs:
           if [ "$pushed" = false ]; then
             echo "::error::Could not push post-run state after 3 attempts"
             exit 1
+          fi
+
+      - name: Dispatch LinkedIn Autopilot on 5:30 PM / 9:30 PM IST windows
+        if: always() && inputs.dry_run != 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          HOUR=$(date -u +%H)
+          if [ "$HOUR" = "12" ] || [ "$HOUR" = "16" ]; then
+            echo "UTC hour $HOUR matches LinkedIn window (5:30 PM / 9:30 PM IST); dispatching linkedin_automater.yml..."
+            gh workflow run linkedin_automater.yml --repo "${{ github.repository }}" || true
+          else
+            echo "UTC hour $HOUR outside LinkedIn window (12/16 UTC); skipping fallback dispatch."
           fi
 
       - name: Generate Run Summary
