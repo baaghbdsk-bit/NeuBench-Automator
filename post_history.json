@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:Static Recovery Is Not Dynamic Stability: Dynamics-Aware Benchmarking of Protein Motif Scaffolding",
     "planned parenthood",
     "li:How Log-Based Change Data Capture (CDC) Eliminates Dual-Write Bugs",
     "bsky:Stack vs. Heap: Where Variables Live",
@@ -499,7 +498,8 @@
     "bsky:US govt and frontier AI labs plotting to kill off open-weight AI models?",
     "bsky:EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
     "bsky:What is KV Caching? The LLM Memory Trick",
-    "bsky:Preserving Task Principles in Recursive Self-Play"
+    "bsky:Preserving Task Principles in Recursive Self-Play",
+    "bsky:Zoox co-founder’s newest project is a shape-shifting delivery robot"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1284,7 +1284,8 @@
         "post:41a19490ef03908b9f8a271202607b85456867875c1137a9d0f39370b35708c5",
         "post:c40647bd2bfeaf3656ab11c864fc6eea57f82b5ab252c8c1d89ebb5566dc917f",
         "post:e1d25d3c662c57217d9f6c2da7f964e35a15fc8f5fb180044ff9be6ec23a3156",
-        "post:affcf46f7e78726fbd591543a9ee0c779ba7829c4df932205a8dc51dcd36caae"
+        "post:affcf46f7e78726fbd591543a9ee0c779ba7829c4df932205a8dc51dcd36caae",
+        "post:46491ed11a9ef2dbf5574c0f58c19ef1342be362d98c9b808d700c9b9d1da319"
       ],
       "pending": [
         {
