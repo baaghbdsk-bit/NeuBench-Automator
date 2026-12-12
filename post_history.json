@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "li:How Noise-Canceling Headphones Create 'Anti-Sound' to Delete Noise",
     "bsky:Static Recovery Is Not Dynamic Stability: Dynamics-Aware Benchmarking of Protein Motif Scaffolding",
     "planned parenthood",
     "li:How Log-Based Change Data Capture (CDC) Eliminates Dual-Write Bugs",
@@ -499,7 +498,8 @@
     "bsky:Demystifying GPU Memory Fragmentation: The Silent Killer of LLM Serving",
     "bsky:US govt and frontier AI labs plotting to kill off open-weight AI models?",
     "bsky:EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
-    "bsky:What is KV Caching? The LLM Memory Trick"
+    "bsky:What is KV Caching? The LLM Memory Trick",
+    "bsky:Preserving Task Principles in Recursive Self-Play"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1283,7 +1283,8 @@
         "post:daa38a1a0238fc32b44d742dc4999242371e72fb44bcb5db0c966c3a0cf7e999",
         "post:41a19490ef03908b9f8a271202607b85456867875c1137a9d0f39370b35708c5",
         "post:c40647bd2bfeaf3656ab11c864fc6eea57f82b5ab252c8c1d89ebb5566dc917f",
-        "post:e1d25d3c662c57217d9f6c2da7f964e35a15fc8f5fb180044ff9be6ec23a3156"
+        "post:e1d25d3c662c57217d9f6c2da7f964e35a15fc8f5fb180044ff9be6ec23a3156",
+        "post:affcf46f7e78726fbd591543a9ee0c779ba7829c4df932205a8dc51dcd36caae"
       ],
       "pending": [
         {
