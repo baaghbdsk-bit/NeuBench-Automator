@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-13T11:01:58.435729+00:00",
+    "last_updated": "2026-12-13T12:02:52.623590+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5356,
-    "original_posts_attempted": 1661,
+    "total_cycles_executed": 5360,
+    "original_posts_attempted": 1662,
     "original_posts_succeeded": 337,
     "replies_attempted": 1122,
     "replies_succeeded": 77,
-    "reposts_attempted": 215,
-    "reposts_succeeded": 23,
-    "actions_skipped": 3836,
+    "reposts_attempted": 216,
+    "reposts_succeeded": 24,
+    "actions_skipped": 3839,
     "failed_operations": 213,
-    "ai_generation_requests": 1746,
+    "ai_generation_requests": 1747,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-10T04:02:03.290249+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-10T04:02:03.299115+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 4.1
-    },
-    {
-      "timestamp": "2026-12-10T04:02:03.308597+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 4.11
-    },
-    {
-      "timestamp": "2026-12-10T05:01:48.540447+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-10T05:01:48.557738+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4978,46 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 4.06
+    },
+    {
+      "timestamp": "2026-12-13T12:02:08.924810+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-13T12:02:08.941407+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-13T12:02:08.947429+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-13T12:02:52.623555+00:00",
+      "action_type": "quote_tweet",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "https://x.com/OpenAI/status/2131466959531442389",
+      "content_preview": "Can’t wait to pay $200/month so my AI can direct a mediocre sci-fi short instead of fixing a null pointer exception.",
+      "reason": "",
+      "duration_s": 43.12
     }
   ]
 }
