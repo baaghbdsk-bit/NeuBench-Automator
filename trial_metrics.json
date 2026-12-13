@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-13T21:03:15.380575+00:00",
+    "last_updated": "2026-12-13T21:34:48.813695+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5418,
+    "total_cycles_executed": 5419,
     "original_posts_attempted": 1680,
     "original_posts_succeeded": 337,
     "replies_attempted": 1136,
@@ -19,16 +19,6 @@
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-10T14:02:29.335788+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-10T14:02:29.359326+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 61.35
+    },
+    {
+      "timestamp": "2026-12-13T21:34:48.813670+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@jeremymorgan.com",
+      "content_preview": "Treating extracted state as a materialized view over an append-only event log completely changes debugging when entity e",
+      "reason": "",
+      "duration_s": 11.38
     }
   ]
 }
