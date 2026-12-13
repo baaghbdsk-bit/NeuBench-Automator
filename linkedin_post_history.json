@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-12T19:10:43.641187+00:00",
+  "last_success_at": "2026-12-13T03:27:23.712879+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1432,6 +1432,16 @@
       "posted_at": "2026-12-12T19:10:43.641187+00:00",
       "post_urn": "urn:li:ugcPost:7537594801878331392",
       "visual_format": "notebook_carousel"
+    },
+    {
+      "topic_key": "title:e5859f274eb3fccebdc6743bc08b37a8",
+      "title": "How Continuous Batching Powers Real-Time AI Chat",
+      "url": "",
+      "content_hash": "088e75cf28380dc43ce83e787c2b8263",
+      "status": "success",
+      "posted_at": "2026-12-13T03:27:23.712879+00:00",
+      "post_urn": "urn:li:share:7537719793164972032",
+      "visual_format": "text_only"
     }
   ],
   "posted_titles": [
@@ -1577,6 +1587,7 @@
     "li:How Embedding Models and Vector Databases Work Under the Hood",
     "li:How Vector Database HNSW Indexes Work Under the Hood",
     "li:How Vector Database HNSW Indexing Works Under the Hood",
-    "li:How Vector Database HNSW Indexes Work Under the Hood"
+    "li:How Vector Database HNSW Indexes Work Under the Hood",
+    "li:How Continuous Batching Powers Real-Time AI Chat"
   ]
 }

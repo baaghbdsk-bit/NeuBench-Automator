@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-13T03:02:01.412292+00:00",
+    "last_updated": "2026-12-13T03:27:23.735428+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5308,
+    "total_cycles_executed": 5309,
     "original_posts_attempted": 1646,
     "original_posts_succeeded": 337,
     "replies_attempted": 1109,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 22,
     "actions_skipped": 3794,
     "failed_operations": 213,
-    "ai_generation_requests": 1741,
+    "ai_generation_requests": 1742,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-09T20:57:06.617608+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@harun.dev",
-      "content_preview": "Speculative decoding with custom target-draft architectures changed how I think about memory bandwidth limits during aut",
-      "reason": "",
-      "duration_s": 2.3
-    },
     {
       "timestamp": "2026-12-09T21:02:14.967752+00:00",
       "action_type": "original_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.88
+    },
+    {
+      "timestamp": "2026-12-13T03:27:23.735404+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "I spent three days debugging a serving cluster crash after I realized why static batching fails for production LLMs unde",
+      "reason": "",
+      "duration_s": 11.65
     }
   ]
 }
