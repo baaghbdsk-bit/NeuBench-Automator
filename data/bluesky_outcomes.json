@@ -810,6 +810,15 @@
       "replies": null,
       "reposts": null,
       "quotes": null
+    },
+    {
+      "posted_at": "2026-12-13T00:02:03.103614+00:00",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "post_ref": "Post published to Bluesky successfully! (URI: at://did:plc:g63e3oxmiwmv24oviigzzbro/app.bsky.feed.post/3n4j4lculvo2z)",
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "quotes": null
     }
   ]
 }
