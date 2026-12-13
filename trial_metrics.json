@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-13T16:02:09.032847+00:00",
+    "last_updated": "2026-12-13T16:03:27.348814+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5390,
+    "total_cycles_executed": 5391,
     "original_posts_attempted": 1671,
     "original_posts_succeeded": 337,
     "replies_attempted": 1129,
     "replies_succeeded": 78,
     "reposts_attempted": 218,
     "reposts_succeeded": 24,
-    "actions_skipped": 3867,
+    "actions_skipped": 3868,
     "failed_operations": 213,
     "ai_generation_requests": 1749,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-10T10:01:58.711205+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-10T10:01:58.735100+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.98
+    },
+    {
+      "timestamp": "2026-12-13T16:03:27.348797+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (2/2)",
+      "duration_s": 0.01
     }
   ]
 }
