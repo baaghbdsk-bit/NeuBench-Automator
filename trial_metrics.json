@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-13T08:02:58.351379+00:00",
+    "last_updated": "2026-12-13T09:01:59.720055+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5338,
-    "original_posts_attempted": 1655,
+    "total_cycles_executed": 5344,
+    "original_posts_attempted": 1657,
     "original_posts_succeeded": 337,
-    "replies_attempted": 1116,
+    "replies_attempted": 1118,
     "replies_succeeded": 77,
     "reposts_attempted": 215,
     "reposts_succeeded": 23,
-    "actions_skipped": 3818,
+    "actions_skipped": 3824,
     "failed_operations": 213,
     "ai_generation_requests": 1746,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-10T01:02:09.048465+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 4.0
-    },
-    {
-      "timestamp": "2026-12-10T01:02:09.058258+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 4.01
-    },
-    {
-      "timestamp": "2026-12-10T01:53:45.582087+00:00",
-      "action_type": "linkedin_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "LinkedIn B2B",
-      "content_preview": "I broke my production vector search pipeline last month because I trusted the default HNSW graph construction parameters",
-      "reason": "",
-      "duration_s": 26.68
-    },
-    {
-      "timestamp": "2026-12-10T02:01:46.860170+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-10T02:01:46.875742+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-10T02:02:08.159926+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "content_preview": "I used to think hardware bottlenecks would stall local LLM wearables, but context window retention is the actual memory ",
-      "reason": "",
-      "duration_s": 21.28
-    },
     {
       "timestamp": "2026-12-10T02:02:12.823687+00:00",
       "action_type": "reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "Can't wait for it to hallucinate a shell script that deletes /home while successfully upcharging me $42 for a lukewarm c",
       "reason": "",
       "duration_s": 49.14
+    },
+    {
+      "timestamp": "2026-12-13T09:01:55.303068+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-13T09:01:55.324371+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-13T09:01:55.332052+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-13T09:01:59.703038+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-13T09:01:59.711149+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.77
+    },
+    {
+      "timestamp": "2026-12-13T09:01:59.720035+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 3.78
     }
   ]
 }
