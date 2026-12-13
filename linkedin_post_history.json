@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-13T03:27:23.712879+00:00",
+  "last_success_at": "2026-12-13T12:04:39.386215+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1442,6 +1442,16 @@
       "posted_at": "2026-12-13T03:27:23.712879+00:00",
       "post_urn": "urn:li:share:7537719793164972032",
       "visual_format": "text_only"
+    },
+    {
+      "topic_key": "title:336b7db5e2626db740f89774e58e2e12",
+      "title": "Why AI Brains Use 'Mixture of Depths' Instead of Reading Every Word",
+      "url": "",
+      "content_hash": "f03e5ad48b828e6a3e284acfca555cb2",
+      "status": "success",
+      "posted_at": "2026-12-13T12:04:39.386215+00:00",
+      "post_urn": "urn:li:share:7537849966057295872",
+      "visual_format": "text_only"
     }
   ],
   "posted_titles": [
@@ -1588,6 +1598,7 @@
     "li:How Vector Database HNSW Indexes Work Under the Hood",
     "li:How Vector Database HNSW Indexing Works Under the Hood",
     "li:How Vector Database HNSW Indexes Work Under the Hood",
-    "li:How Continuous Batching Powers Real-Time AI Chat"
+    "li:How Continuous Batching Powers Real-Time AI Chat",
+    "li:Why AI Brains Use 'Mixture of Depths' Instead of Reading Every Word"
   ]
 }
