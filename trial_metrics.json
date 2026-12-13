@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-13T07:01:59.378106+00:00",
+    "last_updated": "2026-12-13T08:02:58.351379+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5334,
-    "original_posts_attempted": 1654,
+    "total_cycles_executed": 5338,
+    "original_posts_attempted": 1655,
     "original_posts_succeeded": 337,
     "replies_attempted": 1116,
     "replies_succeeded": 77,
-    "reposts_attempted": 214,
-    "reposts_succeeded": 22,
-    "actions_skipped": 3815,
+    "reposts_attempted": 215,
+    "reposts_succeeded": 23,
+    "actions_skipped": 3818,
     "failed_operations": 213,
-    "ai_generation_requests": 1745,
+    "ai_generation_requests": 1746,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-10T01:01:58.161692+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-10T01:01:58.183381+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-10T01:02:04.323247+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens",
-      "content_preview": "I used to think uncalibrated VIO needed online estimation threads that always drifted under rapid rotation. Bypassing ex",
-      "reason": "",
-      "duration_s": 6.13
-    },
-    {
-      "timestamp": "2026-12-10T01:02:09.039592+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
     {
       "timestamp": "2026-12-10T01:02:09.048465+00:00",
       "action_type": "reply",
@@ -5018,6 +4978,46 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.91
+    },
+    {
+      "timestamp": "2026-12-13T08:02:08.688671+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-13T08:02:08.703568+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-13T08:02:08.709250+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-13T08:02:58.351345+00:00",
+      "action_type": "quote_tweet",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "https://x.com/sama/status/2131870791688175710",
+      "content_preview": "Can't wait for it to hallucinate a shell script that deletes /home while successfully upcharging me $42 for a lukewarm c",
+      "reason": "",
+      "duration_s": 49.14
     }
   ]
 }
