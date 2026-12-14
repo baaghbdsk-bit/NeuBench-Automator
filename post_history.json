@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:Authorization Drift in LLM Agents: Evaluating Boundary Compliance in Multi-Step Tool Use",
     "cpu-z 64gb ram drop",
     "li:Kirlian Photography: Building Your Own Equipment",
     "bsky:Demystifying Ring-AllReduce: Optimal Bandwidth Synchronization in Distributed Training",
@@ -499,7 +498,8 @@
     "bsky:What is KV Caching? The LLM's Secret Memory Shortcut",
     "bsky:Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
     "bsky:OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
-    "bsky:What is a Logit? The Raw Language of Neural Networks"
+    "bsky:What is a Logit? The Raw Language of Neural Networks",
+    "bsky:What is a Logit? The Raw Scoring Engine Behind Machine Learning Models"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -584,7 +584,8 @@
     "https://x.com/paulg/status/2130665348483665927",
     "https://x.com/sama/status/2131471874437841004",
     "https://x.com/AnthropicAI/status/2131186019987063040",
-    "https://x.com/paulg/status/2131779058560106932"
+    "https://x.com/paulg/status/2131779058560106932",
+    "https://x.com/OpenAI/status/2131466959531442389"
   ],
   "reposted_urls": [
     "https://x.com/ndtv/status/2113019999380193613",
@@ -1295,7 +1296,8 @@
         "post:c8cdc7b9ccb103aaa7922313f86d538d020f11387322897650a84304ce7d4953",
         "post:f4e9e5cfb1d1e311fc6ff995d0acbaa2f99bdb033d3fbd7b4273f007b1f1182d",
         "post:62459e43aa31160b958721f23a4732eabb51ba6bad23c68ae59ec89ed189543a",
-        "post:083ca67622680f4d306f20679fabbe7d7504e19abdc95abb1dd0045ea6108735"
+        "post:083ca67622680f4d306f20679fabbe7d7504e19abdc95abb1dd0045ea6108735",
+        "post:8981fdb59e4bffcfe78721302b8c62e5f4601283be49cb1eaa0fd58786ca2e0b"
       ],
       "pending": [
         {
