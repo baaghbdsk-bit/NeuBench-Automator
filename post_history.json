@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "li:Demystifying LLM Context Windows and Sliding Attention Mechanisms",
     "bsky:Authorization Drift in LLM Agents: Evaluating Boundary Compliance in Multi-Step Tool Use",
     "cpu-z 64gb ram drop",
     "li:Kirlian Photography: Building Your Own Equipment",
@@ -499,7 +498,8 @@
     "bsky:OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
     "bsky:What is KV Caching? The LLM's Secret Memory Shortcut",
     "bsky:Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
-    "bsky:OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling"
+    "bsky:OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+    "bsky:What is a Logit? The Raw Language of Neural Networks"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1294,7 +1294,8 @@
         "post:7bf41b054e6e26557a5075c4b0295e83b4cc4fc33dfd5c8a17797e879e717387",
         "post:c8cdc7b9ccb103aaa7922313f86d538d020f11387322897650a84304ce7d4953",
         "post:f4e9e5cfb1d1e311fc6ff995d0acbaa2f99bdb033d3fbd7b4273f007b1f1182d",
-        "post:62459e43aa31160b958721f23a4732eabb51ba6bad23c68ae59ec89ed189543a"
+        "post:62459e43aa31160b958721f23a4732eabb51ba6bad23c68ae59ec89ed189543a",
+        "post:083ca67622680f4d306f20679fabbe7d7504e19abdc95abb1dd0045ea6108735"
       ],
       "pending": [
         {
