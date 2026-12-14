@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-13T12:04:39.386215+00:00",
+  "last_success_at": "2026-12-14T02:48:28.049904+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1452,6 +1452,16 @@
       "posted_at": "2026-12-13T12:04:39.386215+00:00",
       "post_urn": "urn:li:share:7537849966057295872",
       "visual_format": "text_only"
+    },
+    {
+      "topic_key": "title:8754e6193bc477f2eba3c508e019f69a",
+      "title": "Demystifying Continuous Batching in LLM Inference Engines",
+      "url": "",
+      "content_hash": "71c73b34a35192e1dc7b81ed442b80ca",
+      "status": "success",
+      "posted_at": "2026-12-14T02:48:28.049904+00:00",
+      "post_urn": "urn:li:share:7538072384596185088",
+      "visual_format": "text_only"
     }
   ],
   "posted_titles": [
@@ -1599,6 +1609,7 @@
     "li:How Vector Database HNSW Indexing Works Under the Hood",
     "li:How Vector Database HNSW Indexes Work Under the Hood",
     "li:How Continuous Batching Powers Real-Time AI Chat",
-    "li:Why AI Brains Use 'Mixture of Depths' Instead of Reading Every Word"
+    "li:Why AI Brains Use 'Mixture of Depths' Instead of Reading Every Word",
+    "li:Demystifying Continuous Batching in LLM Inference Engines"
   ]
 }
