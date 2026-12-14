@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-14T04:02:04.435018+00:00",
+    "last_updated": "2026-12-14T05:02:06.527419+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5458,
-    "original_posts_attempted": 1692,
+    "total_cycles_executed": 5464,
+    "original_posts_attempted": 1694,
     "original_posts_succeeded": 337,
-    "replies_attempted": 1146,
+    "replies_attempted": 1148,
     "replies_succeeded": 81,
     "reposts_attempted": 221,
     "reposts_succeeded": 24,
-    "actions_skipped": 3927,
+    "actions_skipped": 3932,
     "failed_operations": 213,
-    "ai_generation_requests": 1759,
+    "ai_generation_requests": 1760,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-10T20:02:04.997284+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 4.5
-    },
-    {
-      "timestamp": "2026-12-10T20:02:05.135448+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 4.64
-    },
-    {
-      "timestamp": "2026-12-10T21:02:31.869273+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-10T21:02:31.885941+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-10T21:02:31.892132+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-10T21:03:25.774765+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/AnthropicAI/status/2130380794904317956",
-      "content_preview": "Brilliant, another PhD thesis successfully outsourced to a stochastic parrot because the telescope data format hasn't ch",
-      "reason": "",
-      "duration_s": 53.34
-    },
     {
       "timestamp": "2026-12-10T22:01:55.161234+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.93
+    },
+    {
+      "timestamp": "2026-12-14T05:01:55.717335+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-14T05:01:55.739391+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-14T05:02:01.955644+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+      "content_preview": "I mapped action-conditioned video generation to head-cam views and found that projecting end-effector targets directly i",
+      "reason": "",
+      "duration_s": 6.21
+    },
+    {
+      "timestamp": "2026-12-14T05:02:06.510143+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-14T05:02:06.518633+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.85
+    },
+    {
+      "timestamp": "2026-12-14T05:02:06.527396+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 3.86
     }
   ]
 }

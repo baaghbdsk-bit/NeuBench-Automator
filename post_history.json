@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "li:Kirlian Photography: Building Your Own Equipment",
     "bsky:Demystifying Ring-AllReduce: Optimal Bandwidth Synchronization in Distributed Training",
     "alex michelsen",
     "bsky:Knowing When to Teach: Learning from Teachable Prefixes in Multilingual Reasoning Distillation",
@@ -499,7 +498,8 @@
     "bsky:OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
     "bsky:What is a Logit? The Raw Language of Neural Networks",
     "bsky:What is a Logit? The Raw Scoring Engine Behind Machine Learning Models",
-    "bsky:Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces"
+    "bsky:Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+    "bsky:Action-Conditioned Video World Model as a Generalist Robotic Data Platform"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1298,7 +1298,8 @@
         "post:62459e43aa31160b958721f23a4732eabb51ba6bad23c68ae59ec89ed189543a",
         "post:083ca67622680f4d306f20679fabbe7d7504e19abdc95abb1dd0045ea6108735",
         "post:8981fdb59e4bffcfe78721302b8c62e5f4601283be49cb1eaa0fd58786ca2e0b",
-        "post:244fa3782047e018e038269a35762c8ad62084010b79e598abb7476f4633a1f4"
+        "post:244fa3782047e018e038269a35762c8ad62084010b79e598abb7476f4633a1f4",
+        "post:8e5be7c05f93712515a9e635c3d451785d4473bbbb1f64fdca3da96d3b6f1ecc"
       ],
       "pending": [
         {
