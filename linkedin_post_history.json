@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-14T02:48:28.049904+00:00",
+  "last_success_at": "2026-12-14T12:04:40.953952+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1462,6 +1462,16 @@
       "posted_at": "2026-12-14T02:48:28.049904+00:00",
       "post_urn": "urn:li:share:7538072384596185088",
       "visual_format": "text_only"
+    },
+    {
+      "topic_key": "title:7520cb0281e6ae058a9a3c082d49f1ef",
+      "title": "CPU vs. GPU: The Brains Behind Your Computer and AI",
+      "url": "",
+      "content_hash": "594de0ce89532214c78cd4c9b5171d31",
+      "status": "success",
+      "posted_at": "2026-12-14T12:04:40.953952+00:00",
+      "post_urn": "urn:li:share:7538212362055524352",
+      "visual_format": "animated_flow_gif"
     }
   ],
   "posted_titles": [
@@ -1610,6 +1620,7 @@
     "li:How Vector Database HNSW Indexes Work Under the Hood",
     "li:How Continuous Batching Powers Real-Time AI Chat",
     "li:Why AI Brains Use 'Mixture of Depths' Instead of Reading Every Word",
-    "li:Demystifying Continuous Batching in LLM Inference Engines"
+    "li:Demystifying Continuous Batching in LLM Inference Engines",
+    "li:CPU vs. GPU: The Brains Behind Your Computer and AI"
   ]
 }

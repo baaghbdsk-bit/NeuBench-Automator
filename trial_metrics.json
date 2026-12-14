@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-14T12:01:57.476000+00:00",
+    "last_updated": "2026-12-14T12:04:40.964153+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5512,
+    "total_cycles_executed": 5513,
     "original_posts_attempted": 1710,
     "original_posts_succeeded": 337,
     "replies_attempted": 1162,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 24,
     "actions_skipped": 3980,
     "failed_operations": 213,
-    "ai_generation_requests": 1760,
+    "ai_generation_requests": 1761,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-11T06:01:55.918049+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-11T06:01:55.935793+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.64
+    },
+    {
+      "timestamp": "2026-12-14T12:04:40.964135+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "I wasted three days debugging a matrix multiplication pipeline because I treated a GPU like a faster CPU. That architect",
+      "reason": "",
+      "duration_s": 100.85
     }
   ]
 }
