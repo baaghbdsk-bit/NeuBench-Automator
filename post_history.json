@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "t10 league",
     "bsky:Tesla expands robotaxi service to San Antonio",
     "russell brand movies",
     "bsky:Human-Centred, Risk-Constrained Evaluation of Financial Document Recognition: Evidence, Critical Errors, and Selective Automation",
@@ -499,7 +498,8 @@
     "bsky:Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
     "bsky:What is a Vector Embedding? The Secret GPS of AI",
     "bsky:Vector Embeddings: The Secret Treasure Map AI Uses to Understand Words",
-    "bsky:Kodiak AI makes the leap to commercial driverless trucking on public highways"
+    "bsky:Kodiak AI makes the leap to commercial driverless trucking on public highways",
+    "bsky:Perplexity raises at $35B valuation with participation from Nvidia"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1303,7 +1303,8 @@
         "post:8e5be7c05f93712515a9e635c3d451785d4473bbbb1f64fdca3da96d3b6f1ecc",
         "post:5d290b138e850d479b964f8d6fa626ec7b4866dbc276d0f13b5ed9f68d7e1cec",
         "post:720f5bca298b50d1719647d252e899d026562a776e4bb6f99032db68dc24380b",
-        "post:1d36a0cff7584f46bf57d54fb77abdd61d3667c921231523f315870ad1f5dba1"
+        "post:1d36a0cff7584f46bf57d54fb77abdd61d3667c921231523f315870ad1f5dba1",
+        "post:022cc09bcd32b99a4c73bddef343aaf442c4ab7a483e756aedb46bea4816cabc"
       ],
       "pending": [
         {
