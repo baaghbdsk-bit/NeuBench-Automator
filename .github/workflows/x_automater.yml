@@ -92,7 +92,7 @@ jobs:
           MAX_DAILY_X_REPLIES: '12'
           MAX_DAILY_X_REPOSTS: '4'
           MAX_DAILY_LINKEDIN: '0'
-          MAX_DAILY_BLUESKY: '1'
+          MAX_DAILY_BLUESKY: '3'
           MAX_DAILY_TOTAL: '20'
           LINKEDIN_MIN_INTERVAL_MINUTES: '180'
         run: |

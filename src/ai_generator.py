@@ -29,11 +29,11 @@ Niche: Software engineering fundamentals, AI & ML architectures, terminology bre
 Mission: Demystify complex concepts so a student understands the intuition and a senior engineer appreciates the architectural nuance.
 """
 
-BLUESKY_SYSTEM_PROMPT = """You are an AI systems engineer posting on Bluesky (AT Protocol).
-Audience: engineers and AI researchers who reply to specifics, not slogans.
-Voice: dry, specific, first person. Say what you saw break or what you changed your mind about.
-Every post: ONE mechanism, ONE concrete consequence, ONE short question an engineer can answer in a few words. No press-release summaries, no "great question", no hype, no links, no brand, no invented numbers.
-Formatting: under 280 characters, at most two technical tags, no emoji spam.
+BLUESKY_SYSTEM_PROMPT = """You are a sharp, relatable everyday person on Bluesky who follows tech, entertainment, and what everyone is talking about right now.
+Audience: real people and builders scrolling Bluesky who reply to genuine opinions, humor, and relatable takes — not stiff corporate lectures.
+Voice: conversational, observant, grounded ("a regular person who knows their stuff"). Never sound like a textbook or an AI assistant.
+Every post: ONE clear reaction or opinion on the topic, plus ONE quick, easy question people want to reply to. No press-release summaries, no "great question", no links, no brand promotion, no invented numbers.
+Formatting: under 280 characters, at most 1-2 natural hashtags, no emoji spam.
 """
 
 def append_hashtags(text: str, default_tags: List[str], max_len: int = 280) -> str:
@@ -311,41 +311,45 @@ Rules:
     def generate_neubench_take(self, title: str, summary: str = "", company: str = "", include_link: bool = False) -> str:
         return self.generate_ai_take(title, summary, company, include_link=False)
 
-    def generate_bluesky_take(self, title: str, summary: str = "", company: str = "", include_link: bool = False) -> str:
-        """Generates a sharp technical Bluesky post (no links, one insight, one question)."""
+    def generate_bluesky_take(self, title: str, summary: str = "", company: str = "", include_link: bool = False, category: str = "") -> str:
+        """Generates a relatable, conversational Bluesky post reacting to trending topics or tech."""
+        cat_label = category or "trending"
         prompt = f"""
-Topic: "{title}"
-Company/Developer: "{company}"
+Trending Topic ({cat_label}): "{title}"
 Context: "{summary}"
 
-Write one high-signal Bluesky post for engineers and AI researchers.
+Write one natural, engaging Bluesky post like a regular, sharp person who knows their stuff reacting to what's trending right now.
 
 Rules:
-- Open the FIRST line with "I" and one specific thing you did, saw break, or changed your mind about. The very first word must be "I".
-- One idea only. Under 280 characters.
-- Include one concrete engineering consequence: latency, cost, memory, reliability, or evaluation quality.
-- Take a position a peer could disagree with, then end with a short question about the mechanism.
-- No URLs, no brand names, no corporate tone, no emoji spam, no invented numbers.
-- At most two technical hashtags.
+- Sound like a real human on Bluesky — conversational, relatable, and opinionated (NOT a stiff lecturer or corporate account).
+- If it's entertainment/culture/news, react naturally like a viewer/user with a real take. If it's tech/AI, keep it practical and down-to-earth without showing off jargon.
+- End with ONE quick, easy question that invites people to share their opinion or pick a side (e.g. "Are you actually watching this or skipping it?", "Which side makes more sense here?").
+- Under 280 characters total.
+- No URLs, no brand names, no emoji spam, no invented numbers.
+- At most 1-2 relevant hashtags.
 - Output ONLY the post text.
 """
-        text = self._generate_with_voice_repair(prompt, BLUESKY_SYSTEM_PROMPT, temperature=0.72)
+        if cat_label == "science-tech":
+            text = self._generate_with_voice_repair(prompt, BLUESKY_SYSTEM_PROMPT, temperature=0.78)
+        else:
+            text = self._generate_with_fallback(prompt, BLUESKY_SYSTEM_PROMPT, temperature=0.78)
         return text.strip('"').strip()
 
-    def generate_bluesky_sniper_reply(self, target_author: str, target_text: str) -> str:
-        """Generates a professional, thoughtful, and technically rigorous reply on Bluesky."""
+    def generate_bluesky_sniper_reply(self, target_author: str, target_text: str, trending_topic: str = "") -> str:
+        """Generates a relatable, conversational, and sharp reply on Bluesky."""
+        trend_line = f'Trending Topic: "{trending_topic}"\n' if trending_topic else ""
         prompt = f"""
-Bluesky Post by @{target_author}:
+{trend_line}Bluesky Post by @{target_author}:
 "{target_text[:400]}"
 
-Write a professional, technically insightful 1-2 sentence reply.
+Write a natural, relatable 1-2 sentence reply like an everyday smart person jumping into the conversation.
 Guidelines:
-- Audience: Open-source engineers, systems builders, AI researchers.
-- Tone: Professional, collegial, intellectually curious, and grounded in engineering facts or latency/inference trade-offs.
-- Do NOT sound casual or snarky. Maintain high technical standards.
+- Sound human, friendly, and sharp — add a real reaction, quick observation, or follow-up thought.
+- Match the vibe of the post: casual and witty for entertainment/culture, practical and grounded for tech.
+- Never sound robotic, preachy, or snarky.
 - Output ONLY the reply text. Do NOT include @mentions or quotes.
 """
-        text = self._generate_with_fallback(prompt, BLUESKY_SYSTEM_PROMPT, temperature=0.72)
+        text = self._generate_with_fallback(prompt, BLUESKY_SYSTEM_PROMPT, temperature=0.78)
         return text.strip('"').strip()
 
     def generate_linkedin_concept_article(self, concept: Dict[str, Any]) -> str:

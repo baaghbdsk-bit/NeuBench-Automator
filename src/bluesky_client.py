@@ -224,6 +224,40 @@ class BlueskyClient:
             return self._finish(False, f"Bluesky network error after submission: {e}", unknown=True)
 
 
+    def get_trending_topics(
+        self,
+        limit: int = 25,
+        preferred_categories: Tuple[str, ...] = ("entertainment", "science-tech"),
+    ) -> List[Dict[str, Any]]:
+        """Fetches live Bluesky Trending Tab topics via public XRPC and prioritizes preferred categories."""
+        url = "https://public.api.bsky.app/xrpc/app.bsky.unspecced.getTrends"
+        try:
+            res = requests.get(url, params={"limit": limit}, timeout=10)
+            if res.status_code != 200:
+                return []
+            raw_trends = res.json().get("trends", []) or []
+        except Exception:
+            return []
+
+        pref_order = {cat.lower(): idx for idx, cat in enumerate(preferred_categories)}
+        normalized: List[Dict[str, Any]] = []
+        for item in raw_trends:
+            title = str(item.get("displayName") or item.get("topic") or "").strip()
+            if not title:
+                continue
+            category = str(item.get("category") or "other").strip().lower()
+            normalized.append({
+                "title": title,
+                "summary": str(item.get("description") or "").strip(),
+                "category": category,
+                "postCount": int(item.get("postCount") or 0),
+                "topic": str(item.get("topic") or "").strip(),
+                "_cat_rank": pref_order.get(category, len(pref_order)),
+            })
+
+        normalized.sort(key=lambda t: (t["_cat_rank"], -t["postCount"]))
+        return normalized
+
     def search_viral_posts(self, query: str = "AI LLM benchmark", limit: int = 5) -> List[Dict[str, Any]]:
         """Searches top relevant posts on Bluesky via XRPC API."""
         if not self.session:

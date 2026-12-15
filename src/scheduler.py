@@ -1584,7 +1584,8 @@ class AutomaterEngine:
         """Generates a developer-focused Bluesky take from a trending topic and publishes it."""
         console.print("[bold cyan]🦋 Mode: Bluesky Auto Post (AT Protocol)[/bold cyan]")
 
-        allowed, reason = self.safety.can_perform_action("bluesky", self.tracker.get_today_counts())
+        today_counts = self.tracker.get_today_counts()
+        allowed, reason = self.safety.can_perform_action("bluesky", today_counts)
         if not allowed:
             self.tracker.record_event(
                 action_type="bluesky_post",
@@ -1595,6 +1596,23 @@ class AutomaterEngine:
                 is_dry_run=self.safety.dry_run,
             )
             return False
+
+        # Vary daily Bluesky posts naturally between 1 and cap (e.g. 1, 2, or 3/day)
+        max_bsky_cap = max(1, int(self.safety.caps.get("bluesky_posts", 3) or 3))
+        if max_bsky_cap > 1:
+            day_seed = int(stable_hash(utc_now_iso()[:10])[:8], 16)
+            daily_target = 1 + (day_seed % max_bsky_cap)
+            done_today = int(today_counts.get("bluesky_posts", 0) or 0)
+            if done_today >= daily_target:
+                self.tracker.record_event(
+                    action_type="bluesky_post",
+                    status="skipped",
+                    target_identifier="Bluesky varied daily target",
+                    skip_or_error_reason=f"Bluesky varied daily target reached ({done_today}/{daily_target}).",
+                    duration_seconds=time.time() - start_time,
+                    is_dry_run=self.safety.dry_run,
+                )
+                return False
 
         # Cross-platform deduplication across Bluesky, LinkedIn, and X
         used_topics = set()
@@ -1616,14 +1634,13 @@ class AutomaterEngine:
             pass
 
         used_topics_list = list(used_topics)
-        bsky_cycle = len([e for e in self.tracker.metrics.get("recent_events", []) if "bluesky" in e.get("action_type", "")])
-        available_concepts = [
-            c for c in self.hunter.get_educational_concepts()
-            if str(c.get("title", "")).strip().lower() not in used_topics
-            and not is_near_duplicate_topic(str(c.get("title", "")), used_topics_list)
+        live_bsky_trends = [
+            t for t in self.bluesky.get_trending_topics(limit=25, preferred_categories=("entertainment", "science-tech"))
+            if str(t.get("title", "")).strip().lower() not in used_topics
+            and not is_near_duplicate_topic(str(t.get("title", "")), used_topics_list)
         ]
 
-        # Candidate live trends
+        # Fallback tech trends if Trending Tab has no fresh items
         candidate_trends = [
             t for t in self.hunter.get_linkedin_topics()
             if str(t.get("title", "")).strip().lower() not in used_topics
@@ -1631,30 +1648,32 @@ class AutomaterEngine:
         ]
 
         media_path = None
-        concept = None
         selected_trend = None
 
-        if available_concepts and (bsky_cycle % 2 == 1 or not candidate_trends):
-            concept = available_concepts[0]
-            selected_trend = {"title": concept["title"], "summary": concept.get("golden_rule", "")}
-            console.print(f"[bold]🎓 Educational Concept (Bluesky):[/bold] {concept['title']}")
+        if live_bsky_trends:
+            selected_trend = live_bsky_trends[0]
+            console.print(
+                f"[bold]🔥 Bluesky Trending Tab ({selected_trend.get('category', 'trending')}):[/bold] {selected_trend['title']}"
+            )
             self.tracker.metrics["lifetime_summary"]["ai_generation_requests"] += 1
-            try:
-                bsky_take = self.ai.generate_bluesky_concept_post(concept)
-                media_path = None
-            except Exception as e:
-                self.tracker.metrics["lifetime_summary"]["ai_generation_failures"] += 1
-                console.print(f"[red]AI Generation Error: {e}[/red]")
-                return False
+            bsky_take = self.ai.generate_bluesky_take(
+                selected_trend["title"],
+                selected_trend.get("summary", ""),
+                category=selected_trend.get("category", ""),
+            )
         else:
             trends = candidate_trends or self.hunter.get_linkedin_topics()
             if not trends:
-                console.print("[dim]No unposted trends found. Ideating fresh technical topic via AI Content Creator for Bluesky...[/dim]")
+                console.print("[dim]No unposted trends found. Ideating fresh topic via AI Content Creator for Bluesky...[/dim]")
                 selected_trend = self.ai.ideate_autonomous_tech_topic(recent_topics=list(used_topics)[-30:])
             else:
                 selected_trend = trends[0]
             self.tracker.metrics["lifetime_summary"]["ai_generation_requests"] += 1
-            bsky_take = self.ai.generate_bluesky_take(selected_trend["title"], selected_trend.get("summary", ""))
+            bsky_take = self.ai.generate_bluesky_take(
+                selected_trend["title"],
+                selected_trend.get("summary", ""),
+                category=selected_trend.get("category", "science-tech"),
+            )
 
         bsky_take = self._publish_gate(
             bsky_take,
@@ -1662,7 +1681,7 @@ class AutomaterEngine:
             target=selected_trend["title"],
             start_time=start_time,
             source_context=str(selected_trend.get("summary") or ""),
-            require_voice=True,
+            require_voice=(selected_trend.get("category") == "science-tech"),
         )
         if not bsky_take:
             return False
@@ -2855,11 +2874,19 @@ class AutomaterEngine:
         except Exception:
             pass
 
-        # 2. Search tech & AI engineering threads and rank by engagement
-        search_queries = ["AI benchmark OR LLM", "machine learning architecture", "inference latency", "open source model", "deep learning"]
-        random.shuffle(search_queries)
+        # 2. Pull live Bluesky Trending Tab topics (entertainment + science-tech + general) and search active threads
+        trending_queries: List[str] = []
+        try:
+            for tr in self.bluesky.get_trending_topics(limit=15, preferred_categories=("entertainment", "science-tech")):
+                t_name = str(tr.get("title") or "").strip()
+                if t_name:
+                    trending_queries.append(t_name)
+        except Exception:
+            pass
+        fallback_queries = ["AI benchmark OR LLM", "open source model", "inference latency"]
+        search_queries = trending_queries[:4] + fallback_queries[:2]
         seen_uris = {c["uri"] for c in candidates}
-        for q in search_queries[:4]:
+        for q in search_queries[:5]:
             for post in self.bluesky.search_viral_posts(query=q, limit=8):
                 uri = post.get("uri") or post.get("cid") or ""
                 author_handle = (post.get("author", {}).get("handle") or "").lower()
@@ -2876,6 +2903,7 @@ class AutomaterEngine:
                     + int(post.get("repostCount") or 0)
                 )
                 post["_score"] = score
+                post["_trend_query"] = q
                 candidates.append(post)
 
         if not candidates:
@@ -2890,7 +2918,11 @@ class AutomaterEngine:
             author = target_p.get("author", {}).get("handle", "user")
             text = target_p.get("record", {}).get("text", "")
             reply_take = self._publish_gate(
-                self.ai.generate_bluesky_sniper_reply(author, text),
+                self.ai.generate_bluesky_sniper_reply(
+                    author,
+                    text,
+                    trending_topic=str(target_p.get("_trend_query") or ""),
+                ),
                 action_type="bluesky_reply", target=author, start_time=start_time,
                 source_context=text or "",
             )

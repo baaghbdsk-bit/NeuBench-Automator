@@ -269,6 +269,25 @@ class EvidenceGateTests(unittest.TestCase):
         )
         self.assertEqual(entry["opener"], "Most teams over-index on context size.")
 
+    def test_bluesky_trending_topics_prioritizes_entertainment_and_keeps_all(self):
+        from unittest.mock import MagicMock, patch
+        from src.bluesky_client import BlueskyClient
+
+        fake_resp = MagicMock()
+        fake_resp.status_code = 200
+        fake_resp.json.return_value = {
+            "trends": [
+                {"displayName": "Senate vote", "description": "Politics", "category": "politics", "postCount": 900},
+                {"displayName": "Open source LLM release", "description": "AI", "category": "science-tech", "postCount": 500},
+                {"displayName": "New sci-fi trailer", "description": "Movie", "category": "entertainment", "postCount": 400},
+            ]
+        }
+        client = BlueskyClient()
+        with patch("src.bluesky_client.requests.get", return_value=fake_resp):
+            ranked = client.get_trending_topics()
+
+        self.assertEqual([t["category"] for t in ranked], ["entertainment", "science-tech", "politics"])
+
 
 if __name__ == "__main__":
     unittest.main()
