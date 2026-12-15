@@ -77,7 +77,7 @@ jobs:
           MAX_DAILY_REPOSTS: '0'
           MAX_DAILY_TOTAL: '0'
           MAX_DAILY_LINKEDIN: '2'
-          LINKEDIN_MIN_INTERVAL_MINUTES: '180'
+          LINKEDIN_MIN_INTERVAL_MINUTES: '150'
           LINKEDIN_SCHEDULE_GRACE_MINUTES: '60'
         run: |
           if [ "$DRY_RUN" = "true" ]; then

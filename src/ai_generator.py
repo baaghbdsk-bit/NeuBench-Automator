@@ -745,19 +745,23 @@ STRUCTURE REQUIREMENTS (1,200 to 1,900 characters total):
         except Exception as e:
             print(f"[AIGenerator] Full article generation notice: {e}")
 
-        # Safe fallback: first person, no invented numbers, no title echo, one
-        # answerable question. Ships only if every Gemini model failed.
-        clean_topic = str(topic or "").strip().rstrip("?")
+        # Safe fallback: first person, no invented numbers, no absolute claims,
+        # substantive length for text_only, one answerable question.
+        clean_topic = str(topic or "Distributed Systems Architecture").strip().rstrip("?")
         context = str(summary or "").strip() or (
             "The mechanism matters more than the label: where work is routed, "
-            "what state is kept, and which failure mode appears first."
+            "what state is kept, and which failure mode appears first under load."
         )
         return (
-            "I stopped treating this as a definition and started treating it as a trade-off.\n\n"
-            f"{clean_topic}\n\n"
-            f"{context}\n\n"
-            "The cost is paid at the boundary, not in the happy path. I would measure that first.\n\n"
-            "Which part would you test first in your own system?"
+            f"I stopped treating {clean_topic} as an abstract pattern because latency, memory, and failure domains diverge fast under real traffic.\n\n"
+            f"Most teams pick the default early and pay the operational cost later. {context}\n\n"
+            "When you trace the execution lifecycle end to end, three boundaries decide whether the system holds up:\n"
+            "- Admission and backpressure: queues grow silently when upstream producers outpace downstream drains.\n"
+            "- State ownership and invalidation: stale caches and split-brain state create subtle correctness bugs before throughput even saturates.\n"
+            "- Recovery under partial failure: retries without jitter or idempotency turn a small blip into cascading latency.\n\n"
+            "The cost is paid at the boundary, not in the happy path. I would measure tail behaviour and memory pressure there first.\n\n"
+            "Which failure mode would you test first in your own system?\n\n"
+            "#SystemDesign #SoftwareEngineering #Architecture"
         )
 
     def generate_editorial_architecture_spec(
