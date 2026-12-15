@@ -1681,12 +1681,11 @@ RECENT TOPICS ALREADY COVERED (CRITICAL: DO NOT REPEAT OR CLOSELY DUPLICATE ANY 
 {recent_block}
 
 INSTRUCTIONS:
-1. Autonomously choose an exciting, educational, and timely Tech or AI topic appropriate for the target audience and format.
-2. If format is 'versus_comparison', provide concept_a and concept_b (e.g. 'Docker vs. Podman', 'REST vs. gRPC', 'B-Tree vs. LSM-Tree', 'FP16 vs. INT4', 'Stack vs. Heap').
-3. If format is 'terminology_demystified', explain a crucial term (e.g. 'What is a Logit?', 'Vector Embeddings', 'Database Deadlock', 'Paging and Virtual Memory').
-4. If format is 'systems_breakdown', explain the inner mechanics of a real system (e.g. 'How DNS Resolves in 20ms', 'How LLM KV Cache Saves VRAM').
-5. If format is 'trend_news', translate a contemporary AI/tech breakthrough into an intuitive insight.
-6. Create relatable real-world analogies (especially for school_kid and college_student tiers) and sharp technical trade-offs (for working_pro and staff_engineer tiers).
+1. Choose a timely, opinionated, debate-worthy Tech or AI topic that working engineers actually argue about on LinkedIn (production failures, inference cost, agent reliability, RAG vs long-context, eval traps, real-world architecture trade-offs).
+2. AVOID generic CS-101 / textbook titles (never pick 'CPU vs GPU', 'Stack vs Heap', 'How DNS Works', or 'What is X' definitions).
+3. If live news signals are provided above, strongly prefer reacting to a real current development or engineering controversy from today's signals.
+4. If format is 'versus_comparison', pick real production trade-offs (e.g. 'RAG vs Long-Context Windows', 'Fine-Tuning vs Prompt + Evals', 'Sync Tool Calls vs Async Agent Queues').
+5. Do NOT repeat any core concept from RECENT TOPICS ALREADY COVERED (even with slightly reworded titles).
 
 Return valid JSON matching this schema:
 {{

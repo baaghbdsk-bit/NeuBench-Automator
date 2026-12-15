@@ -2,8 +2,9 @@ name: LinkedIn Autopilot (5:30 PM & 9:30 PM IST)
 
 on:
   schedule:
-    # Twice daily at ~17:30 and ~21:30 IST (UTC+05:30); off-peak :55 avoids :00 queue drops.
-    - cron: '55 11,15 * * *'
+    # Once daily at ~17:30 IST (UTC+05:30); off-peak :55 avoids :00 queue drops.
+    # 1 post/day gives each post a full 24h lifecycle without small-account cannibalization.
+    - cron: '55 11 * * *'
   workflow_dispatch:
     inputs:
       topic:
@@ -76,7 +77,7 @@ jobs:
           MAX_DAILY_REPLIES: '0'
           MAX_DAILY_REPOSTS: '0'
           MAX_DAILY_TOTAL: '0'
-          MAX_DAILY_LINKEDIN: '2'
+          MAX_DAILY_LINKEDIN: '1'
           LINKEDIN_MIN_INTERVAL_MINUTES: '150'
           LINKEDIN_SCHEDULE_GRACE_MINUTES: '60'
         run: |

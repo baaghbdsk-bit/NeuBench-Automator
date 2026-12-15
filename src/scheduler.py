@@ -2078,17 +2078,14 @@ class AutomaterEngine:
 
                 # Dynamic Audience & Format Matrix (Zero Hardcoded Topics)
                 DEMOGRAPHIC_SPECTRUM = [
-                    "school_kid",       # School kids and curious beginners (10-16 yrs)
-                    "college_student",  # College students and aspiring devs
                     "working_pro",      # Working software engineers and professionals
                     "staff_engineer",   # Senior and staff systems architects
-                    "ai_curious",       # AI terminology seekers and practitioners
+                    "ai_curious",       # AI builders and practitioners
                 ]
                 CONTENT_FORMATS = [
-                    "versus_comparison",       # A vs B with trade-offs
-                    "terminology_demystified", # Jargon demystified
-                    "systems_breakdown",       # Under the hood architecture
-                    "trend_news",              # Live research and news breakdown
+                    "trend_news",              # Live research, model releases, and industry debates
+                    "versus_comparison",       # Real-world engineering trade-offs (A vs B)
+                    "systems_breakdown",       # Production failure modes and architecture lessons
                 ]
 
                 target_demographic = DEMOGRAPHIC_SPECTRUM[total_li % len(DEMOGRAPHIC_SPECTRUM)]
@@ -2290,12 +2287,19 @@ class AutomaterEngine:
                 for entry in post_state.get("posts", [])[-6:]
                 if isinstance(entry, dict) and entry.get("visual_format")
             ][::-1]
+            # Empirical LinkedIn bias: text_only essays outperform GIFs/carousels on small accounts;
+            # reserve occasional notebook_carousel for 1-in-4 posts and avoid animated_flow_gif.
+            prefer_text_only = "text_only" if (total_li % 4 != 0) else None
             visual_fmt, format_reason = portfolio.decide_portfolio_format(
                 topic_title,
                 summary=topic_summary,
                 audience=target_demographic,
+                explicit_format=prefer_text_only,
                 recent_formats=recent_formats
             )
+            if visual_fmt == "animated_flow_gif":
+                visual_fmt = "text_only"
+                format_reason = "Overridden to text_only based on LinkedIn impression performance."
             console.print(f"[bold magenta]🎨 Portfolio Manager Format Decision:[/bold magenta] [cyan]{visual_fmt}[/cyan] ({format_reason})")
 
             media_path = None
