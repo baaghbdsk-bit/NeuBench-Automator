@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:Knowing When to Teach: Learning from Teachable Prefixes in Multilingual Reasoning Distillation",
     "t10 league",
     "bsky:Tesla expands robotaxi service to San Antonio",
     "russell brand movies",
@@ -499,7 +498,8 @@
     "bsky:Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
     "bsky:Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
     "bsky:What is a Vector Embedding? The Secret GPS of AI",
-    "bsky:Vector Embeddings: The Secret Treasure Map AI Uses to Understand Words"
+    "bsky:Vector Embeddings: The Secret Treasure Map AI Uses to Understand Words",
+    "bsky:Kodiak AI makes the leap to commercial driverless trucking on public highways"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1302,7 +1302,8 @@
         "post:244fa3782047e018e038269a35762c8ad62084010b79e598abb7476f4633a1f4",
         "post:8e5be7c05f93712515a9e635c3d451785d4473bbbb1f64fdca3da96d3b6f1ecc",
         "post:5d290b138e850d479b964f8d6fa626ec7b4866dbc276d0f13b5ed9f68d7e1cec",
-        "post:720f5bca298b50d1719647d252e899d026562a776e4bb6f99032db68dc24380b"
+        "post:720f5bca298b50d1719647d252e899d026562a776e4bb6f99032db68dc24380b",
+        "post:1d36a0cff7584f46bf57d54fb77abdd61d3667c921231523f315870ad1f5dba1"
       ],
       "pending": [
         {
