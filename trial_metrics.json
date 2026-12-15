@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-15T04:02:18.721239+00:00",
+    "last_updated": "2026-12-15T05:02:46.560253+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5607,
-    "original_posts_attempted": 1741,
+    "total_cycles_executed": 5611,
+    "original_posts_attempted": 1742,
     "original_posts_succeeded": 337,
-    "replies_attempted": 1189,
-    "replies_succeeded": 82,
+    "replies_attempted": 1190,
+    "replies_succeeded": 83,
     "reposts_attempted": 227,
     "reposts_succeeded": 24,
-    "actions_skipped": 4069,
+    "actions_skipped": 4072,
     "failed_operations": 213,
-    "ai_generation_requests": 1766,
+    "ai_generation_requests": 1767,
     "ai_generation_failures": 53,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-11T22:02:09.643444+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-11T22:02:14.211006+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-11T22:02:14.220716+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.93
-    },
-    {
-      "timestamp": "2026-12-11T22:02:14.229574+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 3.94
-    },
     {
       "timestamp": "2026-12-11T23:02:23.849243+00:00",
       "action_type": "original_post",
@@ -5018,6 +4978,46 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 4.06
+    },
+    {
+      "timestamp": "2026-12-15T05:01:52.580823+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-15T05:01:52.597432+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-15T05:01:52.603332+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-15T05:02:46.560215+00:00",
+      "action_type": "reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "https://x.com/AnthropicAI/status/2131398848014888976",
+      "content_preview": "Can’t wait for the 45-minute deep dive on how the safety team lost another internal debate to the revenue spreadsheet.",
+      "reason": "",
+      "duration_s": 53.46
     }
   ]
 }
