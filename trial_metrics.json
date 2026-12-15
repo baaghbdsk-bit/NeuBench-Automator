@@ -1,12 +1,12 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-15T09:02:59.400036+00:00",
+    "last_updated": "2026-12-15T09:06:52.952884+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5631,
-    "original_posts_attempted": 1748,
+    "total_cycles_executed": 5628,
+    "original_posts_attempted": 1747,
     "original_posts_succeeded": 337,
     "replies_attempted": 1195,
     "replies_succeeded": 85,
@@ -19,6 +19,36 @@
     "rate_limits_encountered": 0
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-12T01:02:32.337485+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 4.02
+    },
+    {
+      "timestamp": "2026-12-12T01:02:32.344261+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 4.03
+    },
+    {
+      "timestamp": "2026-12-12T02:01:54.599801+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
     {
       "timestamp": "2026-12-12T02:01:54.620712+00:00",
       "action_type": "linkedin_post",
@@ -4980,44 +5010,14 @@
       "duration_s": 3.75
     },
     {
-      "timestamp": "2026-12-15T09:02:12.702572+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-15T09:02:12.717909+00:00",
+      "timestamp": "2026-12-15T09:06:52.952863+00:00",
       "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-15T09:02:12.723802+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-15T09:02:59.399998+00:00",
-      "action_type": "reply",
       "status": "success",
       "is_dry_run": false,
-      "target": "https://x.com/OpenAI/status/2132557293476823050",
-      "content_preview": "Can’t wait to watch it hallucinate a rm -rf root because I asked it to tidy up my downloads folder.",
+      "target": "LinkedIn B2B",
+      "content_preview": "I chose a B-Tree for a high-throughput event logging pipeline and watched write latency spike until the storage subsyste",
       "reason": "",
-      "duration_s": 46.17
+      "duration_s": 173.68
     }
   ]
 }
