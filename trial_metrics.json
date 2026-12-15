@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-15T18:02:21.276354+00:00",
+    "last_updated": "2026-12-15T18:57:33.060158+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5689,
+    "total_cycles_executed": 5690,
     "original_posts_attempted": 1767,
     "original_posts_succeeded": 337,
     "replies_attempted": 1212,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 24,
     "actions_skipped": 4149,
     "failed_operations": 214,
-    "ai_generation_requests": 1770,
+    "ai_generation_requests": 1771,
     "ai_generation_failures": 54,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-12T10:01:56.365537+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
     {
       "timestamp": "2026-12-12T10:01:56.372245+00:00",
       "action_type": "reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.89
+    },
+    {
+      "timestamp": "2026-12-15T18:57:33.060130+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": true,
+      "target": "LinkedIn B2B",
+      "content_preview": "I stopped treating LLM KV Cache Eviction and PagedAttention as an abstract pattern because latency, memory, and failure ",
+      "reason": "",
+      "duration_s": 176.25
     }
   ]
 }
