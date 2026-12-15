@@ -572,15 +572,15 @@ Return ONLY valid JSON in this exact shape:
 Rules:
 - Use only facts present in the topic or context. Never invent a number, date, name, quote, funding amount, or study result. If a metric is not provided, describe the risk or the action qualitatively instead.
 - Use the named company, product, model, or incident from the topic. Do not swap a provided name for a generic label like "a major exchange" or "a leading model".
-- Open the caption with the most concrete fact in the context, not a generic statement about the industry.
+- Vary the opening line across posts! Rotate between: (a) a contrarian claim ("Most teams overcomplicate X when..."), (b) a concrete trade-off ("A beats B on latency, until..."), (c) a production failure pattern, (d) a myth-buster, or (e) a direct first-person observation. Never reuse the exact same opening structure as the recent posts above.
 - Never use em dashes or en dashes. Use a period, comma, or colon.
-- Do not open with "I spent", "Here is", "Let us dive in", "In today's", "Game changer", "Unlock", or "The future of".
+- Do not open with "I spent", "I wasted", "Here is", "Let us dive in", "In today's", "Game changer", "Unlock", or "The future of".
 - Each slide makes one point. Cover headline <= 70 chars, subhead <= 120 chars.
 - Slide title <= 60 chars, body <= 240 chars, takeaway <= 120 chars.
 - Framework: 3 or 4 steps. Label <= 30 chars, detail <= 90 chars.
 - Cover subhead states the consequence for the reader, not a generic industry observation.
 - CTA headline <= 60 chars and gives one concrete action tied to this topic that the reader can do today. Do not use a generic "test your systems" or "benchmark your workflows" pitch unless the topic is about benchmarks. Keep the website field empty.
-- post_text: 600 to 1000 chars. Plain text only. No markdown, no bold, no tables, no URLs, no emoji bullets. Short lines. End with one specific question. Do not mention a first comment.
+- post_text: 600 to 1000 chars. Plain text only. No markdown, no bold, no tables, no URLs, no emoji bullets. Short lines. End with ONE opinion-forcing question where readers pick a side or share what they recommend (e.g. "Which side are you picking?", "Option A or Option B in your stack?", "What do you recommend instead?"). Never ask generic "Thoughts?" or abstract homework questions. Do not mention a first comment.
 - first_comment: <= 350 chars. Add ONE new engineering detail or decision rule absent from the post. No question, no URLs, no invented stats.
 - alt_text: <= 180 chars, describe what the carousel shows.
 - hashtags: 3 to 5 specific tags. Mix one broad tag with two or three topic-specific tags. Avoid generic tags like #Tech or #Business. Do not repeat the same three tags on every post.
@@ -706,26 +706,43 @@ Rules:
         # attachment, and the copy should stand on its own in the feed.
         visual_ref_instruction = 'Do not mention any attached image, visual, diagram, carousel, or guide. The text must stand alone.'
 
+        hook_styles = [
+            "Open with a sharp contrarian engineering or career claim (e.g. 'Most teams...', 'Stop treating...') with a clear consequence and mechanism.",
+            "Open with a head-to-head trade-off ('A beats B on X, until Y breaks...') so the reader immediately sees both sides.",
+            "Open with a production or hiring myth-buster that challenges the industry default and explains why.",
+            "Open with a crisp first-person lesson or decision you changed your mind about ('I switched from...', 'I stopped...') without inventing fake day/week stories.",
+            "Open with a direct, high-stakes scenario readers recognize immediately and explain the hidden cost.",
+        ]
+        chosen_hook = random.choice(hook_styles)
+
+        career_guidance = ""
+        if format_type == "career_and_learning":
+            career_guidance = (
+                "\nCAREER & LEARNING MODE: Help software/AI engineers practically with job search, resume/portfolio bullets, interview prep, or top free learning resources.\n"
+                "- If recommending a video/talk/course, name REAL, well-known engineering resources by exact title and creator (e.g. Andrej Karpathy's 'Intro to Large Language Models', Anthropic's 'Building Effective Agents' guide, Stanford CS224N, Designing Data-Intensive Applications) so readers can search them directly — NEVER invent a YouTube URL or fake link.\n"
+                "- Ask readers which approach, job board, resume fix, or learning resource they recommend so people share their own picks in the comments.\n"
+            )
+
         prompt = f"""You are a sharp AI engineer writing on LinkedIn for other engineers. You are not a brand and not a lecturer.
 
 Topic: "{topic}"
 Summary / Context: "{summary}"{comp_context}
-Audience Tier: {target_audience} ({aud_note})
+Audience Tier: {target_audience} ({aud_note}){career_guidance}
 
 STRUCTURE REQUIREMENTS (1,200 to 1,900 characters total):
-1. THE HOOK — write the first line in FIRST PERSON with a real consequence and a named mechanism. Say what you did, what broke, or what you changed your mind about. The reader must be able to disagree with you.
-   BANNED openers: "What is X", "Understanding the real-world mechanics of X", "Your X ... yet/but", "Every time", "Imagine", "In today's", "Game changer", "Unlock".
+1. THE HOOK — {chosen_hook} The reader must be able to take a side or disagree with you.
+   BANNED openers: "What is X", "Understanding the real-world mechanics of X", "Your X ... yet/but", "Every time", "Imagine", "In today's", "Game changer", "Unlock", "I spent X days/weeks", "I wasted three days".
    BANNED: invented numbers. Use NO number unless the exact value and unit appear in the Summary / Context above. If no number is supplied, describe the trade-off qualitatively. Never use "up to", ranges, or hedged statistics.
 2. PLAIN-ENGLISH INTUITION:
-   Explain WHAT this mechanism is and WHY it exists in simple language. Zero gatekeeping, zero buzzwords without definition.
-3. UNDER-THE-HOOD EXECUTION LIFECYCLE:
-   Walk through what actually happens, step by step, and where it fails in production.
-4. THE PRODUCTION CATCH & TRADE-OFFS:
-   Address the real trade-offs: memory vs compute, invalidation, routing skew, tail behaviour, operational cost. Take a position; do not hedge with "it depends".
+   Explain WHAT this mechanism or career rule is and WHY it matters in simple language. Zero gatekeeping, zero buzzwords without definition.
+3. UNDER-THE-HOOD EXECUTION OR PRACTICAL PLAYBOOK:
+   Walk through what actually happens, step by step, and where people get stuck in production or job/interview prep.
+4. THE REAL TRADE-OFFS (BOTH SIDES):
+   Present the real trade-offs clearly so engineers have a reason to pick a side. Take a clear stance; do not hedge with "it depends".
 5. NO VISUAL REFERENCES:
    {visual_ref_instruction}
-6. DISCUSSION QUESTION:
-   End with exactly one short, specific question that an engineer can answer in a few words about the mechanism you named. Never "thoughts?", "what do you think?", "agree?", or "comment below".
+6. OPINION-FORCING DISCUSSION QUESTION:
+   End with exactly one short, low-friction question (< 100 chars) that pushes readers to pick a side or share their recommendation (e.g. "Which side are you picking?", "A or B in your stack?", "Which resource or approach do you recommend?"). Never "thoughts?", "what do you think?", "agree?", or "comment below".
 7. FORMATTING RULES:
    - Short paragraphs (1 to 3 sentences) separated by double newlines.
    - Simple bullet points (- ) where appropriate.
@@ -752,15 +769,26 @@ STRUCTURE REQUIREMENTS (1,200 to 1,900 characters total):
             "The mechanism matters more than the label: where work is routed, "
             "what state is kept, and which failure mode appears first under load."
         )
+        if format_type == "career_and_learning":
+            return (
+                f"Most engineers rewrite their resume or binge random tutorials instead of fixing what hiring managers and real builds actually test on {clean_topic}.\n\n"
+                f"The trap is spending weeks optimizing the wrong signal. {context}\n\n"
+                "Three practical moves consistently separate candidates who get callbacks from those stuck in automated rejections:\n"
+                "- Lead with concrete production trade-offs: explain what broke, what constraint you hit, and why you chose one architecture over another.\n"
+                "- Study high-signal engineering talks instead of surface summaries: Andrej Karpathy's LLM deep dives and Anthropic's 'Building Effective Agents' give real mental models.\n"
+                "- Go beyond generic Easy Apply queues by reaching out to small engineering teams shipping in public.\n\n"
+                "Between shipping one real public project and tailoring resumes for fifty roles, which one do you recommend first?\n\n"
+                "#SoftwareEngineering #TechCareers #AIEngineering"
+            )
         return (
-            f"I stopped treating {clean_topic} as an abstract pattern because latency, memory, and failure domains diverge fast under real traffic.\n\n"
-            f"Most teams pick the default early and pay the operational cost later. {context}\n\n"
+            f"Most teams treat {clean_topic} as a solved default until latency, memory, and failure domains diverge fast under real traffic.\n\n"
+            f"Teams pick the easy option early and pay the operational cost later. {context}\n\n"
             "When you trace the execution lifecycle end to end, three boundaries decide whether the system holds up:\n"
             "- Admission and backpressure: queues grow silently when upstream producers outpace downstream drains.\n"
             "- State ownership and invalidation: stale caches and split-brain state create subtle correctness bugs before throughput even saturates.\n"
             "- Recovery under partial failure: retries without jitter or idempotency turn a small blip into cascading latency.\n\n"
-            "The cost is paid at the boundary, not in the happy path. I would measure tail behaviour and memory pressure there first.\n\n"
-            "Which failure mode would you test first in your own system?\n\n"
+            "The cost is paid at the boundary, not in the happy path. Measure tail behaviour and memory pressure there before tuning anything else.\n\n"
+            "Would you prioritize backpressure or state invalidation first in your stack?\n\n"
             "#SystemDesign #SoftwareEngineering #Architecture"
         )
 
@@ -1388,7 +1416,7 @@ Return ONLY valid JSON with this exact schema:
                 "• Implementation Reference Pattern\n"
                 "• Production Traps & Latency Pitfalls\n"
                 "• Revision Checklist for System Designers\n\n"
-                "Which failure mode broke your deployment first?\n\n"
+                "Which side matches how your team runs this in production?\n\n"
                 "#SoftwareEngineering #SystemDesign #ComputerScience #Programming #DevOps"
             ),
             "first_comment": "One detail the post skips: the failure mode shows up at the boundary, not in the happy path. Test the boundary first.",
@@ -1612,7 +1640,7 @@ Return ONLY valid JSON matching this schema:
                 "• Production Code Patterns & Consumer Ergonomics\n"
                 "• Critical Pitfalls & Failure Modes\n"
                 "• Golden Selection Rules\n\n"
-                "Which failure mode would you test first?\n\n"
+                f"Between {name_a} and {name_b}, which side are you picking for production?\n\n"
                 "#SystemDesign #SoftwareEngineering #Architecture #DevOps #Programming"
             ),
             "first_comment": "One detail the post skips: the failure mode shows up at the boundary, not in the happy path. Test the boundary first.",
@@ -1643,7 +1671,8 @@ Return ONLY valid JSON matching this schema:
             "versus_comparison": "Versus / Comparison (A vs B) - Contrast two competing tools, frameworks, architectures, or paradigms with clear trade-offs.",
             "terminology_demystified": "Terminology Demystified - Demystify an intimidating tech or AI term with crystal-clear intuition and diagrams.",
             "systems_breakdown": "Systems and How It Works - Deconstruct how a real-world system or algorithm works under the hood.",
-            "trend_news": "Live Tech and Research Breakdown - Translate a recent tech development, research paper, or benchmark into practical engineering insight."
+            "trend_news": "Live Tech and Research Breakdown - Translate a recent tech development, research paper, or benchmark into practical engineering insight.",
+            "career_and_learning": "Engineer Career, Job Search, Resume & Learning Guide - Practical, opinionated help for software/AI engineers: where to find real engineering roles, how to fix resume project bullets, portfolio/interview prep, or the single best free video/talk to learn a topic (like agentic AI or systems design)."
         }
 
         aud_key = target_audience if target_audience in demographics else random.choice(list(demographics.keys()))
@@ -1666,6 +1695,15 @@ Return ONLY valid JSON matching this schema:
             if top_signals:
                 news_block = "LIVE TECH NEWS AND RESEARCH SIGNALS FROM TODAY:\n" + "\n".join(top_signals)
 
+        extra_fmt_rules = ""
+        if fmt_key == "career_and_learning":
+            extra_fmt_rules = (
+                "\n5. Since format is 'career_and_learning', pick a specific, high-help topic for software/AI engineers — such as: "
+                "best places to apply for AI/backend roles beyond Easy Apply, how to rewrite an AI/agent project bullet on a resume, "
+                "portfolio projects that actually get interviews vs generic RAG wrappers, or the best free video/talk to learn agentic AI or system design. "
+                "Frame it so engineers can debate or recommend their own favorite resource/strategy in the comments."
+            )
+
         prompt = f"""You are a world-class Tech and AI Content Creator and Educator.
 Your mission is to make computing and artificial intelligence fascinating, actionable, and crystal clear.
 
@@ -1681,11 +1719,11 @@ RECENT TOPICS ALREADY COVERED (CRITICAL: DO NOT REPEAT OR CLOSELY DUPLICATE ANY 
 {recent_block}
 
 INSTRUCTIONS:
-1. Choose a timely, opinionated, debate-worthy Tech or AI topic that working engineers actually argue about on LinkedIn (production failures, inference cost, agent reliability, RAG vs long-context, eval traps, real-world architecture trade-offs).
+1. Choose a timely, opinionated, debate-worthy Tech, AI, or Engineer-Career topic that working engineers actually argue about or need help with on LinkedIn (production failures, inference cost, agent reliability, RAG vs long-context, eval traps, resume/job-search strategy, or best learning videos).
 2. AVOID generic CS-101 / textbook titles (never pick 'CPU vs GPU', 'Stack vs Heap', 'How DNS Works', or 'What is X' definitions).
-3. If live news signals are provided above, strongly prefer reacting to a real current development or engineering controversy from today's signals.
+3. If live news signals are provided above and format is not 'career_and_learning', strongly prefer reacting to a real current development or engineering controversy from today's signals.
 4. If format is 'versus_comparison', pick real production trade-offs (e.g. 'RAG vs Long-Context Windows', 'Fine-Tuning vs Prompt + Evals', 'Sync Tool Calls vs Async Agent Queues').
-5. Do NOT repeat any core concept from RECENT TOPICS ALREADY COVERED (even with slightly reworded titles).
+5. Do NOT repeat any core concept from RECENT TOPICS ALREADY COVERED (even with slightly reworded titles).{extra_fmt_rules}
 
 Return valid JSON matching this schema:
 {{
@@ -1810,8 +1848,8 @@ Return valid JSON matching this schema:
             "Rules:\n"
             "1. Remove ANY unverified numbers, percentages, timings, or metrics unless they were explicitly in the source.\n"
             "2. Remove ALL absolute claims (never write: eliminates, always, never, guarantees, impossible, 100%, zero latency, completely).\n"
-            "3. Start line 1 with a strong first-person engineering observation ('I ...' or 'I\\'ve ...') explaining a real causal mechanism ('because', 'when', 'after') and concrete stakes (latency, memory, cost, failure).\n"
-            "4. Include an explicit engineering stance (e.g. 'most teams...', 'the default is...', 'I stopped...').\n"
+            "3. Start line 1 with a strong, direct engineering or career stance (e.g. 'Most teams...', 'Stop treating...', 'I stopped...') explaining a real causal mechanism ('because', 'when', 'after') and concrete stakes (latency, memory, cost, hiring, failure).\n"
+            "4. Include an explicit stance (e.g. 'most teams...', 'the default is...', 'instead of...', 'I stopped...').\n"
             f"5. {question_rule}\n"
             f"6. Keep total length under {max_chars} characters. Output ONLY the rewritten post text."
         )
@@ -1849,18 +1887,20 @@ def build_voice_safe_linkedin_post(
             f"Most teams pick the default early and pay the operational cost later. "
             f"{clean_summary or f'Comparing {concept_a} against {concept_b} comes down to tail latency, state boundaries, and recovery overhead.'}"
         )
+        question = f"Between {concept_a} and {concept_b}, which side are you picking in prod?"
     else:
         opener = (
-            f"I kept running into latency and memory bottlenecks on {clean_topic} "
-            "because most teams optimize the happy path instead of the boundary."
+            f"Most teams hit latency and memory bottlenecks on {clean_topic} "
+            "because they optimize the happy path instead of the boundary."
         )
         body = (
             f"{clean_summary or 'In production, backpressure, memory layout, and failure recovery decide whether throughput holds under load.'}"
         )
+        question = "Which boundary would you harden first in your own stack?"
     return (
         f"{opener}\n\n"
         f"{body}\n\n"
-        "Which failure mode broke your deployment first?\n\n"
+        f"{question}\n\n"
         "#SystemDesign #SoftwareEngineering #Architecture #Engineering"
     )
 

@@ -13,23 +13,23 @@ import requests
 
 def detect_facets(text: str) -> List[Dict[str, Any]]:
     """
-    Parses URLs from text and creates AT Protocol facets (app.bsky.richtext.facet)
-    using UTF-8 byte indices so URLs render as clickable hyperlinks on Bluesky.
+    Parses URLs and #hashtags from text and creates AT Protocol facets
+    (app.bsky.richtext.facet#link and #tag) using UTF-8 byte indices.
     """
     facets = []
-    
-    # URL pattern (http, https or bare domains)
+
+    # URL pattern (http, https)
     url_regex = re.compile(r"(https?://[^\s()<>]+)")
     for match in url_regex.finditer(text):
         raw_url = match.group(0).rstrip(".,!?:;)'\"")
         full_url = raw_url if raw_url.startswith("http") else f"https://{raw_url}"
-        
+
         start_char = match.start()
         end_char = start_char + len(raw_url)
-        
+
         byte_start = len(text[:start_char].encode("utf-8"))
         byte_end = len(text[:end_char].encode("utf-8"))
-        
+
         facets.append({
             "index": {
                 "byteStart": byte_start,
@@ -40,6 +40,28 @@ def detect_facets(text: str) -> List[Dict[str, Any]]:
                 "uri": full_url
             }]
         })
+
+    # Hashtag pattern (#Tag -> app.bsky.richtext.facet#tag)
+    tag_regex = re.compile(r"(?:^|(?<=\s))#([A-Za-z][A-Za-z0-9_]{1,63})\b")
+    for match in tag_regex.finditer(text):
+        tag_name = match.group(1)
+        start_char = match.start()
+        end_char = match.end()
+
+        byte_start = len(text[:start_char].encode("utf-8"))
+        byte_end = len(text[:end_char].encode("utf-8"))
+
+        facets.append({
+            "index": {
+                "byteStart": byte_start,
+                "byteEnd": byte_end
+            },
+            "features": [{
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": tag_name
+            }]
+        })
+
     return facets
 
 
@@ -134,6 +156,7 @@ class BlueskyClient:
         record: Dict[str, Any] = {
             "$type": "app.bsky.feed.post",
             "text": text,
+            "langs": ["en"],
             "createdAt": now_iso
         }
 
@@ -217,6 +240,22 @@ class BlueskyClient:
             pass
         return []
 
+    def list_notifications(self, limit: int = 15) -> List[Dict[str, Any]]:
+        """Fetches recent Bluesky notifications (replies, mentions) via XRPC API."""
+        if not self.session:
+            ok, _ = self.login()
+            if not ok:
+                return []
+        url = "https://bsky.social/xrpc/app.bsky.notification.listNotifications"
+        headers = {"Authorization": f"Bearer {self.session['accessJwt']}"}
+        try:
+            res = requests.get(url, params={"limit": limit}, headers=headers, timeout=10)
+            if res.status_code == 200:
+                return res.json().get("notifications", [])
+        except Exception:
+            pass
+        return []
+
     def reply(self, parent_post: Dict[str, Any], reply_text: str) -> Tuple[bool, str]:
         """
         Replies to a specific Bluesky post using official AT Protocol thread refs (root and parent).
@@ -249,6 +288,7 @@ class BlueskyClient:
         record: Dict[str, Any] = {
             "$type": "app.bsky.feed.post",
             "text": reply_text,
+            "langs": ["en"],
             "createdAt": now_iso,
             "reply": {
                 "root": root_ref,

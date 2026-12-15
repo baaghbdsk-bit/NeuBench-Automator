@@ -1615,11 +1615,20 @@ class AutomaterEngine:
         except Exception:
             pass
 
+        used_topics_list = list(used_topics)
         bsky_cycle = len([e for e in self.tracker.metrics.get("recent_events", []) if "bluesky" in e.get("action_type", "")])
-        available_concepts = [c for c in self.hunter.get_educational_concepts() if str(c.get("title", "")).strip().lower() not in used_topics]
-        
+        available_concepts = [
+            c for c in self.hunter.get_educational_concepts()
+            if str(c.get("title", "")).strip().lower() not in used_topics
+            and not is_near_duplicate_topic(str(c.get("title", "")), used_topics_list)
+        ]
+
         # Candidate live trends
-        candidate_trends = [t for t in self.hunter.get_linkedin_topics() if str(t.get("title", "")).strip().lower() not in used_topics]
+        candidate_trends = [
+            t for t in self.hunter.get_linkedin_topics()
+            if str(t.get("title", "")).strip().lower() not in used_topics
+            and not is_near_duplicate_topic(str(t.get("title", "")), used_topics_list)
+        ]
 
         media_path = None
         concept = None
@@ -2085,7 +2094,14 @@ class AutomaterEngine:
                 CONTENT_FORMATS = [
                     "trend_news",              # Live research, model releases, and industry debates
                     "versus_comparison",       # Real-world engineering trade-offs (A vs B)
+                    "career_and_learning",     # Practical engineer career, job/resume tips, best learning videos (30%)
                     "systems_breakdown",       # Production failure modes and architecture lessons
+                    "trend_news",
+                    "versus_comparison",
+                    "career_and_learning",
+                    "systems_breakdown",
+                    "trend_news",
+                    "career_and_learning",
                 ]
 
                 target_demographic = DEMOGRAPHIC_SPECTRUM[total_li % len(DEMOGRAPHIC_SPECTRUM)]
@@ -2155,7 +2171,15 @@ class AutomaterEngine:
                             recent_topics=recent_posted_topics,
                             live_news_signals=available_live_trends
                         )
-                        mode_tag = "comparison" if (chosen_format == "versus_comparison" or " vs " in dynamic_topic.get("title", "").lower()) else "concept"
+                        mode_tag = (
+                            "career_and_learning"
+                            if chosen_format == "career_and_learning"
+                            else (
+                                "comparison"
+                                if (chosen_format == "versus_comparison" or " vs " in dynamic_topic.get("title", "").lower())
+                                else "concept"
+                            )
+                        )
                         if is_near_duplicate_topic(str(dynamic_topic.get("title", "")), recent_posted_topics):
                             console.print("[yellow]↩️ AI ideated a topic too close to a recent post. Skipping it.[/yellow]")
                         else:
@@ -2194,6 +2218,21 @@ class AutomaterEngine:
                                 concept_a=item.get("concept_a", ""),
                                 concept_b=item.get("concept_b", "")
                             )
+                        elif mode == "career_and_learning":
+                            console.print(f"[bold]🧭 LinkedIn Career & Learning Guide:[/bold] {title}")
+                            recent_hooks = [
+                                (
+                                    str(entry.get("opener") or "").strip()[:80]
+                                    or (str(entry.get("content") or "").splitlines()[0][:80] if entry.get("content") else str(entry.get("title", ""))[:80])
+                                )
+                                for entry in post_state.get("posts", [])[-6:]
+                            ]
+                            plan = self.ai.generate_linkedin_carousel_plan(
+                                title,
+                                summary,
+                                pillar="SURVIVAL",
+                                recent_hooks=[h for h in recent_hooks if h],
+                            )
                         elif mode == "concept":
                             console.print(f"[bold]🎓 LinkedIn Educational Notes (Deep Dive):[/bold] {title}")
                             plan = self.ai.generate_educational_notes_plan(item)
@@ -2209,7 +2248,10 @@ class AutomaterEngine:
                             else:
                                 console.print(f"[bold]LinkedIn Topic (Professional Carousel):[/bold] {title}")
                                 recent_hooks = [
-                                    (str(entry.get("content") or "").splitlines()[0][:80] if entry.get("content") else str(entry.get("title", ""))[:80])
+                                    (
+                                        str(entry.get("opener") or "").strip()[:80]
+                                        or (str(entry.get("content") or "").splitlines()[0][:80] if entry.get("content") else str(entry.get("title", ""))[:80])
+                                    )
                                     for entry in post_state.get("posts", [])[-6:]
                                 ]
                                 plan = self.ai.generate_linkedin_carousel_plan(
@@ -2778,62 +2820,98 @@ class AutomaterEngine:
 
 
     def _execute_bluesky_sniper_replies(self, start_time: float) -> bool:
-        """Finds discussions across tech and AI engineering on Bluesky and posts professional, insightful replies."""
+        """Finds active Bluesky discussions & incoming replies, ranking candidates and posting up to 3 technical replies."""
         console.print("[bold cyan]🌌 Mode: Bluesky Professional Technical Replies[/bold cyan]")
         if not self.bluesky.is_configured():
             console.print("[yellow]Bluesky credentials not configured. Skipping.[/yellow]")
             return False
-        
-        search_queries = ["AI benchmark OR LLM", "machine learning architecture", "inference latency", "open source model", "deep learning"]
-        random.shuffle(search_queries)
+
         own_handle = (config.BLUESKY_HANDLE or "").lower().lstrip("@")
         replied = set(self.tracker.history.get("bluesky_replied_uris", []))
+        max_replies = 3
+        replies_sent = 0
+        candidates: List[Dict[str, Any]] = []
 
-        target_p = None
-        for q in search_queries[:3]:
-            posts = self.bluesky.search_viral_posts(query=q, limit=8)
-            for post in posts:
+        # 1. Prioritize incoming replies/mentions so active conversations get fast follow-ups
+        try:
+            for notif in self.bluesky.list_notifications(limit=15):
+                if notif.get("reason") not in {"reply", "mention"}:
+                    continue
+                uri = notif.get("uri") or ""
+                cid = notif.get("cid") or ""
+                author_handle = (notif.get("author", {}).get("handle") or "").lower()
+                text = (notif.get("record", {}) or {}).get("text", "")
+                if not uri or not cid or uri in replied or not text:
+                    continue
+                if own_handle and author_handle == own_handle:
+                    continue
+                candidates.append({
+                    "uri": uri,
+                    "cid": cid,
+                    "author": notif.get("author", {}),
+                    "record": notif.get("record", {}),
+                    "_score": 10_000,
+                })
+        except Exception:
+            pass
+
+        # 2. Search tech & AI engineering threads and rank by engagement
+        search_queries = ["AI benchmark OR LLM", "machine learning architecture", "inference latency", "open source model", "deep learning"]
+        random.shuffle(search_queries)
+        seen_uris = {c["uri"] for c in candidates}
+        for q in search_queries[:4]:
+            for post in self.bluesky.search_viral_posts(query=q, limit=8):
                 uri = post.get("uri") or post.get("cid") or ""
                 author_handle = (post.get("author", {}).get("handle") or "").lower()
-                if not uri or uri in replied:
+                if not uri or uri in replied or uri in seen_uris:
                     continue
                 if own_handle and author_handle == own_handle:
                     continue
                 if not post.get("record", {}).get("text"):
                     continue
-                target_p = post
-                break
-            if target_p is not None:
-                break
+                seen_uris.add(uri)
+                score = (
+                    int(post.get("likeCount") or 0) * 2
+                    + int(post.get("replyCount") or 0) * 3
+                    + int(post.get("repostCount") or 0)
+                )
+                post["_score"] = score
+                candidates.append(post)
 
-        if target_p is None:
+        if not candidates:
             console.print("[yellow]No fresh technical Bluesky discussions found. Skipping.[/yellow]")
             return False
-        target_uri = target_p.get("uri") or target_p.get("cid") or ""
-        author = target_p.get("author", {}).get("handle", "user")
-        text = target_p.get("record", {}).get("text", "")
-        reply_take = self._publish_gate(
-            self.ai.generate_bluesky_sniper_reply(author, text),
-            action_type="bluesky_reply", target=author, start_time=start_time,
-            source_context=text or "",
-        )
-        if not reply_take:
-            return False
-        ok, msg = self.bluesky.reply(target_p, reply_take)
-        if ok:
-            console.print(f"[bold green]✅ Replied professionally on Bluesky to @{author}: {reply_take[:60]}...[/bold green]")
-            uri_history = self.tracker.history.setdefault("bluesky_replied_uris", [])
-            uri_history.append(target_uri)
-            self.tracker.history["bluesky_replied_uris"] = uri_history[-200:]
-            self.tracker.save_history()
-            self.tracker.record_event(
-                action_type="bluesky_reply",
-                status="success",
-                target_identifier=f"@{author}",
-                content_preview=reply_take,
-                duration_seconds=time.time() - start_time,
-                is_dry_run=self.safety.dry_run
+
+        candidates.sort(key=lambda p: p.get("_score", 0), reverse=True)
+        for target_p in candidates[: max_replies * 2]:
+            if replies_sent >= max_replies:
+                break
+            target_uri = target_p.get("uri") or target_p.get("cid") or ""
+            author = target_p.get("author", {}).get("handle", "user")
+            text = target_p.get("record", {}).get("text", "")
+            reply_take = self._publish_gate(
+                self.ai.generate_bluesky_sniper_reply(author, text),
+                action_type="bluesky_reply", target=author, start_time=start_time,
+                source_context=text or "",
             )
-            return True
-        return False
+            if not reply_take:
+                continue
+            ok, msg = self.bluesky.reply(target_p, reply_take)
+            if ok:
+                replies_sent += 1
+                console.print(f"[bold green]✅ Replied professionally on Bluesky to @{author}: {reply_take[:60]}...[/bold green]")
+                uri_history = self.tracker.history.setdefault("bluesky_replied_uris", [])
+                uri_history.append(target_uri)
+                replied.add(target_uri)
+                self.tracker.history["bluesky_replied_uris"] = uri_history[-200:]
+                self.tracker.save_history()
+                self.tracker.record_event(
+                    action_type="bluesky_reply",
+                    status="success",
+                    target_identifier=f"@{author}",
+                    content_preview=reply_take,
+                    duration_seconds=time.time() - start_time,
+                    is_dry_run=self.safety.dry_run
+                )
+        return replies_sent > 0
 

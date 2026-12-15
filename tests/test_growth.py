@@ -227,6 +227,48 @@ class EvidenceGateTests(unittest.TestCase):
         self.assertTrue(ok, issues)
         self.assertNotIn("eliminates", cleaned.lower())
 
+    def test_spelled_out_anecdote_is_rejected(self):
+        ok, _, issues = evidence_gate(
+            "I wasted three days debugging latency because the cache was cold. Most teams miss this. Which side are you picking?",
+            topic_title="Cache latency",
+            source_context="",
+            require_voice=True,
+        )
+        self.assertFalse(ok)
+        self.assertTrue(any("anecdote" in i for i in issues), issues)
+
+    def test_contrarian_stance_passes_voice_without_first_person_i(self):
+        ok, _, issues = evidence_gate(
+            "Most teams treat RAG and long-context models as interchangeable until latency and cost diverge under load.\n\n"
+            "Between RAG and 1M-token context, which side are you picking in prod?",
+            topic_title="RAG vs Long Context",
+            source_context="",
+            require_question=True,
+            require_voice=True,
+        )
+        self.assertTrue(ok, issues)
+
+    def test_bluesky_detect_facets_emits_links_and_hashtags(self):
+        from src.bluesky_client import detect_facets
+
+        text = "Benchmarks at https://example.com/bench #LLM #SystemDesign"
+        facets = detect_facets(text)
+        types = [f["features"][0]["$type"] for f in facets]
+        self.assertIn("app.bsky.richtext.facet#link", types)
+        tags = [f["features"][0]["tag"] for f in facets if f["features"][0]["$type"] == "app.bsky.richtext.facet#tag"]
+        self.assertEqual(tags, ["LLM", "SystemDesign"])
+
+    def test_linkedin_post_history_saves_opener(self):
+        from src.linkedin_state import append_post_entry
+
+        state = {"posts": []}
+        entry = append_post_entry(
+            state,
+            title="RAG vs Long Context",
+            content="Most teams over-index on context size.\n\nDetails here.",
+        )
+        self.assertEqual(entry["opener"], "Most teams over-index on context size.")
+
 
 if __name__ == "__main__":
     unittest.main()

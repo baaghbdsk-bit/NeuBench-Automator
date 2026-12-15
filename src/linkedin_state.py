@@ -146,6 +146,7 @@ def _clean_post_entry(entry: Any) -> Optional[Dict[str, Any]]:
         "title": title,
         "url": url,
         "content_hash": str(entry.get("content_hash", "")),
+        "opener": str(entry.get("opener", "")),
         "status": str(entry.get("status", "success")),
         "posted_at": str(entry.get("posted_at", "")),
         "post_urn": str(entry.get("post_urn", "")),
@@ -225,11 +226,18 @@ def append_post_entry(
     """Append a successful or outcome-unknown attempt to post history."""
 
     timestamp = posted_at or utc_now_iso()
+    opener = ""
+    for line in str(content or "").splitlines():
+        stripped = line.strip()
+        if stripped:
+            opener = stripped[:120]
+            break
     entry = {
         "topic_key": topic_key(title, url),
         "title": str(title).strip(),
         "url": str(url or "").strip(),
         "content_hash": content_hash(content),
+        "opener": opener,
         "status": status,
         "posted_at": timestamp,
         "post_urn": post_urn,

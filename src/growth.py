@@ -202,7 +202,8 @@ _ABSOLUTE_CLAIM_RE = re.compile(
 # A confident personal story the model invented ("I spent a week debugging...")
 # is the same class of defect as a fake benchmark number.
 _INVENTED_ANecdOTE_RE = re.compile(
-    r"\bI\s+(?:spent|wasted|burnt|burned)\s+(?:a|an|\d+)\s*"
+    r"\bI\s+(?:spent|wasted|burnt|burned)\s+"
+    r"(?:a|an|one|two|three|four|five|six|seven|eight|nine|ten|several|a\s+few|\d+)\s*"
     r"(?:week|weeks|month|months|day|days|hour|hours|year|years)\b|"
     r"\bour\s+(?:team|cluster|service|production)\b.{0,80}\b(?:we|I)\s+(?:saw|found|debugged|measured)\b",
     re.IGNORECASE,
@@ -318,19 +319,24 @@ _VOICE_FIRST_PERSON_RE = re.compile(
 _VOICE_STAKES = (
     "cost", "latency", "memory", "broke", "failed", "wrong", "trade",
     "stall", "bottleneck", "gap", "leak", "slow", "expensive", "risk",
-    "silent", "debug", "production", "regret", "wrong", "failure",
+    "silent", "debug", "production", "regret", "failure",
+    "hiring", "interview", "callback", "rejected", "resume", "career", "burnout",
 )
 _VOICE_STANCE = (
     "wrong default", "overrated", "underrated", "I would not", "I'd take",
     "I stopped", "I switched", "stop calling", "beats", "loses to",
     "most teams", "the default is", "not worth", "hard disagree",
-    "I changed my mind", "I used to", "I'd rather",
+    "I changed my mind", "I used to", "I'd rather", "instead of",
+    "the trap", "stop applying", "hiring managers", "contrary to",
+    "unpopular", "truth about", "better than", "worse than",
 )
 _VOICE_TECHNICAL = (
     "kv cache", "io_uring", "wal", "softmax", "bloom filter", "p99", "ttft",
     "context window", "quantization", "inference", "token", "latency",
     "memory", "index", "scheduler", "kernel", "embedding", "rag",
     "fine-tuning", "routing", "cache", "throughput", "gpu", "batch",
+    "agent", "agentic", "eval", "evals", "benchmark", "mcp", "tool call",
+    "system design", "distributed", "github", "portfolio", "resume", "interview",
 )
 
 
@@ -342,9 +348,17 @@ def voice_quality_score(text: str, topic_title: str = "") -> Tuple[int, dict]:
     head3 = " ".join(lines[:3]).lower()
     low = body.lower()
 
-    if re.match(r"^\s*(I\b|I've\b|I'd\b|I'm\b)", head, re.IGNORECASE):
+    head_low = head.lower()
+    has_direct_stance_open = (
+        not _BANNED_OPENERS_RE.search(head)
+        and (
+            any(marker.lower() in head_low for marker in _VOICE_STANCE)
+            or bool(re.match(r"^\s*(?:most|stop|never|don't|do not|the\s+(?:biggest|real|worst|best)|why\s+most)\b", head_low))
+        )
+    )
+    if re.match(r"^\s*(I\b|I've\b|I'd\b|I'm\b|we\b|we've\b)", head, re.IGNORECASE) or has_direct_stance_open:
         pov = 2
-    elif _VOICE_FIRST_PERSON_RE.search(head):
+    elif _VOICE_FIRST_PERSON_RE.search(head) or any(marker.lower() in head3 for marker in _VOICE_STANCE):
         pov = 1
     else:
         pov = 0
