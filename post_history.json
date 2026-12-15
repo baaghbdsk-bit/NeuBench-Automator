@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "alex michelsen",
     "bsky:Knowing When to Teach: Learning from Teachable Prefixes in Multilingual Reasoning Distillation",
     "t10 league",
     "bsky:Tesla expands robotaxi service to San Antonio",
@@ -499,7 +498,8 @@
     "bsky:What is a Logit? The Raw Scoring Engine Behind Machine Learning Models",
     "bsky:Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
     "bsky:Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
-    "bsky:What is a Vector Embedding? The Secret GPS of AI"
+    "bsky:What is a Vector Embedding? The Secret GPS of AI",
+    "bsky:Vector Embeddings: The Secret Treasure Map AI Uses to Understand Words"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1301,7 +1301,8 @@
         "post:8981fdb59e4bffcfe78721302b8c62e5f4601283be49cb1eaa0fd58786ca2e0b",
         "post:244fa3782047e018e038269a35762c8ad62084010b79e598abb7476f4633a1f4",
         "post:8e5be7c05f93712515a9e635c3d451785d4473bbbb1f64fdca3da96d3b6f1ecc",
-        "post:5d290b138e850d479b964f8d6fa626ec7b4866dbc276d0f13b5ed9f68d7e1cec"
+        "post:5d290b138e850d479b964f8d6fa626ec7b4866dbc276d0f13b5ed9f68d7e1cec",
+        "post:720f5bca298b50d1719647d252e899d026562a776e4bb6f99032db68dc24380b"
       ],
       "pending": [
         {
