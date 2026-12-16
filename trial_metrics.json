@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-16T21:02:01.247003+00:00",
+    "last_updated": "2026-12-16T22:03:33.565175+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5873,
-    "original_posts_attempted": 1823,
+    "total_cycles_executed": 5877,
+    "original_posts_attempted": 1824,
     "original_posts_succeeded": 337,
-    "replies_attempted": 1259,
-    "replies_succeeded": 87,
+    "replies_attempted": 1260,
+    "replies_succeeded": 88,
     "reposts_attempted": 238,
     "reposts_succeeded": 24,
-    "actions_skipped": 4324,
+    "actions_skipped": 4327,
     "failed_operations": 214,
-    "ai_generation_requests": 1777,
+    "ai_generation_requests": 1778,
     "ai_generation_failures": 54,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-13T13:01:51.901284+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 3.92
-    },
-    {
-      "timestamp": "2026-12-13T14:01:53.818435+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-13T14:01:53.841848+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (2/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-13T14:01:53.850333+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-13T14:01:58.494887+00:00",
       "action_type": "reply",
@@ -5018,6 +4978,46 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.84
+    },
+    {
+      "timestamp": "2026-12-16T22:02:20.947376+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-16T22:02:20.963121+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-16T22:02:20.969559+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky varied daily target",
+      "content_preview": "",
+      "reason": "Bluesky varied daily target reached (1/1).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-16T22:03:33.565140+00:00",
+      "action_type": "reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "https://x.com/GoogleDeepMind/status/2133231054593167371",
+      "content_preview": "Can't wait to pay $0.08 per token just for it to politely explain why my zero-day is a policy violation.",
+      "reason": "",
+      "duration_s": 72.1
     }
   ]
 }
