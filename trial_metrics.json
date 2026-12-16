@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-16T12:04:35.111308+00:00",
+    "last_updated": "2026-12-16T13:02:12.110826+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5806,
-    "original_posts_attempted": 1803,
+    "total_cycles_executed": 5812,
+    "original_posts_attempted": 1805,
     "original_posts_succeeded": 337,
-    "replies_attempted": 1242,
+    "replies_attempted": 1244,
     "replies_succeeded": 87,
     "reposts_attempted": 235,
     "reposts_succeeded": 24,
-    "actions_skipped": 4260,
+    "actions_skipped": 4266,
     "failed_operations": 214,
     "ai_generation_requests": 1777,
     "ai_generation_failures": 54,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-13T03:02:01.402929+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.87
-    },
-    {
-      "timestamp": "2026-12-13T03:02:01.412264+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 3.88
-    },
-    {
-      "timestamp": "2026-12-13T03:27:23.735404+00:00",
-      "action_type": "linkedin_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "LinkedIn B2B",
-      "content_preview": "I spent three days debugging a serving cluster crash after I realized why static batching fails for production LLMs unde",
-      "reason": "",
-      "duration_s": 11.65
-    },
-    {
-      "timestamp": "2026-12-13T04:01:47.228948+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-13T04:01:47.253103+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-13T04:01:52.024064+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "What is KV Caching? The LLM's Secret Memory Shortcut",
-      "content_preview": "I used to think KV cache memory growth was just a linear batch-size problem until long contexts blew up my activation me",
-      "reason": "",
-      "duration_s": 4.76
-    },
     {
       "timestamp": "2026-12-13T04:01:56.586855+00:00",
       "action_type": "reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "Most teams hit production context failures because they treat prompt assembly as a string concatenation problem instead ",
       "reason": "",
       "duration_s": 62.82
+    },
+    {
+      "timestamp": "2026-12-16T13:02:07.345594+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-16T13:02:07.371926+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-16T13:02:07.380511+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky varied daily target",
+      "content_preview": "",
+      "reason": "Bluesky varied daily target reached (1/1).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-16T13:02:12.092179+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-16T13:02:12.101051+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.98
+    },
+    {
+      "timestamp": "2026-12-16T13:02:12.110809+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 3.99
     }
   ]
 }
