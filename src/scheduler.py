@@ -1597,10 +1597,13 @@ class AutomaterEngine:
             )
             return False
 
-        # Vary daily Bluesky posts naturally between 1 and cap (e.g. 1, 2, or 3/day)
+        # Vary daily Bluesky posts naturally between 1 and cap (1-3/day),
+        # while holding one slot for the ~17:30 IST (12:00 UTC) window.
         max_bsky_cap = max(1, int(self.safety.caps.get("bluesky_posts", 3) or 3))
         if max_bsky_cap > 1:
-            day_seed = int(stable_hash(utc_now_iso()[:10])[:8], 16)
+            now_utc_str = utc_now_iso()
+            utc_hour = int(now_utc_str[11:13])
+            day_seed = int(stable_hash(now_utc_str[:10])[:8], 16)
             daily_target = 1 + (day_seed % max_bsky_cap)
             done_today = int(today_counts.get("bluesky_posts", 0) or 0)
             if done_today >= daily_target:
@@ -1609,6 +1612,17 @@ class AutomaterEngine:
                     status="skipped",
                     target_identifier="Bluesky varied daily target",
                     skip_or_error_reason=f"Bluesky varied daily target reached ({done_today}/{daily_target}).",
+                    duration_seconds=time.time() - start_time,
+                    is_dry_run=self.safety.dry_run,
+                )
+                return False
+            # Before 11:00 UTC (16:30 IST), reserve the last daily slot for the ~17:30 IST window
+            if utc_hour < 11 and (done_today + 1) >= daily_target:
+                self.tracker.record_event(
+                    action_type="bluesky_post",
+                    status="skipped",
+                    target_identifier="Bluesky 17:30 IST slot",
+                    skip_or_error_reason=f"Holding final Bluesky slot ({done_today}/{daily_target}) for ~17:30 IST.",
                     duration_seconds=time.time() - start_time,
                     is_dry_run=self.safety.dry_run,
                 )
