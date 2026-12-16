@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-16T17:02:17.554551+00:00",
+    "last_updated": "2026-12-16T17:14:09.697391+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5842,
+    "total_cycles_executed": 5848,
     "original_posts_attempted": 1815,
     "original_posts_succeeded": 337,
     "replies_attempted": 1252,
     "replies_succeeded": 87,
     "reposts_attempted": 237,
     "reposts_succeeded": 24,
-    "actions_skipped": 4296,
+    "actions_skipped": 4299,
     "failed_operations": 214,
     "ai_generation_requests": 1777,
     "ai_generation_failures": 54,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-13T09:01:59.711149+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.77
-    },
-    {
-      "timestamp": "2026-12-13T09:01:59.720035+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 3.78
-    },
-    {
-      "timestamp": "2026-12-13T10:01:49.475933+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-13T10:01:49.502719+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-13T10:01:49.511420+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-13T10:01:53.917229+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
     {
       "timestamp": "2026-12-13T10:01:53.926023+00:00",
       "action_type": "reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 4.5
+    },
+    {
+      "timestamp": "2026-12-16T17:13:56.407999+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "abbas--askari.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 5.66
+    },
+    {
+      "timestamp": "2026-12-16T17:13:57.850912+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@harun.dev",
+      "content_preview": "Those moments are the best, especially when you spent all morning expecting it to just be another boring bottleneck. Wha",
+      "reason": "",
+      "duration_s": 7.1
+    },
+    {
+      "timestamp": "2026-12-16T17:13:59.753441+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@qamelab.org",
+      "content_preview": "Validating against fixest and sandwich in Rust is basically speaking my love language at this point. How long did it tak",
+      "reason": "",
+      "duration_s": 9.01
+    },
+    {
+      "timestamp": "2026-12-16T17:14:00.496402+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "diaperfox.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 9.75
+    },
+    {
+      "timestamp": "2026-12-16T17:14:08.160960+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "soilore.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 17.41
+    },
+    {
+      "timestamp": "2026-12-16T17:14:09.697360+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@bobchipman.bsky.social",
+      "content_preview": "Honestly, imagine the absolute chaos of a movie getting completely roasted by critics and then making two billion dollar",
+      "reason": "",
+      "duration_s": 18.95
     }
   ]
 }
