@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-17T05:12:48.119809+00:00",
+    "last_updated": "2026-12-17T05:51:35.788797+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5933,
+    "total_cycles_executed": 5939,
     "original_posts_attempted": 1842,
     "original_posts_succeeded": 337,
     "replies_attempted": 1273,
     "replies_succeeded": 88,
     "reposts_attempted": 240,
     "reposts_succeeded": 24,
-    "actions_skipped": 4380,
+    "actions_skipped": 4383,
     "failed_operations": 214,
     "ai_generation_requests": 1781,
     "ai_generation_failures": 54,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-14T00:02:17.615925+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 4.62
-    },
-    {
-      "timestamp": "2026-12-14T00:02:17.624787+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 4.63
-    },
-    {
-      "timestamp": "2026-12-14T01:02:06.739873+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-14T01:02:06.755639+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-14T01:02:12.184022+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "What is a Logit? The Raw Scoring Engine Behind Machine Learning Models",
-      "content_preview": "I spent hours debugging NaN cross-entropy losses because someone passed raw logits into a bounded metric expecting [0,1]",
-      "reason": "",
-      "duration_s": 5.42
-    },
-    {
-      "timestamp": "2026-12-14T01:03:30.292372+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/OpenAI/status/2131466959531442389",
-      "content_preview": "Can’t wait to spend $200 a month watching it hallucinate a button that triggers a thermonuclear meltdown.",
-      "reason": "",
-      "duration_s": 77.58
-    },
     {
       "timestamp": "2026-12-14T02:01:48.539497+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.82
+    },
+    {
+      "timestamp": "2026-12-17T05:51:30.954849+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@abbas--askari.bsky.social",
+      "content_preview": "Honestly, soft-deleting with `valid_to` saves you so much panic at 2 AM when someone realizes they actually needed that ",
+      "reason": "",
+      "duration_s": 3.72
+    },
+    {
+      "timestamp": "2026-12-17T05:51:31.672248+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "diaperfox.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 4.44
+    },
+    {
+      "timestamp": "2026-12-17T05:51:33.076794+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "jayispainting.earthskyart.ca",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 5.84
+    },
+    {
+      "timestamp": "2026-12-17T05:51:34.049554+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@wendeego.bsky.social",
+      "content_preview": "Cowboy Bebop is the ultimate answer here, but what's an ending theme that totally steals the show from the opening? #ani",
+      "reason": "",
+      "duration_s": 6.82
+    },
+    {
+      "timestamp": "2026-12-17T05:51:34.828851+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "louisevans.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 7.6
+    },
+    {
+      "timestamp": "2026-12-17T05:51:35.788776+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@rgarner.bsky.social",
+      "content_preview": "Right? We used to dream about robots doing our chores so we could make art, and now we're begging them for an allowance ",
+      "reason": "",
+      "duration_s": 8.56
     }
   ]
 }
