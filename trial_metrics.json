@@ -1,74 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-17T02:01:57.903638+00:00",
+    "last_updated": "2026-12-17T03:03:02.844577+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5911,
-    "original_posts_attempted": 1834,
+    "total_cycles_executed": 5916,
+    "original_posts_attempted": 1836,
     "original_posts_succeeded": 337,
-    "replies_attempted": 1268,
+    "replies_attempted": 1269,
     "replies_succeeded": 88,
     "reposts_attempted": 239,
     "reposts_succeeded": 24,
-    "actions_skipped": 4358,
+    "actions_skipped": 4363,
     "failed_operations": 214,
-    "ai_generation_requests": 1779,
+    "ai_generation_requests": 1780,
     "ai_generation_failures": 54,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-13T20:01:58.626988+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 3.87
-    },
-    {
-      "timestamp": "2026-12-13T20:01:58.636585+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 3.88
-    },
-    {
-      "timestamp": "2026-12-13T21:02:13.486318+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-13T21:02:13.502449+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (2/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-13T21:02:13.508421+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-13T21:03:15.372359+00:00",
       "action_type": "reply",
@@ -5018,6 +4968,56 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.98
+    },
+    {
+      "timestamp": "2026-12-17T03:02:35.254008+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-17T03:02:35.269981+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-17T03:02:35.275557+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky 17:30 IST slot",
+      "content_preview": "",
+      "reason": "Holding final Bluesky slot (0/1) for ~17:30 IST.",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-17T03:03:02.836746+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "sama",
+      "content_preview": "",
+      "reason": "unsourced number: 5%",
+      "duration_s": 27.07
+    },
+    {
+      "timestamp": "2026-12-17T03:03:02.844557+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 27.08
     }
   ]
 }
