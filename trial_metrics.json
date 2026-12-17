@@ -1,18 +1,18 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-17T13:03:03.019737+00:00",
+    "last_updated": "2026-12-17T13:03:15.181937+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
     "total_cycles_executed": 5991,
-    "original_posts_attempted": 1858,
+    "original_posts_attempted": 1857,
     "original_posts_succeeded": 337,
     "replies_attempted": 1286,
     "replies_succeeded": 90,
     "reposts_attempted": 243,
     "reposts_succeeded": 24,
-    "actions_skipped": 4431,
+    "actions_skipped": 4429,
     "failed_operations": 214,
     "ai_generation_requests": 1785,
     "ai_generation_failures": 54,
@@ -4980,44 +4980,44 @@
       "duration_s": 0.01
     },
     {
-      "timestamp": "2026-12-17T13:02:22.559697+00:00",
-      "action_type": "original_post",
+      "timestamp": "2026-12-17T13:03:06.017366+00:00",
+      "action_type": "bluesky_reply",
       "status": "skipped",
       "is_dry_run": false,
-      "target": "",
+      "target": "qamelab.org",
       "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
+      "reason": "first line is a question, not a claim",
+      "duration_s": 4.21
     },
     {
-      "timestamp": "2026-12-17T13:02:22.574601+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-17T13:02:22.580653+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky varied daily target",
-      "content_preview": "",
-      "reason": "Bluesky varied daily target reached (1/1).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-17T13:03:03.019701+00:00",
-      "action_type": "reply",
+      "timestamp": "2026-12-17T13:03:08.725189+00:00",
+      "action_type": "bluesky_reply",
       "status": "success",
       "is_dry_run": false,
-      "target": "https://x.com/levelsio/status/2131046128653390260",
-      "content_preview": "Bro wrote the digital equivalent of an 184,000-page diary just to avoid calling his mom.",
+      "target": "@jayispainting.earthskyart.ca",
+      "content_preview": "Giving us \"token income\" instead of actual money is peak Silicon Valley. Are we getting paid in Chuck E. Cheese tickets ",
       "reason": "",
-      "duration_s": 39.94
+      "duration_s": 6.92
+    },
+    {
+      "timestamp": "2026-12-17T13:03:14.098278+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@louisevans.bsky.social",
+      "content_preview": "If the runtimes and casting rumors I'm seeing are even half true, we're either getting a masterpiece or the funniest dis",
+      "reason": "",
+      "duration_s": 12.29
+    },
+    {
+      "timestamp": "2026-12-17T13:03:15.181915+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@ostrichson.bsky.social",
+      "content_preview": "Honestly, trading a universal basic income for a digital scratch-off ticket feels like the most Silicon Valley thing eve",
+      "reason": "",
+      "duration_s": 13.38
     }
   ]
 }
