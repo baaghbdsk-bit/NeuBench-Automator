@@ -1,74 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-17T00:03:03.030120+00:00",
+    "last_updated": "2026-12-17T00:04:25.221319+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 5894,
+    "total_cycles_executed": 5899,
     "original_posts_attempted": 1830,
     "original_posts_succeeded": 337,
     "replies_attempted": 1264,
     "replies_succeeded": 88,
     "reposts_attempted": 239,
     "reposts_succeeded": 24,
-    "actions_skipped": 4344,
+    "actions_skipped": 4346,
     "failed_operations": 214,
     "ai_generation_requests": 1779,
     "ai_generation_failures": 54,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-13T17:02:51.827027+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/AnthropicAI/status/2131186019987063040",
-      "content_preview": "Bro dropped the 2026 balance patch notes for doom and thinks we won't notice it's just marketing for an API price hike.",
-      "reason": "",
-      "duration_s": 40.23
-    },
-    {
-      "timestamp": "2026-12-13T18:01:51.298521+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-13T18:01:51.319727+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (2/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-13T18:01:51.328839+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-13T18:01:56.188672+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
     {
       "timestamp": "2026-12-13T18:01:56.196910+00:00",
       "action_type": "reply",
@@ -5018,6 +4968,56 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 38.07
+    },
+    {
+      "timestamp": "2026-12-17T00:04:14.471529+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "abbas--askari.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 5.4
+    },
+    {
+      "timestamp": "2026-12-17T00:04:15.272189+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "diaperfox.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 6.2
+    },
+    {
+      "timestamp": "2026-12-17T00:04:18.807095+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@soilore.bsky.social",
+      "content_preview": "You had me at the PagedAttention shoutout, but honestly my wallet starts sweating just thinking about 32K context runs. ",
+      "reason": "",
+      "duration_s": 9.74
+    },
+    {
+      "timestamp": "2026-12-17T00:04:22.035309+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@wario64.bsky.social",
+      "content_preview": "Dec 16 can't come fast enough, seriously hoping this lives up to the hype. Are we actually getting a modern game that fe",
+      "reason": "",
+      "duration_s": 12.97
+    },
+    {
+      "timestamp": "2026-12-17T00:04:25.221299+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@protodude.bsky.social",
+      "content_preview": "Star Force getting any kind of love makes me feel ancient in the best way possible. Did anyone else actually use the Bro",
+      "reason": "",
+      "duration_s": 16.15
     }
   ]
 }
