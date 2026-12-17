@@ -377,6 +377,19 @@
       "saves": null,
       "profile_views": null,
       "follower_delta": null
+    },
+    {
+      "posted_at": "2026-12-17T12:03:23.962356+00:00",
+      "title": "Stop Building Generic RAG Wrappers: The Portfolio Projects That Actually Get Senior AI Engineer Interviews",
+      "post_urn": "urn:li:share:7539299201210441730",
+      "visual_format": "text_only",
+      "measure_due_at": "2026-12-19T12:03:23.962356+00:00",
+      "impressions": null,
+      "reactions": null,
+      "comments": null,
+      "saves": null,
+      "profile_views": null,
+      "follower_delta": null
     }
   ]
 }

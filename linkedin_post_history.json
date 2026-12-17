@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-16T12:04:35.101359+00:00",
+  "last_success_at": "2026-12-17T12:03:23.962356+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1641,6 +1641,17 @@
       "posted_at": "2026-12-16T12:04:35.101359+00:00",
       "post_urn": "urn:li:share:7538937113602396160",
       "visual_format": "text_only"
+    },
+    {
+      "topic_key": "title:ce605de14745be5ea04b019a1794336d",
+      "title": "Stop Building Generic RAG Wrappers: The Portfolio Projects That Actually Get Senior AI Engineer Interviews",
+      "url": "",
+      "content_hash": "c3a871868cd9c8a14c8eaf0280799e62",
+      "opener": "Hiring managers skip your resume the moment they spot another basic retrieval-augmented generation demo. Copying tutoria",
+      "status": "success",
+      "posted_at": "2026-12-17T12:03:23.962356+00:00",
+      "post_urn": "urn:li:share:7539299201210441730",
+      "visual_format": "text_only"
     }
   ],
   "posted_titles": [
@@ -1792,6 +1803,7 @@
     "li:Demystifying Continuous Batching in LLM Inference Engines",
     "li:CPU vs. GPU: The Brains Behind Your Computer and AI",
     "li:B-Tree vs. LSM-Tree: Storage Engines for Heavywrites vs. Fast Reads",
-    "li:What Exactly is a Token in Modern LLMs?"
+    "li:What Exactly is a Token in Modern LLMs?",
+    "li:Stop Building Generic RAG Wrappers: The Portfolio Projects That Actually Get Senior AI Engineer Interviews"
   ]
 }
