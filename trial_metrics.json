@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-18T17:01:51.672394+00:00",
+    "last_updated": "2026-12-18T17:43:21.562311+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6191,
+    "total_cycles_executed": 6197,
     "original_posts_attempted": 1916,
     "original_posts_succeeded": 337,
     "replies_attempted": 1335,
     "replies_succeeded": 92,
     "reposts_attempted": 252,
     "reposts_succeeded": 25,
-    "actions_skipped": 4615,
+    "actions_skipped": 4621,
     "failed_operations": 215,
     "ai_generation_requests": 1793,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-15T19:02:07.286830+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-15T19:02:07.295656+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-15T19:02:12.187258+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-15T19:02:12.196193+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 4.1
-    },
-    {
-      "timestamp": "2026-12-15T19:02:12.206708+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 4.11
-    },
-    {
-      "timestamp": "2026-12-15T20:08:55.293151+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-15T20:08:55.319770+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.81
+    },
+    {
+      "timestamp": "2026-12-18T17:43:11.532171+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "hillaryclinton.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 3.77
+    },
+    {
+      "timestamp": "2026-12-18T17:43:12.227277+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "cwebbonline.com",
+      "content_preview": "",
+      "reason": "banned opener: Imagine being the absolute only person to raise your hand on that one. How do yo",
+      "duration_s": 4.46
+    },
+    {
+      "timestamp": "2026-12-18T17:43:15.057433+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "qamelab.org",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 7.29
+    },
+    {
+      "timestamp": "2026-12-18T17:43:20.014128+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "ladyemily.nebula.tv",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 12.25
+    },
+    {
+      "timestamp": "2026-12-18T17:43:20.784601+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "kylegriffin1.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 13.02
+    },
+    {
+      "timestamp": "2026-12-18T17:43:21.562285+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "chrisgeidner.bsky.social",
+      "content_preview": "",
+      "reason": "banned opener: Imagine being the one single \"no\" vote on that. What could possibly be your logi",
+      "duration_s": 13.8
     }
   ]
 }
