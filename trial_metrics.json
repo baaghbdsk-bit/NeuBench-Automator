@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-18T00:03:14.655131+00:00",
+    "last_updated": "2026-12-18T00:34:58.892418+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6064,
+    "total_cycles_executed": 6070,
     "original_posts_attempted": 1879,
     "original_posts_succeeded": 337,
     "replies_attempted": 1304,
     "replies_succeeded": 91,
     "reposts_attempted": 246,
     "reposts_succeeded": 25,
-    "actions_skipped": 4495,
+    "actions_skipped": 4499,
     "failed_operations": 215,
     "ai_generation_requests": 1789,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-14T21:13:58.802650+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-14T21:14:54.067217+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/sama/status/2131870791688175710",
-      "content_preview": "Can’t wait for it to hallucinate a lobster salad that costs $14,000 in API compute and crashes halfway through booting t",
-      "reason": "",
-      "duration_s": 54.79
-    },
-    {
-      "timestamp": "2026-12-14T22:01:43.774576+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-14T22:01:43.788032+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (2/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-14T22:01:43.793210+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-14T22:01:47.848441+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
     {
       "timestamp": "2026-12-14T22:01:47.853953+00:00",
       "action_type": "reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "Nothing says \"groundbreaking AI breakthrough\" like naming your model after a discount router firmware.",
       "reason": "",
       "duration_s": 47.84
+    },
+    {
+      "timestamp": "2026-12-18T00:34:54.390227+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "conicats.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 3.99
+    },
+    {
+      "timestamp": "2026-12-18T00:34:55.570410+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@qamelab.org",
+      "content_preview": "Honestly fair, sometimes the hardest part of building is just letting go of the exact timeline and pointing people to th",
+      "reason": "",
+      "duration_s": 5.17
+    },
+    {
+      "timestamp": "2026-12-18T00:34:56.361756+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "ladyemily.nebula.tv",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 5.97
+    },
+    {
+      "timestamp": "2026-12-18T00:34:57.149658+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "jessehawken.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 6.75
+    },
+    {
+      "timestamp": "2026-12-18T00:34:57.840252+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "ponett.dog",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 7.44
+    },
+    {
+      "timestamp": "2026-12-18T00:34:58.892401+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@xoxogossipgita.bsky.social",
+      "content_preview": "Honestly the most entertaining part of any massive blockbuster drop is digging through the absolute chaos of the one-sta",
+      "reason": "",
+      "duration_s": 8.5
     }
   ]
 }
