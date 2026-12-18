@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-18T12:01:57.619209+00:00",
+    "last_updated": "2026-12-18T12:03:48.540532+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6152,
+    "total_cycles_executed": 6153,
     "original_posts_attempted": 1904,
     "original_posts_succeeded": 337,
     "replies_attempted": 1325,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 25,
     "actions_skipped": 4577,
     "failed_operations": 215,
-    "ai_generation_requests": 1792,
+    "ai_generation_requests": 1793,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-15T12:01:58.445061+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 3.84
-    },
     {
       "timestamp": "2026-12-15T12:03:03.856996+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.83
+    },
+    {
+      "timestamp": "2026-12-18T12:03:48.540500+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "I stopped trusting infinite context windows for production serving when I watched our p99 tail latency collapse under me",
+      "reason": "",
+      "duration_s": 35.51
     }
   ]
 }

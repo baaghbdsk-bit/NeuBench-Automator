@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-17T12:03:23.962356+00:00",
+  "last_success_at": "2026-12-18T12:03:48.528685+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1652,6 +1652,17 @@
       "posted_at": "2026-12-17T12:03:23.962356+00:00",
       "post_urn": "urn:li:share:7539299201210441730",
       "visual_format": "text_only"
+    },
+    {
+      "topic_key": "title:bd201d056b373055d093c6de1f53fbd3",
+      "title": "Unbounded Context Windows vs. Strict State Pruning in Distributed LLM Serving",
+      "url": "",
+      "content_hash": "6b386c1a3cf455fe6089c2576f781d59",
+      "opener": "I stopped trusting infinite context windows for production serving when I watched our p99 tail latency collapse under me",
+      "status": "success",
+      "posted_at": "2026-12-18T12:03:48.528685+00:00",
+      "post_urn": "urn:li:share:7539661691974971392",
+      "visual_format": "text_only"
     }
   ],
   "posted_titles": [
@@ -1804,6 +1815,7 @@
     "li:CPU vs. GPU: The Brains Behind Your Computer and AI",
     "li:B-Tree vs. LSM-Tree: Storage Engines for Heavywrites vs. Fast Reads",
     "li:What Exactly is a Token in Modern LLMs?",
-    "li:Stop Building Generic RAG Wrappers: The Portfolio Projects That Actually Get Senior AI Engineer Interviews"
+    "li:Stop Building Generic RAG Wrappers: The Portfolio Projects That Actually Get Senior AI Engineer Interviews",
+    "li:Unbounded Context Windows vs. Strict State Pruning in Distributed LLM Serving"
   ]
 }
