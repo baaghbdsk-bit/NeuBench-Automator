@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-18T21:43:41.440494+00:00",
+    "last_updated": "2026-12-18T21:58:47.943870+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6225,
+    "total_cycles_executed": 6229,
     "original_posts_attempted": 1925,
     "original_posts_succeeded": 337,
     "replies_attempted": 1343,
     "replies_succeeded": 93,
     "reposts_attempted": 253,
     "reposts_succeeded": 25,
-    "actions_skipped": 4648,
+    "actions_skipped": 4649,
     "failed_operations": 215,
     "ai_generation_requests": 1794,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-16T01:01:53.341007+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-16T01:01:53.364446+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-16T01:01:55.971893+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "Avengers: Doomsday world premiere",
-      "content_preview": "Time to mute half the internet for the next week while these premiere reactions roll in. Honestly impressive how fast th",
-      "reason": "",
-      "duration_s": 2.6
-    },
-    {
-      "timestamp": "2026-12-16T01:02:00.724759+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
     {
       "timestamp": "2026-12-16T01:02:00.733752+00:00",
       "action_type": "reply",
@@ -5018,6 +4978,46 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.76
+    },
+    {
+      "timestamp": "2026-12-18T21:58:42.411060+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@qamelab.org",
+      "content_preview": "Honestly, open testing specs are the only way to keep everyone honest anymore. How often do you actually see teams being",
+      "reason": "",
+      "duration_s": 3.96
+    },
+    {
+      "timestamp": "2026-12-18T21:58:45.187557+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "ladyemily.nebula.tv",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 6.74
+    },
+    {
+      "timestamp": "2026-12-18T21:58:46.424168+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@jessehawken.bsky.social",
+      "content_preview": "We are truly never escaping the multiverse era, are we? Are you actually hyped for this or just tired at this point? #Av",
+      "reason": "",
+      "duration_s": 7.97
+    },
+    {
+      "timestamp": "2026-12-18T21:58:47.943852+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@ponett.dog",
+      "content_preview": "Are we back to being terrified of a Marvel movie or are we just laughing this time? What did you actually think of the t",
+      "reason": "",
+      "duration_s": 9.49
     }
   ]
 }
