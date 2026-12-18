@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-17T23:02:12.915254+00:00",
+    "last_updated": "2026-12-18T00:03:14.655131+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6060,
-    "original_posts_attempted": 1878,
+    "total_cycles_executed": 6064,
+    "original_posts_attempted": 1879,
     "original_posts_succeeded": 337,
     "replies_attempted": 1304,
     "replies_succeeded": 91,
-    "reposts_attempted": 245,
-    "reposts_succeeded": 24,
-    "actions_skipped": 4493,
+    "reposts_attempted": 246,
+    "reposts_succeeded": 25,
+    "actions_skipped": 4495,
     "failed_operations": 215,
-    "ai_generation_requests": 1787,
+    "ai_generation_requests": 1789,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-14T20:02:01.287115+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 4.01
-    },
-    {
-      "timestamp": "2026-12-14T20:02:01.296201+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 4.02
-    },
-    {
-      "timestamp": "2026-12-14T21:13:58.776305+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-14T21:13:58.795455+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (2/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-14T21:13:58.802650+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +4978,46 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.92
+    },
+    {
+      "timestamp": "2026-12-18T00:02:24.284643+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-18T00:02:24.299819+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-18T00:02:26.267511+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Avengers: Doomsday reviews",
+      "content_preview": "That 180-degree flip after finally watching the movie is way too real. Half the internet is still defending it on pure h",
+      "reason": "",
+      "duration_s": 1.96
+    },
+    {
+      "timestamp": "2026-12-18T00:03:14.655098+00:00",
+      "action_type": "quote_tweet",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "https://x.com/deepseek_ai/status/2132452693746864478",
+      "content_preview": "Nothing says \"groundbreaking AI breakthrough\" like naming your model after a discount router firmware.",
+      "reason": "",
+      "duration_s": 47.84
     }
   ]
 }

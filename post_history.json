@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:Human-Centred, Risk-Constrained Evaluation of Financial Document Recognition: Evidence, Critical Errors, and Selective Automation",
     "snowfall forecast",
     "bsky:What is KV Caching? The LLM's Secret Short-Term Memory",
     "शोएब बशीर",
@@ -499,7 +498,8 @@
     "bsky:Kodiak AI makes the leap to commercial driverless trucking on public highways",
     "bsky:Perplexity raises at $35B valuation with participation from Nvidia",
     "bsky:Avengers: Doomsday world premiere",
-    "bsky:Boreen daily trivia scores"
+    "bsky:Boreen daily trivia scores",
+    "bsky:Avengers: Doomsday reviews"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -623,7 +623,8 @@
     "https://x.com/sama/status/2129644484980085159",
     "https://x.com/AndrewYNg/status/2088302050706686198",
     "https://x.com/sama/status/2131870791688175710",
-    "https://x.com/OpenAI/status/2131466959531442389"
+    "https://x.com/OpenAI/status/2131466959531442389",
+    "https://x.com/deepseek_ai/status/2132452693746864478"
   ],
   "posted_tweet_hashes": [
     "11f42a9ddef263b8808ee39941519feb81f42c6eb9ac12f1324c64ef9bd72035",
@@ -1315,7 +1316,8 @@
         "post:1d36a0cff7584f46bf57d54fb77abdd61d3667c921231523f315870ad1f5dba1",
         "post:022cc09bcd32b99a4c73bddef343aaf442c4ab7a483e756aedb46bea4816cabc",
         "post:5cc2d0aec113b0d449cfca0dccc028e2a05954bfbe231689163efa85b743ed3c",
-        "post:e173de1eb3776a8fa25140d6fb7c96f110fe57aad02f0f8fba3169cb7790b0b4"
+        "post:e173de1eb3776a8fa25140d6fb7c96f110fe57aad02f0f8fba3169cb7790b0b4",
+        "post:8094dfd3be505057495c014a572efb35fdfffa9dca4ce30aaca9f6464a5db1a7"
       ],
       "pending": [
         {
