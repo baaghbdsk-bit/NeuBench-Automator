@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "snowfall forecast",
     "bsky:What is KV Caching? The LLM's Secret Short-Term Memory",
     "शोएब बशीर",
     "bsky:Anthropic joins AI’s natural gas frenzy, buys $3.4B worth of turbines",
@@ -499,7 +498,8 @@
     "bsky:Perplexity raises at $35B valuation with participation from Nvidia",
     "bsky:Avengers: Doomsday world premiere",
     "bsky:Boreen daily trivia scores",
-    "bsky:Avengers: Doomsday reviews"
+    "bsky:Avengers: Doomsday reviews",
+    "bsky:Happiest moments leaving a movie theater"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1317,7 +1317,8 @@
         "post:022cc09bcd32b99a4c73bddef343aaf442c4ab7a483e756aedb46bea4816cabc",
         "post:5cc2d0aec113b0d449cfca0dccc028e2a05954bfbe231689163efa85b743ed3c",
         "post:e173de1eb3776a8fa25140d6fb7c96f110fe57aad02f0f8fba3169cb7790b0b4",
-        "post:8094dfd3be505057495c014a572efb35fdfffa9dca4ce30aaca9f6464a5db1a7"
+        "post:8094dfd3be505057495c014a572efb35fdfffa9dca4ce30aaca9f6464a5db1a7",
+        "post:c46ddab2c0c1765acc1e16bb3934788f239d05569700da363b7d2eb83e117c4a"
       ],
       "pending": [
         {
