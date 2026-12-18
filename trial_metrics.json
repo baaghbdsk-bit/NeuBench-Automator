@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-18T06:03:05.645196+00:00",
+    "last_updated": "2026-12-18T07:01:50.538857+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6110,
-    "original_posts_attempted": 1892,
+    "total_cycles_executed": 6116,
+    "original_posts_attempted": 1894,
     "original_posts_succeeded": 337,
-    "replies_attempted": 1315,
+    "replies_attempted": 1317,
     "replies_succeeded": 92,
     "reposts_attempted": 248,
     "reposts_succeeded": 25,
-    "actions_skipped": 4537,
+    "actions_skipped": 4543,
     "failed_operations": 215,
     "ai_generation_requests": 1791,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-15T05:02:46.560215+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/AnthropicAI/status/2131398848014888976",
-      "content_preview": "Can’t wait for the 45-minute deep dive on how the safety team lost another internal debate to the revenue spreadsheet.",
-      "reason": "",
-      "duration_s": 53.46
-    },
-    {
-      "timestamp": "2026-12-15T06:01:48.976870+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-15T06:01:48.994245+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-15T06:01:48.999979+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-15T06:02:33.881852+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/deepseek_ai/status/2132452693746864478",
-      "content_preview": "Dropping a model with a filename longer than my prompt just to tell me API prices didn't go up is the 2026 equivalent of",
-      "reason": "",
-      "duration_s": 44.32
-    },
-    {
-      "timestamp": "2026-12-15T07:01:48.703931+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-15T07:01:48.725733+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "So we’re officially paying meat-bags $100M to debug Claude's wet-lab hallucinations now.",
       "reason": "",
       "duration_s": 44.5
+    },
+    {
+      "timestamp": "2026-12-18T07:01:46.056844+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-18T07:01:46.079082+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-18T07:01:46.084701+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky 17:30 IST slot",
+      "content_preview": "",
+      "reason": "Holding final Bluesky slot (2/3) for ~17:30 IST.",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-18T07:01:50.344055+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-18T07:01:50.417461+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.82
+    },
+    {
+      "timestamp": "2026-12-18T07:01:50.538834+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 3.94
     }
   ]
 }
