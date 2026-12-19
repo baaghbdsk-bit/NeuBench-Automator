@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:Anthropic joins AI’s natural gas frenzy, buys $3.4B worth of turbines",
     "james gunn",
     "bsky:What is KV Caching? The LLM Memory Trick That Stops Infinite Re-Calculation",
     "mike tomlin dallas cowboys coaching rumors",
@@ -499,7 +498,8 @@
     "bsky:Avengers: Doomsday reviews",
     "bsky:Happiest moments leaving a movie theater",
     "bsky:Dune: Part Three hits theaters",
-    "bsky:Geneviève Bujold dies at 84"
+    "bsky:Geneviève Bujold dies at 84",
+    "bsky:John Travolta's GQ photoshoot"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1326,7 +1326,8 @@
         "post:8094dfd3be505057495c014a572efb35fdfffa9dca4ce30aaca9f6464a5db1a7",
         "post:c46ddab2c0c1765acc1e16bb3934788f239d05569700da363b7d2eb83e117c4a",
         "post:e8c5d2e00440a8469ded906f8989a0989604aca13cb5ff002df37540667337b2",
-        "post:f72f47735c72024c7e5ff5df05e1e70d8468425165205d95a26df0b319d4136f"
+        "post:f72f47735c72024c7e5ff5df05e1e70d8468425165205d95a26df0b319d4136f",
+        "post:45450b582c3baaaca1458640a903ce5f87b43eb8160f4c40708a004944540f6f"
       ],
       "pending": [
         {
