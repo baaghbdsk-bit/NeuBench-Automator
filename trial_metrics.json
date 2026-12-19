@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-19T12:02:02.774358+00:00",
+    "last_updated": "2026-12-19T12:03:31.469483+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6329,
+    "total_cycles_executed": 6330,
     "original_posts_attempted": 1955,
     "original_posts_succeeded": 337,
     "replies_attempted": 1368,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 26,
     "actions_skipped": 4742,
     "failed_operations": 215,
-    "ai_generation_requests": 1800,
+    "ai_generation_requests": 1801,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-16T16:02:16.538171+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 4.11
-    },
     {
       "timestamp": "2026-12-16T16:53:43.718415+00:00",
       "action_type": "original_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.8
+    },
+    {
+      "timestamp": "2026-12-19T12:03:31.469463+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "Most systems fail under concurrent load because distributed transactions quietly hang when independent nodes wait on loc",
+      "reason": "",
+      "duration_s": 27.95
     }
   ]
 }

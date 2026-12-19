@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-18T12:03:48.528685+00:00",
+  "last_success_at": "2026-12-19T12:03:31.457757+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1663,6 +1663,17 @@
       "posted_at": "2026-12-18T12:03:48.528685+00:00",
       "post_urn": "urn:li:share:7539661691974971392",
       "visual_format": "text_only"
+    },
+    {
+      "topic_key": "title:8027918437709ab2992504a56fdd0f58",
+      "title": "Distributed Deadlock Detection Algorithms",
+      "url": "",
+      "content_hash": "34988f160eca612da056e6a64513ad93",
+      "opener": "Most systems fail under concurrent load because distributed transactions quietly hang when independent nodes wait on loc",
+      "status": "success",
+      "posted_at": "2026-12-19T12:03:31.457757+00:00",
+      "post_urn": "urn:li:share:7540024008562515968",
+      "visual_format": "text_only"
     }
   ],
   "posted_titles": [
@@ -1816,6 +1827,7 @@
     "li:B-Tree vs. LSM-Tree: Storage Engines for Heavywrites vs. Fast Reads",
     "li:What Exactly is a Token in Modern LLMs?",
     "li:Stop Building Generic RAG Wrappers: The Portfolio Projects That Actually Get Senior AI Engineer Interviews",
-    "li:Unbounded Context Windows vs. Strict State Pruning in Distributed LLM Serving"
+    "li:Unbounded Context Windows vs. Strict State Pruning in Distributed LLM Serving",
+    "li:Distributed Deadlock Detection Algorithms"
   ]
 }
