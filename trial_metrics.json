@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-19T03:03:18.567715+00:00",
+    "last_updated": "2026-12-19T04:01:56.872706+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6259,
-    "original_posts_attempted": 1934,
+    "total_cycles_executed": 6265,
+    "original_posts_attempted": 1936,
     "original_posts_succeeded": 337,
-    "replies_attempted": 1351,
+    "replies_attempted": 1352,
     "replies_succeeded": 96,
-    "reposts_attempted": 254,
+    "reposts_attempted": 255,
     "reposts_succeeded": 25,
-    "actions_skipped": 4675,
+    "actions_skipped": 4681,
     "failed_operations": 215,
     "ai_generation_requests": 1798,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-16T05:44:21.725556+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.78
-    },
-    {
-      "timestamp": "2026-12-16T05:44:21.734437+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 3.79
-    },
-    {
-      "timestamp": "2026-12-16T05:56:43.310776+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "abbas--askari.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 5.61
-    },
-    {
-      "timestamp": "2026-12-16T05:56:45.101950+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@nitai.me",
-      "content_preview": "Keeping history intact while trimming the active view is honestly the only way knowledge graphs don't turn into total ch",
-      "reason": "",
-      "duration_s": 7.4
-    },
-    {
-      "timestamp": "2026-12-16T05:56:47.120230+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "harun.dev",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 9.42
-    },
-    {
-      "timestamp": "2026-12-16T05:56:47.879917+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "qamelab.org",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 10.18
-    },
     {
       "timestamp": "2026-12-16T05:56:50.256848+00:00",
       "action_type": "bluesky_reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "Bro we are still waiting for a script generation agent that doesn't hallucinate its own imports after 4 generations, kee",
       "reason": "",
       "duration_s": 42.2
+    },
+    {
+      "timestamp": "2026-12-19T04:01:52.053151+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-19T04:01:52.078396+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-19T04:01:52.087246+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky 17:30 IST slot",
+      "content_preview": "",
+      "reason": "Holding final Bluesky slot (1/2) for ~17:30 IST.",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-19T04:01:56.854820+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-19T04:01:56.863999+00:00",
+      "action_type": "quote_tweet",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unquoted trending tweet found",
+      "duration_s": 4.13
+    },
+    {
+      "timestamp": "2026-12-19T04:01:56.872689+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 4.14
     }
   ]
 }
