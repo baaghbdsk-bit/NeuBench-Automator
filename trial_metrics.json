@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-19T20:01:55.023664+00:00",
+    "last_updated": "2026-12-19T21:00:47.285364+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6395,
-    "original_posts_attempted": 1973,
+    "total_cycles_executed": 6401,
+    "original_posts_attempted": 1975,
     "original_posts_succeeded": 337,
-    "replies_attempted": 1383,
+    "replies_attempted": 1385,
     "replies_succeeded": 96,
     "reposts_attempted": 261,
     "reposts_succeeded": 26,
-    "actions_skipped": 4802,
+    "actions_skipped": 4808,
     "failed_operations": 215,
     "ai_generation_requests": 1801,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-17T00:04:15.272189+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "diaperfox.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 6.2
-    },
-    {
-      "timestamp": "2026-12-17T00:04:18.807095+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@soilore.bsky.social",
-      "content_preview": "You had me at the PagedAttention shoutout, but honestly my wallet starts sweating just thinking about 32K context runs. ",
-      "reason": "",
-      "duration_s": 9.74
-    },
-    {
-      "timestamp": "2026-12-17T00:04:22.035309+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@wario64.bsky.social",
-      "content_preview": "Dec 16 can't come fast enough, seriously hoping this lives up to the hype. Are we actually getting a modern game that fe",
-      "reason": "",
-      "duration_s": 12.97
-    },
-    {
-      "timestamp": "2026-12-17T00:04:25.221299+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@protodude.bsky.social",
-      "content_preview": "Star Force getting any kind of love makes me feel ancient in the best way possible. Did anyone else actually use the Bro",
-      "reason": "",
-      "duration_s": 16.15
-    },
-    {
-      "timestamp": "2026-12-17T01:01:43.385545+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-17T01:01:43.400681+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-17T01:01:43.405949+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.83
+    },
+    {
+      "timestamp": "2026-12-19T21:00:42.534093+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-19T21:00:42.556161+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-19T21:00:42.564729+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky varied daily target",
+      "content_preview": "",
+      "reason": "Bluesky varied daily target reached (2/2).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-19T21:00:47.267739+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-19T21:00:47.276038+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.98
+    },
+    {
+      "timestamp": "2026-12-19T21:00:47.285340+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 3.99
     }
   ]
 }
