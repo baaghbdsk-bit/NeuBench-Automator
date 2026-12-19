@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-19T01:01:56.157729+00:00",
+    "last_updated": "2026-12-19T02:03:04.911844+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6251,
-    "original_posts_attempted": 1932,
+    "total_cycles_executed": 6255,
+    "original_posts_attempted": 1933,
     "original_posts_succeeded": 337,
-    "replies_attempted": 1349,
-    "replies_succeeded": 94,
+    "replies_attempted": 1350,
+    "replies_succeeded": 95,
     "reposts_attempted": 254,
     "reposts_succeeded": 25,
-    "actions_skipped": 4669,
+    "actions_skipped": 4672,
     "failed_operations": 215,
-    "ai_generation_requests": 1796,
+    "ai_generation_requests": 1797,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-16T05:01:55.345763+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky varied daily target",
-      "content_preview": "",
-      "reason": "Bluesky varied daily target reached (1/1).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-16T05:02:00.018939+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-16T05:02:00.026777+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.99
-    },
-    {
-      "timestamp": "2026-12-16T05:02:00.035492+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 4.0
-    },
     {
       "timestamp": "2026-12-16T05:44:17.316613+00:00",
       "action_type": "original_post",
@@ -5018,6 +4978,46 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 4.29
+    },
+    {
+      "timestamp": "2026-12-19T02:02:13.960156+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-19T02:02:13.975512+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-19T02:02:13.981196+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky 17:30 IST slot",
+      "content_preview": "",
+      "reason": "Holding final Bluesky slot (1/2) for ~17:30 IST.",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-19T02:03:04.911806+00:00",
+      "action_type": "reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "https://x.com/AIatMeta/status/2134035004175028414",
+      "content_preview": "Runs locally on a single consumer GPU\" is just venture capital speak for \"we couldn't monetize the API yet.",
+      "reason": "",
+      "duration_s": 50.42
     }
   ]
 }
