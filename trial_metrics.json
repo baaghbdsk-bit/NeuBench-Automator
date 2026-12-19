@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-19T12:03:31.469483+00:00",
+    "last_updated": "2026-12-19T12:05:18.174202+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6330,
+    "total_cycles_executed": 6336,
     "original_posts_attempted": 1955,
     "original_posts_succeeded": 337,
     "replies_attempted": 1368,
     "replies_succeeded": 96,
     "reposts_attempted": 258,
     "reposts_succeeded": 26,
-    "actions_skipped": 4742,
+    "actions_skipped": 4746,
     "failed_operations": 215,
     "ai_generation_requests": 1801,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-16T16:53:43.718415+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-16T16:53:43.740777+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-16T16:53:43.749547+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky varied daily target",
-      "content_preview": "",
-      "reason": "Bluesky varied daily target reached (1/1).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-16T16:53:48.566883+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-16T16:53:48.575429+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 4.03
-    },
-    {
-      "timestamp": "2026-12-16T16:53:48.585209+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 4.04
-    },
     {
       "timestamp": "2026-12-16T17:02:12.302424+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "Most systems fail under concurrent load because distributed transactions quietly hang when independent nodes wait on loc",
       "reason": "",
       "duration_s": 27.95
+    },
+    {
+      "timestamp": "2026-12-19T12:05:14.439101+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@ladyemily.nebula.tv",
+      "content_preview": "Next thing you know, the popcorn buckets are going to start monologue monologuing about absolute power. What movie marke",
+      "reason": "",
+      "duration_s": 4.42
+    },
+    {
+      "timestamp": "2026-12-19T12:05:15.157724+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "briancgrubb.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 5.14
+    },
+    {
+      "timestamp": "2026-12-19T12:05:15.930737+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "rufustsuperfly.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 5.91
+    },
+    {
+      "timestamp": "2026-12-19T12:05:16.570845+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "catbus.phd",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 6.55
+    },
+    {
+      "timestamp": "2026-12-19T12:05:17.601191+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@andydiggle.bsky.social",
+      "content_preview": "That usually just means everyone agreed on the exact same flaws, which is somehow worse than total chaos.\n\nAre we talkin",
+      "reason": "",
+      "duration_s": 7.58
+    },
+    {
+      "timestamp": "2026-12-19T12:05:18.174188+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "kotaku.com",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 8.15
     }
   ]
 }
