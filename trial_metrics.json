@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-19T21:00:47.285364+00:00",
+    "last_updated": "2026-12-19T21:02:00.186281+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6401,
-    "original_posts_attempted": 1975,
+    "total_cycles_executed": 6407,
+    "original_posts_attempted": 1977,
     "original_posts_succeeded": 337,
-    "replies_attempted": 1385,
+    "replies_attempted": 1387,
     "replies_succeeded": 96,
     "reposts_attempted": 261,
     "reposts_succeeded": 26,
-    "actions_skipped": 4808,
+    "actions_skipped": 4814,
     "failed_operations": 215,
     "ai_generation_requests": 1801,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-17T01:01:43.405949+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky 17:30 IST slot",
-      "content_preview": "",
-      "reason": "Holding final Bluesky slot (0/1) for ~17:30 IST.",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-17T01:01:47.642320+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-17T01:01:47.668582+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.83
-    },
-    {
-      "timestamp": "2026-12-17T01:01:47.698002+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 3.86
-    },
-    {
-      "timestamp": "2026-12-17T02:01:53.256652+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-17T02:01:53.277606+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-17T02:01:53.285556+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.99
+    },
+    {
+      "timestamp": "2026-12-19T21:01:55.292658+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-19T21:01:55.315491+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-19T21:01:55.324169+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky varied daily target",
+      "content_preview": "",
+      "reason": "Bluesky varied daily target reached (2/2).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-19T21:02:00.168070+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-19T21:02:00.176536+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 4.1
+    },
+    {
+      "timestamp": "2026-12-19T21:02:00.186252+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 4.11
     }
   ]
 }
