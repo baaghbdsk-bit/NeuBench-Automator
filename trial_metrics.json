@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-20T17:04:08.172253+00:00",
+    "last_updated": "2026-12-20T17:25:10.447792+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6547,
+    "total_cycles_executed": 6551,
     "original_posts_attempted": 2017,
     "original_posts_succeeded": 337,
     "replies_attempted": 1421,
     "replies_succeeded": 99,
     "reposts_attempted": 267,
     "reposts_succeeded": 27,
-    "actions_skipped": 4937,
+    "actions_skipped": 4938,
     "failed_operations": 215,
     "ai_generation_requests": 1810,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-17T21:55:06.366269+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 4.23
-    },
-    {
-      "timestamp": "2026-12-17T22:01:57.543701+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-17T22:01:57.571402+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-17T22:01:57.577782+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky varied daily target",
-      "content_preview": "",
-      "reason": "Bluesky varied daily target reached (1/1).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-17T22:02:02.301678+00:00",
       "action_type": "reply",
@@ -5018,6 +4978,46 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.92
+    },
+    {
+      "timestamp": "2026-12-20T17:25:05.410887+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@theguardian.com",
+      "content_preview": "Didn’t we literally spend years telling people not to do this exact thing? How is this even getting a clinical trial now",
+      "reason": "",
+      "duration_s": 4.15
+    },
+    {
+      "timestamp": "2026-12-20T17:25:07.293184+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@sheencr.bsky.social",
+      "content_preview": "We really are just speed-running the worst episodes of House at this point. What wild health trend are we pretending to ",
+      "reason": "",
+      "duration_s": 6.04
+    },
+    {
+      "timestamp": "2026-12-20T17:25:08.523322+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "hntdove.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 7.27
+    },
+    {
+      "timestamp": "2026-12-20T17:25:10.447774+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@catdamama.bsky.social",
+      "content_preview": "Wild timeline we're on where we're getting existential tech warnings from the SNL monologue. Are we actually going to ge",
+      "reason": "",
+      "duration_s": 9.19
     }
   ]
 }
