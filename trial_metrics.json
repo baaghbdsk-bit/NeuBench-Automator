@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-20T00:01:59.791767+00:00",
+    "last_updated": "2026-12-20T01:02:52.289019+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6429,
-    "original_posts_attempted": 1983,
+    "total_cycles_executed": 6433,
+    "original_posts_attempted": 1984,
     "original_posts_succeeded": 337,
-    "replies_attempted": 1392,
-    "replies_succeeded": 96,
+    "replies_attempted": 1393,
+    "replies_succeeded": 97,
     "reposts_attempted": 262,
     "reposts_succeeded": 26,
-    "actions_skipped": 4832,
+    "actions_skipped": 4834,
     "failed_operations": 215,
-    "ai_generation_requests": 1802,
+    "ai_generation_requests": 1804,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-17T05:12:43.562366+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky 17:30 IST slot",
-      "content_preview": "",
-      "reason": "Holding final Bluesky slot (0/1) for ~17:30 IST.",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-17T05:12:48.098370+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-17T05:12:48.105527+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.81
-    },
-    {
-      "timestamp": "2026-12-17T05:12:48.119779+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 3.82
-    },
     {
       "timestamp": "2026-12-17T05:51:30.954849+00:00",
       "action_type": "bluesky_reply",
@@ -5018,6 +4978,46 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.77
+    },
+    {
+      "timestamp": "2026-12-20T01:01:55.784006+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-20T01:01:55.807457+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-20T01:01:59.302722+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Home Christmas tree decorating",
+      "content_preview": "Seeing everyone's Christmas tree posts makes me realize there are two types of people: those with the perfectly color-co",
+      "reason": "",
+      "duration_s": 3.49
+    },
+    {
+      "timestamp": "2026-12-20T01:02:52.288981+00:00",
+      "action_type": "reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "https://x.com/OpenAI/status/2133960979360985268",
+      "content_preview": "Can't wait to pay $20 a month so my phone can hallucinate in real-time across four different modalities.",
+      "reason": "",
+      "duration_s": 52.22
     }
   ]
 }
