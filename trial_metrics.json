@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-20T19:02:01.394406+00:00",
+    "last_updated": "2026-12-20T20:01:55.705434+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6563,
-    "original_posts_attempted": 2021,
+    "total_cycles_executed": 6569,
+    "original_posts_attempted": 2023,
     "original_posts_succeeded": 337,
-    "replies_attempted": 1425,
+    "replies_attempted": 1426,
     "replies_succeeded": 99,
-    "reposts_attempted": 267,
+    "reposts_attempted": 268,
     "reposts_succeeded": 27,
-    "actions_skipped": 4950,
+    "actions_skipped": 4956,
     "failed_operations": 215,
     "ai_generation_requests": 1810,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-18T00:03:14.655098+00:00",
-      "action_type": "quote_tweet",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/deepseek_ai/status/2132452693746864478",
-      "content_preview": "Nothing says \"groundbreaking AI breakthrough\" like naming your model after a discount router firmware.",
-      "reason": "",
-      "duration_s": 47.84
-    },
-    {
-      "timestamp": "2026-12-18T00:34:54.390227+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "conicats.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 3.99
-    },
-    {
-      "timestamp": "2026-12-18T00:34:55.570410+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@qamelab.org",
-      "content_preview": "Honestly fair, sometimes the hardest part of building is just letting go of the exact timeline and pointing people to th",
-      "reason": "",
-      "duration_s": 5.17
-    },
-    {
-      "timestamp": "2026-12-18T00:34:56.361756+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "ladyemily.nebula.tv",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 5.97
-    },
-    {
-      "timestamp": "2026-12-18T00:34:57.149658+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "jessehawken.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 6.75
-    },
-    {
-      "timestamp": "2026-12-18T00:34:57.840252+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "ponett.dog",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 7.44
-    },
     {
       "timestamp": "2026-12-18T00:34:58.892401+00:00",
       "action_type": "bluesky_reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 4.05
+    },
+    {
+      "timestamp": "2026-12-20T20:01:51.332610+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-20T20:01:51.374833+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-20T20:01:51.380829+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (3/3).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-20T20:01:55.692984+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-20T20:01:55.698869+00:00",
+      "action_type": "quote_tweet",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unquoted trending tweet found",
+      "duration_s": 3.75
+    },
+    {
+      "timestamp": "2026-12-20T20:01:55.705416+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 3.76
     }
   ]
 }
