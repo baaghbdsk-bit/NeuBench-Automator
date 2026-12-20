@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-20T14:02:02.671418+00:00",
+    "last_updated": "2026-12-20T15:01:59.812178+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6528,
-    "original_posts_attempted": 2011,
+    "total_cycles_executed": 6534,
+    "original_posts_attempted": 2013,
     "original_posts_succeeded": 337,
-    "replies_attempted": 1416,
+    "replies_attempted": 1418,
     "replies_succeeded": 99,
     "reposts_attempted": 266,
     "reposts_succeeded": 27,
-    "actions_skipped": 4918,
+    "actions_skipped": 4924,
     "failed_operations": 215,
     "ai_generation_requests": 1809,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-17T19:44:59.633428+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "qamelab.org",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 7.24
-    },
-    {
-      "timestamp": "2026-12-17T19:45:00.583040+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@scottfgray.bsky.social",
-      "content_preview": "Honestly it's about time a webcomic got that kind of mainstream respect. What's the one comic that completely hooked you",
-      "reason": "",
-      "duration_s": 8.19
-    },
-    {
-      "timestamp": "2026-12-17T19:45:04.029988+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@mims.bsky.social",
-      "content_preview": "Now we just need edit history so we can see all the typos people panicked and fixed in real time. Are you using it yet? ",
-      "reason": "",
-      "duration_s": 11.63
-    },
-    {
-      "timestamp": "2026-12-17T19:45:05.978837+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@laquadrature.bsky.social",
-      "content_preview": "XKCD never misses when it comes to the weird comfort of finding your people online instead of IRL. Who here is still tal",
-      "reason": "",
-      "duration_s": 13.58
-    },
-    {
-      "timestamp": "2026-12-17T20:01:55.502999+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-17T20:01:55.530802+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-17T20:01:55.558884+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.91
+    },
+    {
+      "timestamp": "2026-12-20T15:01:54.978034+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-20T15:01:55.002953+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-20T15:01:55.011855+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (3/3).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-20T15:01:59.793875+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-20T15:01:59.802455+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.98
+    },
+    {
+      "timestamp": "2026-12-20T15:01:59.812148+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 3.99
     }
   ]
 }
