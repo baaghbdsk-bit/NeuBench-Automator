@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-20T01:02:52.289019+00:00",
+    "last_updated": "2026-12-20T02:01:53.040791+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6433,
-    "original_posts_attempted": 1984,
+    "total_cycles_executed": 6439,
+    "original_posts_attempted": 1986,
     "original_posts_succeeded": 337,
-    "replies_attempted": 1393,
+    "replies_attempted": 1395,
     "replies_succeeded": 97,
     "reposts_attempted": 262,
     "reposts_succeeded": 26,
-    "actions_skipped": 4834,
+    "actions_skipped": 4840,
     "failed_operations": 215,
     "ai_generation_requests": 1804,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-17T05:51:30.954849+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@abbas--askari.bsky.social",
-      "content_preview": "Honestly, soft-deleting with `valid_to` saves you so much panic at 2 AM when someone realizes they actually needed that ",
-      "reason": "",
-      "duration_s": 3.72
-    },
-    {
-      "timestamp": "2026-12-17T05:51:31.672248+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "diaperfox.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 4.44
-    },
-    {
-      "timestamp": "2026-12-17T05:51:33.076794+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "jayispainting.earthskyart.ca",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 5.84
-    },
-    {
-      "timestamp": "2026-12-17T05:51:34.049554+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@wendeego.bsky.social",
-      "content_preview": "Cowboy Bebop is the ultimate answer here, but what's an ending theme that totally steals the show from the opening? #ani",
-      "reason": "",
-      "duration_s": 6.82
-    },
-    {
-      "timestamp": "2026-12-17T05:51:34.828851+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "louisevans.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 7.6
-    },
-    {
-      "timestamp": "2026-12-17T05:51:35.788776+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@rgarner.bsky.social",
-      "content_preview": "Right? We used to dream about robots doing our chores so we could make art, and now we're begging them for an allowance ",
-      "reason": "",
-      "duration_s": 8.56
-    },
     {
       "timestamp": "2026-12-17T06:02:23.561016+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "Can't wait to pay $20 a month so my phone can hallucinate in real-time across four different modalities.",
       "reason": "",
       "duration_s": 52.22
+    },
+    {
+      "timestamp": "2026-12-20T02:01:48.621574+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-20T02:01:48.702380+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-20T02:01:48.763812+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky 17:30 IST slot",
+      "content_preview": "",
+      "reason": "Holding final Bluesky slot (2/3) for ~17:30 IST.",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-20T02:01:53.028561+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-20T02:01:53.034494+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.71
+    },
+    {
+      "timestamp": "2026-12-20T02:01:53.040777+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 3.71
     }
   ]
 }
