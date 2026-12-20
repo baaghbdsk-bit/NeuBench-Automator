@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-19T12:03:31.457757+00:00",
+  "last_success_at": "2026-12-20T12:03:00.874659+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1674,6 +1674,17 @@
       "posted_at": "2026-12-19T12:03:31.457757+00:00",
       "post_urn": "urn:li:share:7540024008562515968",
       "visual_format": "text_only"
+    },
+    {
+      "topic_key": "title:1c32400e9f05696de8e436196913eaab",
+      "title": "Unbounded Context Windows vs. Compacting Vector Stores: The Distributed Memory Trade-Off",
+      "url": "",
+      "content_hash": "ebbbeff53dab04f72d59cddfc13a8cca",
+      "opener": "I kept hitting latency and memory bottlenecks with Unbounded Context Windows vs. Compacting Vector Stores: The Distribut",
+      "status": "success",
+      "posted_at": "2026-12-20T12:03:00.874659+00:00",
+      "post_urn": "urn:li:share:7540386270309617664",
+      "visual_format": "text_only"
     }
   ],
   "posted_titles": [
@@ -1828,6 +1839,7 @@
     "li:What Exactly is a Token in Modern LLMs?",
     "li:Stop Building Generic RAG Wrappers: The Portfolio Projects That Actually Get Senior AI Engineer Interviews",
     "li:Unbounded Context Windows vs. Strict State Pruning in Distributed LLM Serving",
-    "li:Distributed Deadlock Detection Algorithms"
+    "li:Distributed Deadlock Detection Algorithms",
+    "li:Unbounded Context Windows vs. Compacting Vector Stores: The Distributed Memory Trade-Off"
   ]
 }
