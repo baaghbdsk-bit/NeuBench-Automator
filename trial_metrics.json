@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-20T04:59:03.922441+00:00",
+    "last_updated": "2026-12-20T05:03:36.567581+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6461,
-    "original_posts_attempted": 1991,
+    "total_cycles_executed": 6465,
+    "original_posts_attempted": 1992,
     "original_posts_succeeded": 337,
-    "replies_attempted": 1398,
-    "replies_succeeded": 97,
+    "replies_attempted": 1399,
+    "replies_succeeded": 98,
     "reposts_attempted": 264,
     "reposts_succeeded": 27,
-    "actions_skipped": 4858,
+    "actions_skipped": 4861,
     "failed_operations": 215,
-    "ai_generation_requests": 1805,
+    "ai_generation_requests": 1806,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-17T10:01:53.227506+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-17T10:01:53.245191+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-17T10:01:53.250780+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky 17:30 IST slot",
-      "content_preview": "",
-      "reason": "Holding final Bluesky slot (0/1) for ~17:30 IST.",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-17T10:01:57.576125+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
     {
       "timestamp": "2026-12-17T10:01:57.582630+00:00",
       "action_type": "reply",
@@ -5018,6 +4978,46 @@
       "content_preview": "Right? Like they're out here orchestrating a hostile corporate takeover of the playground.\n\nWhat kind of timeline are we",
       "reason": "",
       "duration_s": 8.59
+    },
+    {
+      "timestamp": "2026-12-20T05:02:18.898341+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-20T05:02:18.913544+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-20T05:02:18.919304+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky 17:30 IST slot",
+      "content_preview": "",
+      "reason": "Holding final Bluesky slot (2/3) for ~17:30 IST.",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-20T05:03:36.567546+00:00",
+      "action_type": "reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "https://x.com/MistralAI/status/2133629913743663493",
+      "content_preview": "Bro we are 6 months away from releasing an unquantized LLM that runs entirely on a smart fridge’s condensation sensor, s",
+      "reason": "",
+      "duration_s": 77.12
     }
   ]
 }
