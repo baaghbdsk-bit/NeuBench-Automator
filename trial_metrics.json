@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-20T08:02:05.259778+00:00",
+    "last_updated": "2026-12-20T09:01:59.682734+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6483,
-    "original_posts_attempted": 1998,
+    "total_cycles_executed": 6489,
+    "original_posts_attempted": 2000,
     "original_posts_succeeded": 337,
-    "replies_attempted": 1404,
+    "replies_attempted": 1406,
     "replies_succeeded": 98,
     "reposts_attempted": 265,
     "reposts_succeeded": 27,
-    "actions_skipped": 4879,
+    "actions_skipped": 4885,
     "failed_operations": 215,
     "ai_generation_requests": 1806,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-17T12:40:21.720429+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-17T12:40:21.729072+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 4.14
-    },
-    {
-      "timestamp": "2026-12-17T12:40:21.739398+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 4.15
-    },
-    {
-      "timestamp": "2026-12-17T12:41:25.502875+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/1)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-17T13:03:06.017366+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "qamelab.org",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 4.21
-    },
-    {
-      "timestamp": "2026-12-17T13:03:08.725189+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@jayispainting.earthskyart.ca",
-      "content_preview": "Giving us \"token income\" instead of actual money is peak Silicon Valley. Are we getting paid in Chuck E. Cheese tickets ",
-      "reason": "",
-      "duration_s": 6.92
-    },
     {
       "timestamp": "2026-12-17T13:03:14.098278+00:00",
       "action_type": "bluesky_reply",
@@ -5011,6 +4951,66 @@
     },
     {
       "timestamp": "2026-12-20T08:02:05.259761+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 4.14
+    },
+    {
+      "timestamp": "2026-12-20T09:01:54.662326+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-20T09:01:54.687886+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-20T09:01:54.696954+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky 17:30 IST slot",
+      "content_preview": "",
+      "reason": "Holding final Bluesky slot (2/3) for ~17:30 IST.",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-20T09:01:59.663961+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-20T09:01:59.672641+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 4.13
+    },
+    {
+      "timestamp": "2026-12-20T09:01:59.682702+00:00",
       "action_type": "original_post",
       "status": "skipped",
       "is_dry_run": false,
