@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-20T04:17:20.464437+00:00",
+    "last_updated": "2026-12-20T04:59:03.922441+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6455,
+    "total_cycles_executed": 6461,
     "original_posts_attempted": 1991,
     "original_posts_succeeded": 337,
     "replies_attempted": 1398,
     "replies_succeeded": 97,
     "reposts_attempted": 264,
     "reposts_succeeded": 27,
-    "actions_skipped": 4855,
+    "actions_skipped": 4858,
     "failed_operations": 215,
     "ai_generation_requests": 1805,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-17T09:01:51.457608+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-17T09:01:51.475416+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-17T09:01:51.482415+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky 17:30 IST slot",
-      "content_preview": "",
-      "reason": "Holding final Bluesky slot (0/1) for ~17:30 IST.",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-17T09:01:55.939065+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-17T09:01:55.947088+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.88
-    },
-    {
-      "timestamp": "2026-12-17T09:01:55.955675+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 3.89
-    },
     {
       "timestamp": "2026-12-17T10:01:53.227506+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 4.03
+    },
+    {
+      "timestamp": "2026-12-20T04:59:00.012241+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@yasharali.bsky.social",
+      "content_preview": "Political Twitter is exhausting enough without the \"Read it\" replies. Do politicians actually think telling someone to G",
+      "reason": "",
+      "duration_s": 4.68
+    },
+    {
+      "timestamp": "2026-12-20T04:59:00.574913+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "kotaku.com",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 5.24
+    },
+    {
+      "timestamp": "2026-12-20T04:59:01.678027+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@thebulwark.com",
+      "content_preview": "Spot. When characters can just pop back in from another timeline, it's impossible to care if they take a dirt nap.\n\nAre ",
+      "reason": "",
+      "duration_s": 6.34
+    },
+    {
+      "timestamp": "2026-12-20T04:59:02.325209+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "newsweek.com",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 6.99
+    },
+    {
+      "timestamp": "2026-12-20T04:59:02.995231+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "laurenflans.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 7.66
+    },
+    {
+      "timestamp": "2026-12-20T04:59:03.922404+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@htownjenny.bsky.social",
+      "content_preview": "Right? Like they're out here orchestrating a hostile corporate takeover of the playground.\n\nWhat kind of timeline are we",
+      "reason": "",
+      "duration_s": 8.59
     }
   ]
 }
