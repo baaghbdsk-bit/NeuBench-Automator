@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-21T12:03:24.526452+00:00",
+    "last_updated": "2026-12-21T12:04:39.078766+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6677,
+    "total_cycles_executed": 6678,
     "original_posts_attempted": 2055,
     "original_posts_succeeded": 337,
     "replies_attempted": 1453,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 28,
     "actions_skipped": 5053,
     "failed_operations": 215,
-    "ai_generation_requests": 1815,
+    "ai_generation_requests": 1816,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-18T15:01:45.047156+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 3.64
-    },
     {
       "timestamp": "2026-12-18T16:01:54.708005+00:00",
       "action_type": "original_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "Still waiting for the flying car part while watching my 140-token prompt cost $0.42 to simulate a cardboard box rolling ",
       "reason": "",
       "duration_s": 42.26
+    },
+    {
+      "timestamp": "2026-12-21T12:04:39.078748+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "Most teams implementing multi-agent loops waste compute because they treat prompt history as a stateless stream. They re",
+      "reason": "",
+      "duration_s": 9.98
     }
   ]
 }
