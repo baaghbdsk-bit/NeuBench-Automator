@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "cruise ship",
     "bsky:What is a Logit? The Raw Scores Behind Neural Network Decisions",
     "ott releases this week",
     "bsky:Jensen Huang pulls out of ElevenLabs Summit amid Nvidia controversy",
@@ -499,7 +498,8 @@
     "bsky:Home Christmas tree decorating",
     "bsky:Hbomberguy releases \"Adobe Must Die\"",
     "bsky:Avengers: Doomsday opening weekend",
-    "bsky:Grand Theft Auto VI"
+    "bsky:Grand Theft Auto VI",
+    "bsky:Lance Henriksen dies at 86"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1338,7 +1338,8 @@
         "post:f8d3bca3af8008051f6cb4378fd8d857fb94a34ee512b29fdcb27f0c574c0a92",
         "post:8bfc60eae20824fa78e6a64d2e2856f13ae43ec98c242b943b5b8e568fca2129",
         "post:46f477c483166dd0f84101724701ca62d72417bc8b1614989ebaa642839e48d2",
-        "post:080a2f7d1f499f467aaa605a7fc033b07e1308a487c6932c8d656f3a635046da"
+        "post:080a2f7d1f499f467aaa605a7fc033b07e1308a487c6932c8d656f3a635046da",
+        "post:142195f4ab7481981ff0ec4e871c33b9a3bb42b8a5bf706be9c120703dab87e6"
       ],
       "pending": [
         {
