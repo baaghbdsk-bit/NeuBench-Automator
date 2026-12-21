@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-21T15:07:09.181905+00:00",
+    "last_updated": "2026-12-21T15:18:45.402773+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6702,
+    "total_cycles_executed": 6703,
     "original_posts_attempted": 2063,
     "original_posts_succeeded": 337,
     "replies_attempted": 1461,
@@ -19,16 +19,6 @@
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-18T19:02:05.332389+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-18T19:02:05.341470+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 4.05
+    },
+    {
+      "timestamp": "2026-12-21T15:18:45.402754+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@billcorbett.bsky.social",
+      "content_preview": "Man, Bishop was such an all-time great movie android. What's your favorite role of his outside of Aliens? #RIP",
+      "reason": "",
+      "duration_s": 7.54
     }
   ]
 }
