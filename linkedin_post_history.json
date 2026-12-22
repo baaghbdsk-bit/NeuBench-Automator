@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-22T19:56:11.247578+00:00",
+  "last_success_at": "2026-12-21T19:56:11.247578+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1715,7 +1715,7 @@
       "content_hash": "ba363c78d18656181a8d733f3f44ecdb",
       "opener": "Most teams waste hours debugging AI output because they treat code generation tools as senior engineers instead of junio",
       "status": "success",
-      "posted_at": "2026-12-22T19:56:11.247578+00:00",
+      "posted_at": "2026-12-21T19:56:11.247578+00:00",
       "post_urn": "urn:li:ugcPost:7541230123157622785",
       "visual_format": "notebook_carousel"
     }
