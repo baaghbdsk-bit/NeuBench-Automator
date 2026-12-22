@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-22T00:02:11.855770+00:00",
+    "last_updated": "2026-12-22T00:14:05.530054+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6755,
-    "original_posts_attempted": 2080,
+    "total_cycles_executed": 6761,
+    "original_posts_attempted": 2082,
     "original_posts_succeeded": 337,
-    "replies_attempted": 1474,
+    "replies_attempted": 1475,
     "replies_succeeded": 101,
-    "reposts_attempted": 276,
+    "reposts_attempted": 277,
     "reposts_succeeded": 28,
-    "actions_skipped": 5127,
+    "actions_skipped": 5132,
     "failed_operations": 215,
-    "ai_generation_requests": 1819,
+    "ai_generation_requests": 1820,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-19T03:02:35.841858+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-19T03:02:35.857869+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-19T03:02:35.863893+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky 17:30 IST slot",
-      "content_preview": "",
-      "reason": "Holding final Bluesky slot (1/2) for ~17:30 IST.",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-19T03:03:18.567683+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/DrJimFan/status/2124950255003476279",
-      "content_preview": "Bro we are still waiting for a script generation agent that doesn't hallucinate its own imports after 4 generations, kee",
-      "reason": "",
-      "duration_s": 42.2
-    },
-    {
-      "timestamp": "2026-12-19T04:01:52.053151+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-19T04:01:52.078396+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-19T04:01:52.087246+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.97
+    },
+    {
+      "timestamp": "2026-12-22T00:13:54.293639+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-22T00:13:54.354216+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-22T00:14:00.284034+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Ruin a movie with \"fart\"",
+      "content_preview": "The internet swapping words in movie titles for \"fart\" is the exact kind of dumb humor we all need right now. \"Everythin",
+      "reason": "",
+      "duration_s": 5.91
+    },
+    {
+      "timestamp": "2026-12-22T00:14:05.514145+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-22T00:14:05.521232+00:00",
+      "action_type": "quote_tweet",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unquoted trending tweet found",
+      "duration_s": 4.13
+    },
+    {
+      "timestamp": "2026-12-22T00:14:05.530039+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 4.14
     }
   ]
 }

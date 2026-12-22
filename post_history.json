@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "ott releases this week",
     "bsky:Jensen Huang pulls out of ElevenLabs Summit amid Nvidia controversy",
     "aryna sabalenka",
     "bsky:Demystifying GPU Tensor Cores and Mixed-Precision Asynchrony",
@@ -499,7 +498,8 @@
     "bsky:Avengers: Doomsday opening weekend",
     "bsky:Grand Theft Auto VI",
     "bsky:Lance Henriksen dies at 86",
-    "bsky:Frankie Valli dies at 92"
+    "bsky:Frankie Valli dies at 92",
+    "bsky:Ruin a movie with \"fart\""
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1342,7 +1342,8 @@
         "post:46f477c483166dd0f84101724701ca62d72417bc8b1614989ebaa642839e48d2",
         "post:080a2f7d1f499f467aaa605a7fc033b07e1308a487c6932c8d656f3a635046da",
         "post:142195f4ab7481981ff0ec4e871c33b9a3bb42b8a5bf706be9c120703dab87e6",
-        "post:bc576c528211eebca2f4cc2543a4fa25ac15c73f5dd641abd4bd21dc49050b97"
+        "post:bc576c528211eebca2f4cc2543a4fa25ac15c73f5dd641abd4bd21dc49050b97",
+        "post:f83e9e1de7582741e3c81d329f104adc59c23ad024c30ff04f491dac32de3e87"
       ],
       "pending": [
         {
