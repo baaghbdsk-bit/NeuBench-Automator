@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-22T19:03:17.229688+00:00",
+    "last_updated": "2026-12-22T19:19:42.970849+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6883,
+    "total_cycles_executed": 6887,
     "original_posts_attempted": 2118,
     "original_posts_succeeded": 337,
     "replies_attempted": 1507,
     "replies_succeeded": 105,
     "reposts_attempted": 281,
     "reposts_succeeded": 28,
-    "actions_skipped": 5244,
+    "actions_skipped": 5245,
     "failed_operations": 215,
     "ai_generation_requests": 1825,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-19T19:01:49.011557+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-19T19:01:49.274172+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-19T19:01:49.565592+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky varied daily target",
-      "content_preview": "",
-      "reason": "Bluesky varied daily target reached (2/2).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-19T19:01:54.073623+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
     {
       "timestamp": "2026-12-19T19:01:54.081008+00:00",
       "action_type": "reply",
@@ -5018,6 +4978,46 @@
       "content_preview": "Can't wait to pay $40 a month to watch my compiler argue with your model about which zero-day it should patch first.",
       "reason": "",
       "duration_s": 50.92
+    },
+    {
+      "timestamp": "2026-12-22T19:19:33.763179+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@brucewilson.bsky.social",
+      "content_preview": "So basically every word we’ve used in every corporate email since 2010 is now a dead giveaway. What's your top offender ",
+      "reason": "",
+      "duration_s": 8.4
+    },
+    {
+      "timestamp": "2026-12-22T19:19:37.243271+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "manohladargis.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 11.88
+    },
+    {
+      "timestamp": "2026-12-22T19:19:40.587603+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@tomel.bsky.social",
+      "content_preview": "Right? Half of those words were just regular vocabulary before marketing teams decided we’re not allowed to use them any",
+      "reason": "",
+      "duration_s": 15.22
+    },
+    {
+      "timestamp": "2026-12-22T19:19:42.970822+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@posttim.bsky.social",
+      "content_preview": "So true, people totally sleep on how massive and diverse that movement actually is outside the US. What was the movie th",
+      "reason": "",
+      "duration_s": 17.61
     }
   ]
 }
