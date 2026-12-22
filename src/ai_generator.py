@@ -515,22 +515,28 @@ Rules:
     def _generate_json(self, prompt: str, system_instruction: str, temperature: float = 0.72) -> dict:
         last_error = None
         for model in FALLBACK_MODELS:
-            try:
-                response = self.client.models.generate_content(
-                    model=model,
-                    contents=prompt,
-                    config=types.GenerateContentConfig(
-                        system_instruction=system_instruction,
-                        temperature=temperature,
-                        response_mime_type="application/json",
-                        http_options={"timeout": 20000},
-                    ),
-                )
-                if response and response.text:
-                    return json.loads(response.text)
-            except Exception as error:
-                last_error = error
-                continue
+            for attempt in range(2):
+                try:
+                    response = self.client.models.generate_content(
+                        model=model,
+                        contents=prompt,
+                        config=types.GenerateContentConfig(
+                            system_instruction=system_instruction,
+                            temperature=temperature,
+                            response_mime_type="application/json",
+                            http_options={"timeout": 45000},
+                        ),
+                    )
+                    if response and response.text:
+                        return json.loads(response.text)
+                except Exception as error:
+                    last_error = error
+                    msg = str(error)
+                    is_transient = any(tok in msg for tok in ("503", "504", "429", "UNAVAILABLE", "DEADLINE_EXCEEDED"))
+                    if is_transient and attempt == 0:
+                        time.sleep(2.5)
+                        continue
+                    break
         raise RuntimeError(f"All Gemini models failed: {last_error}")
 
     def generate_linkedin_carousel_plan(
@@ -590,7 +596,7 @@ Rules:
 - Slide title <= 60 chars, body <= 240 chars, takeaway <= 120 chars.
 - Framework: 3 or 4 practical steps. Label <= 30 chars, detail <= 90 chars.
 - CTA headline <= 60 chars and gives one easy action tied to this topic. Keep the website field empty.
-- post_text: 600 to 1000 chars. Plain text only. Short 1-2 sentence lines. Deliver the actual value directly (NEVER write "Comment GUIDE for DM"). End with ONE easy, interactive question where readers pick A vs B or share their take (never generic "Thoughts?"). Add one natural line like "Follow for more plain-English tech and career prep."
+- post_text: 900 to 1300 chars. Plain text only. Short 1-2 sentence lines. Deliver the actual value directly (NEVER write "Comment GUIDE for DM"). End with ONE easy, interactive question where readers pick A vs B or share their take (never generic "Thoughts?"). Add one natural line like "Follow for more plain-English tech and career prep."
 - first_comment: <= 350 chars. Add ONE extra practical tip or verified free resource (roadmap.sh, NeetCode, System Design Primer, Striver's A2Z, freeCodeCamp, MIT Missing Semester, SQLBolt, Exercism, Hugging Face Learn). No question, no invented URLs.
 - alt_text: <= 180 chars, describe what the carousel shows.
 - hashtags: 3 specific tags mixing one broad tag with two topic-specific tags.
@@ -1816,8 +1822,9 @@ Return valid JSON matching this schema:
             else "Do NOT add filler questions or generic engagement bait."
         )
         system_prompt = (
-            "You are a senior systems engineer editing a technical social post so it passes strict factual and voice checks. "
-            "Preserve the technical substance while fixing every listed violation."
+            "You are a friendly, practical tech and career editor revising a LinkedIn post so it is easy to read, "
+            "free of unverified claims, and useful for students and 0-9 yr professionals. "
+            "Keep the core insight while fixing every listed violation."
         )
         prompt = (
             f"Platform: {platform}\n"
@@ -1827,8 +1834,8 @@ Return valid JSON matching this schema:
             "Rules:\n"
             "1. Remove ANY unverified numbers, percentages, timings, or metrics unless they were explicitly in the source.\n"
             "2. Remove ALL absolute claims (never write: eliminates, always, never, guarantees, impossible, 100%, zero latency, completely).\n"
-            "3. Start line 1 with a strong, direct engineering or career stance (e.g. 'Most teams...', 'Stop treating...', 'I stopped...') explaining a real causal mechanism ('because', 'when', 'after') and concrete stakes (latency, memory, cost, hiring, failure).\n"
-            "4. Include an explicit stance (e.g. 'most teams...', 'the default is...', 'instead of...', 'I stopped...').\n"
+            "3. Start line 1 with a crisp, relatable plain-English hook UNDER 80 characters. Do NOT start with 'Most teams', 'Most systems', 'In today's world', or 'The future of'.\n"
+            "4. Keep explanations simple and practical — no staff-level or dense infra jargon.\n"
             f"5. {question_rule}\n"
             f"6. Keep total length under {max_chars} characters. Output ONLY the rewritten post text."
         )
@@ -1847,10 +1854,10 @@ def build_voice_safe_linkedin_post(
     concept_a: str = "",
     concept_b: str = "",
 ) -> str:
-    """Deterministic fallback LinkedIn post guaranteed to satisfy evidence_gate."""
+    """Deterministic Easy-Medium fallback LinkedIn post passing evidence_gate."""
     from src.growth import validate_no_absolute_claims, validate_no_number_without_source
 
-    clean_topic = str(topic or "Distributed Systems Architecture").strip()
+    clean_topic = str(topic or "AI and Tech Career Growth").strip()
     clean_summary = str(summary or "").strip()
     if clean_summary:
         abs_ok, _ = validate_no_absolute_claims(clean_summary)
@@ -1858,29 +1865,31 @@ def build_voice_safe_linkedin_post(
         if not abs_ok or not num_ok:
             clean_summary = ""
     if concept_a and concept_b:
-        opener = (
-            f"I stopped treating {concept_a} and {concept_b} as interchangeable "
-            "because latency, memory, and failure modes diverge under load."
-        )
+        opener = f"{concept_a} vs {concept_b}: which one actually makes sense?"
         body = (
-            f"Most teams pick the default early and pay the operational cost later. "
-            f"{clean_summary or f'Comparing {concept_a} against {concept_b} comes down to tail latency, state boundaries, and recovery overhead.'}"
+            f"{clean_summary or f'Choosing between {concept_a} and {concept_b} comes down to speed, simplicity, and what stage your project or career is in.'}\n\n"
+            "Here is a practical way to think about it:\n"
+            f"- Pick {concept_a} when you want faster clarity and fewer moving parts.\n"
+            f"- Pick {concept_b} when your real-world constraint demands that trade-off.\n"
+            "- Be ready to explain why you chose one over the other in simple language."
         )
-        question = f"Between {concept_a} and {concept_b}, which side are you picking in prod?"
+        question = f"Between {concept_a} and {concept_b}, which side are you picking?"
     else:
-        opener = (
-            f"Most teams hit latency and memory bottlenecks on {clean_topic} "
-            "because they optimize the happy path instead of the boundary."
-        )
+        opener = f"{clean_topic} sounds harder online than it actually is."
         body = (
-            f"{clean_summary or 'In production, backpressure, memory layout, and failure recovery decide whether throughput holds under load.'}"
+            f"{clean_summary or 'Clear fundamentals, practical examples, and steady habits matter far more than memorizing buzzwords.'}\n\n"
+            "Three simple steps to get value from this today:\n"
+            "- Focus on the core idea in plain English before diving into tools.\n"
+            "- Practice with one small real example instead of just watching tutorials.\n"
+            "- Write down what you learned so you can explain it clearly in interviews or at work."
         )
-        question = "Which boundary would you harden first in your own stack?"
+        question = "Which part of this are you focusing on next?"
     return (
         f"{opener}\n\n"
         f"{body}\n\n"
+        "Follow for simple daily tech, AI, and career prep.\n\n"
         f"{question}\n\n"
-        "#SystemDesign #SoftwareEngineering #Architecture #Engineering"
+        "#TechCareers #SoftwareEngineering #AI"
     )
 
 

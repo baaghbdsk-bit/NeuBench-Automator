@@ -37,7 +37,7 @@ _STOPWORDS = {
 }
 
 
-def sanitize_publish_text(text: str) -> str:
+def sanitize_publish_text(text: str, *, preserve_bullets: bool = False) -> str:
     """Remove brand names and outbound links from text that is about to publish."""
     if not text:
         return text or ""
@@ -51,12 +51,16 @@ def sanitize_publish_text(text: str) -> str:
     out = re.sub(r"\(\s*\)", "", out)
     out = re.sub(r"\[\s*\]", "", out)
     out = re.sub(r"[ \t]{2,}", " ", out)
-    out = re.sub(r"[:|]\s*[-–—]\s+", ": ", out)
+    out = re.sub(r"[:|][ \t]*[-–—][ \t]+", ": ", out)
     out = re.sub(r"\s+([,.;:!?])", r"\1", out)
     out = re.sub(r"([,;:])\1+", r"\1", out)
     out = re.sub(r"[ \t]+\n", "\n", out)
     out = re.sub(r"\n{3,}", "\n\n", out)
-    out = re.sub(r"^\s*[-–—|•·]\s*", "", out, flags=re.MULTILINE)
+    if preserve_bullets:
+        out = re.sub(r"^\s*[–—|•·]\s*", "- ", out, flags=re.MULTILINE)
+        out = re.sub(r"^\s*[-–—|•·]\s*$", "", out, flags=re.MULTILINE)
+    else:
+        out = re.sub(r"^\s*[-–—|•·]\s*", "", out, flags=re.MULTILINE)
     out = out.strip(" \t-–—|:•·")
     return _fix_line_starts(out)
 
@@ -260,13 +264,13 @@ def validate_no_number_without_source(
     return not issues, issues
 
 
-def validate_no_banned_openers(text: str) -> Tuple[bool, List[str]]:
+def validate_no_banned_openers(text: str, *, allow_question_hook: bool = False) -> Tuple[bool, List[str]]:
     first_line = str(text or "").split("\n", 1)[0].strip()
     if not first_line:
         return False, ["first line is empty"]
     if _BANNED_OPENERS_RE.search(first_line):
         return False, [f"banned opener: {first_line[:80]}"]
-    if first_line.endswith("?"):
+    if not allow_question_hook and first_line.endswith("?"):
         return False, ["first line is a question, not a claim"]
     return True, []
 
@@ -398,20 +402,21 @@ def evidence_gate(
     source_context: str = "",
     require_question: bool = True,
     require_voice: bool = False,
+    easy_medium: bool = False,
 ) -> Tuple[bool, str, List[str]]:
     """Master pre-publish gate. Returns (ok, text, violations).
 
     Never silently edits numbers: a stripped digit creates a different false
     claim. Callers must regenerate once and then skip the post.
     """
-    cleaned = sanitize_publish_text(text)
+    cleaned = sanitize_publish_text(text, preserve_bullets=easy_medium)
     issues: List[str] = []
     checks = [
         validate_no_broken_template(cleaned),
         validate_no_repeated_title(cleaned, topic_title),
         validate_no_number_without_source(cleaned, source_context),
         validate_no_absolute_claims(cleaned),
-        validate_no_banned_openers(cleaned),
+        validate_no_banned_openers(cleaned, allow_question_hook=easy_medium),
     ]
     if _INVENTED_ANecdOTE_RE.search(cleaned) and not source_context:
         issues.append("invented personal anecdote with no source")
@@ -420,7 +425,15 @@ def evidence_gate(
     for ok, problems in checks:
         if not ok:
             issues.extend(problems)
-    if require_voice:
+    if easy_medium:
+        first_line = cleaned.split("\n", 1)[0].strip()
+        if len(first_line) > 140:
+            issues.append(f"hook too long for mobile ({len(first_line)} chars > 140)")
+        if re.match(r"^(most teams|most systems|most engineering teams|in today's world|the future of)\b", first_line, re.IGNORECASE):
+            issues.append(f"repetitive opener discouraged: {first_line[:60]}")
+        if re.search(r"\bcomment\s+['\"]?[a-z]{3,12}['\"]?\s+(to|and)\s+(get|i'll)\s+dm\b", cleaned, re.IGNORECASE):
+            issues.append("engagement-bait DM prompt detected")
+    elif require_voice:
         score, parts = voice_quality_score(cleaned, topic_title)
         if score < 7 or parts["pov"] < 1 or parts["specificity"] < 1:
             issues.append(f"weak voice {score}/10: {parts}")

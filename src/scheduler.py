@@ -1843,12 +1843,14 @@ class AutomaterEngine:
         allow_deterministic_fallback: bool = True,
     ) -> tuple[bool, str, list[str]]:
         """Run evidence_gate on a LinkedIn draft, rewriting or falling back if needed."""
+        source_ctx = f"{topic_title}\n{topic_summary}".strip()
         ok, cleaned, issues = evidence_gate(
             text,
             topic_title=topic_title,
-            source_context=topic_summary,
+            source_context=source_ctx,
             require_question=True,
-            require_voice=True,
+            require_voice=False,
+            easy_medium=True,
         )
         if ok:
             return True, cleaned, []
@@ -1871,9 +1873,10 @@ class AutomaterEngine:
                     ok, cleaned, issues = evidence_gate(
                         rewritten,
                         topic_title=topic_title,
-                        source_context=topic_summary,
+                        source_context=source_ctx,
                         require_question=True,
-                        require_voice=True,
+                        require_voice=False,
+                        easy_medium=True,
                     )
                     if ok:
                         return True, cleaned, []
@@ -1952,11 +1955,20 @@ class AutomaterEngine:
         except Exception as exc:
             console.print(f"[dim]Bluesky outcome log note: {exc}[/dim]")
 
-    def _record_linkedin_outcome(self, *, posted_at: str, title: str, post_urn: str, visual_format: str) -> None:
+    def _record_linkedin_outcome(
+        self,
+        *,
+        posted_at: str,
+        title: str,
+        post_urn: str,
+        visual_format: str,
+        category: str = "",
+        hook_style: str = "",
+    ) -> None:
         """Create a real per-post outcome record (no invented metrics).
 
-        The 48h/7d engagement values are filled from LinkedIn analytics later.
-        Until then the record exists with nulls, never fabricated numbers.
+        Tracks 24h/72h/7d/14d checkpoints plus category, format, and hook_style.
+        Values stay null until real metrics are fetched or imported.
         """
         if self.safety.dry_run:
             return
@@ -1969,7 +1981,8 @@ class AutomaterEngine:
                 if isinstance(loaded, dict) and isinstance(loaded.get("posts"), list):
                     payload = loaded
             try:
-                due = (datetime.fromisoformat(posted_at.replace("Z", "+00:00")) + timedelta(hours=48)).isoformat()
+                base_dt = datetime.fromisoformat(posted_at.replace("Z", "+00:00"))
+                due = (base_dt + timedelta(hours=24)).isoformat()
             except Exception:
                 due = ""
             payload["posts"].append({
@@ -1977,13 +1990,22 @@ class AutomaterEngine:
                 "title": str(title)[:160],
                 "post_urn": post_urn,
                 "visual_format": visual_format,
+                "category": str(category or ""),
+                "hook_style": str(hook_style or ""),
                 "measure_due_at": due,
                 "impressions": None,
                 "reactions": None,
                 "comments": None,
+                "reposts": None,
                 "saves": None,
                 "profile_views": None,
                 "follower_delta": None,
+                "snapshots": {
+                    "24h": None,
+                    "72h": None,
+                    "7d": None,
+                    "14d": None,
+                },
             })
             payload["posts"] = payload["posts"][-500:]
             path.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -2075,6 +2097,8 @@ class AutomaterEngine:
             selected_trend: Dict[str, Any]
             li_text = ""
             carousel_plan: Optional[Dict[str, Any]] = None
+            target_demographic = "working_pro"
+            chosen_format = "career_and_learning"
             if custom_text and custom_text.strip():
                 li_text = custom_text.strip()
                 first_line = li_text.splitlines()[0].strip() if li_text else ""
@@ -2194,13 +2218,18 @@ class AutomaterEngine:
                     candidate_attempts.append(("trend", available_live_trends[0]))
 
                 if not (custom_topic and custom_topic.strip()):
-                    # First pull from our curated 32-topic high-save/high-follow queue
-                    # (28 researched ideas + 4 ChatGPT winners, zero duplicates).
+                    # First pull from our curated 36-topic 30/30/25/15 queue
+                    # (with adaptive category weights once real metrics exist).
                     try:
                         from src.linkedin_topic_bank import pick_next_curated_topic
+                        from src.linkedin_analytics import compute_category_weights, load_recent_categories
+                        recent_cats = load_recent_categories()
+                        cat_weights = compute_category_weights()
                         curated = pick_next_curated_topic(
                             recent_titles=list(used_li) + list(recent_posted_topics),
                             preferred_format=chosen_format,
+                            recent_categories=recent_cats,
+                            category_weights=cat_weights,
                         )
                     except Exception:
                         curated = None
@@ -2377,14 +2406,15 @@ class AutomaterEngine:
                 for entry in post_state.get("posts", [])[-6:]
                 if isinstance(entry, dict) and entry.get("visual_format")
             ][::-1]
-            # PDF Carousels drive the highest dwell time & Save rate on LinkedIn (6.4-7.0% vs 2.0-2.5% text_only).
-            # Default to notebook_carousel; falls back to text_only cleanly if rendering fails.
-            prefer_text_only = "notebook_carousel"
+            # Select format based on the topic (text_only vs notebook_carousel) instead
+            # of forcing one format for every post; real outcomes will guide future weighting.
+            rec_fmt = str(selected_trend.get("recommended_format") or "").strip()
+            explicit_fmt = rec_fmt if rec_fmt in ("notebook_carousel", "text_only") else None
             visual_fmt, format_reason = portfolio.decide_portfolio_format(
                 topic_title,
                 summary=topic_summary,
                 audience=target_demographic,
-                explicit_format=prefer_text_only,
+                explicit_format=explicit_fmt,
                 recent_formats=recent_formats
             )
             if visual_fmt == "animated_flow_gif":
@@ -2540,6 +2570,8 @@ class AutomaterEngine:
                     title=selected_trend.get("title", ""),
                     post_urn=post_urn,
                     visual_format=recorded_visual_format,
+                    category=str(selected_trend.get("category") or ""),
+                    hook_style=str(selected_trend.get("hook_style") or ""),
                 )
                 try:
                     append_post_entry(

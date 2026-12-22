@@ -246,18 +246,28 @@ _AUTO_FIT_SVG_JS = """
 
 
 def _render_html_to_png(html_str: str, out_png: Path) -> None:
+    _render_htmls_to_pngs([(html_str, out_png)])
+
+
+def _render_htmls_to_pngs(items: List[tuple]) -> None:
+    """Render one or more (html_str, out_png) pairs reusing a single Chromium browser."""
+    if not items:
+        return
     from playwright.sync_api import sync_playwright
-    tmp_html = out_png.with_suffix(".html")
-    tmp_html.write_text(html_str, encoding="utf-8")
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
-        page = browser.new_page(viewport={"width": W, "height": H}, device_scale_factor=1)
-        page.goto(tmp_html.resolve().as_uri(), wait_until="networkidle")
-        page.wait_for_timeout(350)
-        page.evaluate(_AUTO_FIT_SVG_JS)
-        page.wait_for_timeout(50)
-        page.screenshot(path=str(out_png), type="png")
-        browser.close()
+        try:
+            page = browser.new_page(viewport={"width": W, "height": H}, device_scale_factor=1)
+            for html_str, out_png in items:
+                tmp_html = out_png.with_suffix(".html")
+                tmp_html.write_text(html_str, encoding="utf-8")
+                page.goto(tmp_html.resolve().as_uri(), wait_until="networkidle")
+                page.wait_for_timeout(300)
+                page.evaluate(_AUTO_FIT_SVG_JS)
+                page.wait_for_timeout(50)
+                page.screenshot(path=str(out_png), type="png")
+        finally:
+            browser.close()
 
 
 def _log_li_feedback(topic: str, png_path: Path, score: int, passed: bool, defects: List[str], summary: str) -> None:
@@ -448,20 +458,88 @@ def render_pro_architecture_png(topic: str, summary: str = "", article_text: str
     return {"png_path": str(out_png), "spec": spec, "theme": theme_key, "visual_qa": qa_result}
 
 
+def _slides_from_carousel_plan(carousel_plan: Optional[Dict[str, Any]], topic: str) -> List[Dict[str, Any]]:
+    """Build renderable slide specs straight from carousel_plan without a second Gemini call."""
+    if not isinstance(carousel_plan, dict):
+        return []
+    raw_slides = carousel_plan.get("slides") or []
+    if len(raw_slides) >= 3:
+        built: List[Dict[str, Any]] = []
+        cover = carousel_plan.get("cover") or {}
+        if cover.get("headline") or topic:
+            built.append({
+                "layout": "cover",
+                "eyebrow": str(cover.get("kicker") or "GUIDE"),
+                "title": str(cover.get("headline") or topic),
+                "body": str(cover.get("subhead") or ""),
+            })
+        for i, s in enumerate(raw_slides[:4]):
+            if not isinstance(s, dict):
+                continue
+            pts = [str(s.get("body") or "").strip()]
+            if s.get("takeaway"):
+                pts.append(f"Takeaway: {str(s['takeaway']).strip()}")
+            built.append({
+                "layout": "points",
+                "eyebrow": str(s.get("kicker") or f"0{i+1} / KEY IDEA"),
+                "title": str(s.get("title") or topic),
+                "points": [p for p in pts if p],
+            })
+        fw = carousel_plan.get("framework") or {}
+        steps = fw.get("steps") or []
+        if steps:
+            built.append({
+                "layout": "points",
+                "eyebrow": str(fw.get("kicker") or "CHECKLIST"),
+                "title": str(fw.get("title") or "Quick Checklist"),
+                "points": [
+                    f"{str(st.get('label', '')).strip()}: {str(st.get('detail', '')).strip()}".strip(": ")
+                    for st in steps[:3]
+                    if isinstance(st, dict)
+                ],
+            })
+        cta = carousel_plan.get("cta") or {}
+        built.append({
+            "layout": "cta",
+            "eyebrow": str(cta.get("kicker") or "SAVE & FOLLOW"),
+            "title": str(cta.get("headline") or "Save this for later."),
+            "body": str(cta.get("subtext") or "Follow for simple daily AI, tech, and career prep."),
+        })
+        return built
+    if isinstance(carousel_plan.get("pages"), list) and carousel_plan["pages"]:
+        return [
+            {
+                "layout": "points",
+                "eyebrow": f"0{i+1}",
+                "title": p.get("heading", topic),
+                "points": [p.get("body", "")],
+            }
+            for i, p in enumerate(carousel_plan["pages"][:5])
+            if isinstance(p, dict)
+        ]
+    return []
+
+
 def render_pro_carousel_pdf(
     topic: str,
     summary: str = "",
     article_text: str = "",
     carousel_plan: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
-    """Render a multi-slide 1080x1350 PDF carousel with varied layouts per slide."""
-    spec = _build_visual_spec(topic, summary, article_text)
-    theme_key = str(spec.get("theme") or _pick_fallback_theme(topic))
+    """Render a multi-slide 1080x1350 PDF carousel reusing one Chromium browser."""
+    import html as _html
+    esc = lambda v: _html.escape(str(v or ""))
+
+    slides = _slides_from_carousel_plan(carousel_plan, topic)
+    svg_html = ""
+    if slides:
+        theme_key = _pick_fallback_theme(topic)
+    else:
+        spec = _build_visual_spec(topic, summary, article_text)
+        theme_key = str(spec.get("theme") or _pick_fallback_theme(topic))
+        svg_html = _sanitize_svg(str(spec.get("svg") or ""))
+        slides = spec.get("slides") or []
     th = THEMES.get(theme_key, THEMES["editorial_paper"])
-    svg_html = _sanitize_svg(str(spec.get("svg") or ""))
-    slides = spec.get("slides") or []
-    if len(slides) < 3 and carousel_plan and isinstance(carousel_plan.get("pages"), list):
-        slides = [{"layout": "points", "eyebrow": f"0{i+1}", "title": p.get("heading", topic), "points": [p.get("body", "")]} for i, p in enumerate(carousel_plan["pages"][:5])]
 
     slug = re.sub(r"[^a-zA-Z0-9]+", "_", topic.lower()).strip("_")[:32] or "carousel"
     digest = hashlib.md5(topic.encode("utf-8")).hexdigest()[:8]
@@ -469,6 +547,7 @@ def render_pro_carousel_pdf(
     out_dir.mkdir(parents=True, exist_ok=True)
     creator = getattr(config, "CREATOR_NAME", "Vishnu")
 
+    render_batch: List[tuple] = []
     png_paths: List[Path] = []
     total = len(slides)
     for idx, sl in enumerate(slides):
@@ -481,37 +560,37 @@ def render_pro_carousel_pdf(
             body_html = f"""
             <div class="grid grid-cols-1 gap-6">
               <div class="bg-rose-50 border-2 border-rose-300 border-l-8 border-l-rose-600 rounded-2xl p-8 space-y-2">
-                <div class="font-mono text-lg font-extrabold text-rose-700">{sl.get('left_title', 'OLD WAY')}</div>
-                <p class="text-3xl font-semibold text-slate-800 leading-snug">{sl.get('left_body', '')}</p>
+                <div class="font-mono text-lg font-extrabold text-rose-700">{esc(sl.get('left_title', 'OLD WAY'))}</div>
+                <p class="text-3xl font-semibold text-slate-800 leading-snug">{esc(sl.get('left_body', ''))}</p>
               </div>
               <div class="bg-emerald-50 border-2 border-emerald-400 border-l-8 border-l-emerald-600 rounded-2xl p-8 space-y-2">
-                <div class="font-mono text-lg font-extrabold text-emerald-700">{sl.get('right_title', 'NEW WAY')}</div>
-                <p class="text-3xl font-semibold text-slate-900 leading-snug">{sl.get('right_body', '')}</p>
+                <div class="font-mono text-lg font-extrabold text-emerald-700">{esc(sl.get('right_title', 'NEW WAY'))}</div>
+                <p class="text-3xl font-semibold text-slate-900 leading-snug">{esc(sl.get('right_body', ''))}</p>
               </div>
             </div>"""
         elif layout == "points":
             pts = sl.get("points") or [sl.get("body", "")]
             items = "".join(
-                f'<div style="border-color:{th["card_border"]}; border-left-color:{th["accent_a"]};" class="bg-white border-2 border-l-8 rounded-2xl p-6 shadow-sm text-3xl font-semibold text-slate-800">{pt}</div>'
+                f'<div style="border-color:{th["card_border"]}; border-left-color:{th["accent_a"]};" class="bg-white border-2 border-l-8 rounded-2xl p-6 shadow-sm text-3xl font-semibold text-slate-800">{esc(pt)}</div>'
                 for pt in pts[:3]
             )
             body_html = f'<div class="space-y-5">{items}</div>'
         elif layout == "cta":
             body_html = f"""
             <div style="border-color:{th['accent_a']};" class="bg-white border-2 rounded-3xl p-10 shadow-lg space-y-6">
-              <p class="text-4xl font-bold text-slate-900 leading-snug">{sl.get('body', '')}</p>
+              <p class="text-4xl font-bold text-slate-900 leading-snug">{esc(sl.get('body', ''))}</p>
               <div class="pt-6 border-t-2 border-slate-100 flex items-center justify-between">
                 <div>
-                  <div class="text-2xl font-extrabold text-slate-900">{creator}</div>
-                  <div class="font-mono text-base text-slate-500">AI Engineering & Systems</div>
+                  <div class="text-2xl font-extrabold text-slate-900">{esc(creator)}</div>
+                  <div class="font-mono text-base text-slate-500">AI, Tech & Career Prep</div>
                 </div>
                 <span style="background:{th['accent_a']};" class="px-6 py-3 rounded-xl text-white font-mono text-lg font-extrabold">SAVE & FOLLOW</span>
               </div>
             </div>"""
         else:
-            body_html = f'<div style="border-color:{th["card_border"]};" class="bg-white border-2 rounded-3xl p-10 shadow-md"><p class="text-4xl font-semibold text-slate-700 leading-relaxed">{sl.get("body", "")}</p></div>'
+            body_html = f'<div style="border-color:{th["card_border"]};" class="bg-white border-2 rounded-3xl p-10 shadow-md"><p class="text-4xl font-semibold text-slate-700 leading-relaxed">{esc(sl.get("body", ""))}</p></div>'
 
-        html = f"""<!DOCTYPE html>
+        html_doc = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><script src="https://cdn.tailwindcss.com"></script>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700;800&family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@700&display=swap');
@@ -521,20 +600,22 @@ def render_pro_carousel_pdf(
 </style></head>
 <body class="bg-grid flex flex-col justify-between p-14">
   <div class="flex items-center justify-between border-b-2 border-slate-200 pb-5 font-mono text-lg font-bold" style="color:{th['accent_a']};">
-    <span>{sl.get('eyebrow', f'SLIDE {idx+1}')}</span>
+    <span>{esc(sl.get('eyebrow', f'SLIDE {idx+1}'))}</span>
     <span class="text-slate-400">{idx+1} / {total}</span>
   </div>
   <div class="space-y-8 my-auto">
-    <h1 class="font-display text-6xl font-extrabold text-slate-900 leading-tight">{sl.get('title', topic)}</h1>
+    <h1 class="font-display text-6xl font-extrabold text-slate-900 leading-tight">{esc(sl.get('title', topic))}</h1>
     {body_html}
   </div>
   <div class="flex items-center justify-between border-t-2 border-slate-200 pt-5 font-mono text-base font-bold text-slate-500">
-    <span>{creator} · AI Engineering</span>
+    <span>{esc(creator)} · AI, Tech & Career Prep</span>
     <span>{'SWIPE →' if idx + 1 < total else 'DONE'}</span>
   </div>
 </body></html>"""
-        _render_html_to_png(html, slide_png)
+        render_batch.append((html_doc, slide_png))
         png_paths.append(slide_png)
+
+    _render_htmls_to_pngs(render_batch)
 
     pdf_path = out_dir / f"{slug}_carousel.pdf"
     imgs = [Image.open(p).convert("RGB") for p in png_paths]
