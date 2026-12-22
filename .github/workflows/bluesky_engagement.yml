@@ -77,7 +77,7 @@ jobs:
           BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
           NEW_BIO: ${{ inputs.update_bio }}
         run: |
-          python -c "import os; from src.bluesky_client import BlueskyClient; c = BlueskyClient(); print(c.update_profile_description(os.environ['NEW_BIO']))"
+          python -c "import os; from src.bluesky_client import BlueskyClient; c = BlueskyClient(handle=os.environ['BLUESKY_HANDLE'], app_password=os.environ['BLUESKY_APP_PASSWORD']); print(c.update_profile_description(os.environ['NEW_BIO']))"
 
       - name: Collect Public Bluesky Analytics
         if: always()
