@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:Jensen Huang pulls out of ElevenLabs Summit amid Nvidia controversy",
     "aryna sabalenka",
     "bsky:Demystifying GPU Tensor Cores and Mixed-Precision Asynchrony",
     "bsky:PCBRouteAgent: How Close Are LLM Agents to Becoming PCB Routing Engineers?",
@@ -499,7 +498,8 @@
     "bsky:Grand Theft Auto VI",
     "bsky:Lance Henriksen dies at 86",
     "bsky:Frankie Valli dies at 92",
-    "bsky:Ruin a movie with \"fart\""
+    "bsky:Ruin a movie with \"fart\"",
+    "bsky:Best films of 2026 lists"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1344,7 +1344,8 @@
         "post:080a2f7d1f499f467aaa605a7fc033b07e1308a487c6932c8d656f3a635046da",
         "post:142195f4ab7481981ff0ec4e871c33b9a3bb42b8a5bf706be9c120703dab87e6",
         "post:bc576c528211eebca2f4cc2543a4fa25ac15c73f5dd641abd4bd21dc49050b97",
-        "post:f83e9e1de7582741e3c81d329f104adc59c23ad024c30ff04f491dac32de3e87"
+        "post:f83e9e1de7582741e3c81d329f104adc59c23ad024c30ff04f491dac32de3e87",
+        "post:6e8c0b9c6ca81dbbb3b47e393418dec58dbe07c457e70d3eabf7a12061d49184"
       ],
       "pending": [
         {
