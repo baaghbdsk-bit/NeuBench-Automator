@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-21T23:02:12.962694+00:00",
+    "last_updated": "2026-12-22T00:02:11.855770+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6749,
-    "original_posts_attempted": 2078,
+    "total_cycles_executed": 6755,
+    "original_posts_attempted": 2080,
     "original_posts_succeeded": 337,
-    "replies_attempted": 1473,
+    "replies_attempted": 1474,
     "replies_succeeded": 101,
-    "reposts_attempted": 275,
+    "reposts_attempted": 276,
     "reposts_succeeded": 28,
-    "actions_skipped": 5122,
+    "actions_skipped": 5127,
     "failed_operations": 215,
-    "ai_generation_requests": 1818,
+    "ai_generation_requests": 1819,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-19T01:01:56.148206+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 4.28
-    },
-    {
-      "timestamp": "2026-12-19T01:01:56.157711+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 4.29
-    },
-    {
-      "timestamp": "2026-12-19T02:02:13.960156+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-19T02:02:13.975512+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-19T02:02:13.981196+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky 17:30 IST slot",
-      "content_preview": "",
-      "reason": "Holding final Bluesky slot (1/2) for ~17:30 IST.",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-19T02:03:04.911806+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/AIatMeta/status/2134035004175028414",
-      "content_preview": "Runs locally on a single consumer GPU\" is just venture capital speak for \"we couldn't monetize the API yet.",
-      "reason": "",
-      "duration_s": 50.42
-    },
     {
       "timestamp": "2026-12-19T03:02:35.841858+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 4.33
+    },
+    {
+      "timestamp": "2026-12-22T00:02:04.031754+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-22T00:02:04.056593+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-22T00:02:07.197984+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Frankie Valli dies at 92",
+      "content_preview": "End of an absolute era. Those Four Seasons tracks were the soundtrack to so many road trips growing up. What's your undi",
+      "reason": "",
+      "duration_s": 3.13
+    },
+    {
+      "timestamp": "2026-12-22T00:02:11.835855+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-22T00:02:11.845892+00:00",
+      "action_type": "quote_tweet",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unquoted trending tweet found",
+      "duration_s": 3.96
+    },
+    {
+      "timestamp": "2026-12-22T00:02:11.855716+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "All candidate and fallback topics are sensitive or already posted",
+      "duration_s": 3.97
     }
   ]
 }
