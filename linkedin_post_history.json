@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-21T12:04:39.068864+00:00",
+  "last_success_at": "2026-12-22T19:36:21.841091+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1696,6 +1696,17 @@
       "posted_at": "2026-12-21T12:04:39.068864+00:00",
       "post_urn": "urn:li:share:7540749068566822913",
       "visual_format": "text_only"
+    },
+    {
+      "topic_key": "title:7d1911c3aab12c23ff9ec08b94e2725e",
+      "title": "What is an Applied AI Engineer? (The most in-demand role for devs right now)",
+      "url": "",
+      "content_hash": "e71a61a8a231e994bf507295220fce14",
+      "opener": "Most engineering teams fail at AI adoption because they waste quarters trying to train custom models instead of wiring e",
+      "status": "success",
+      "posted_at": "2026-12-22T19:36:21.841091+00:00",
+      "post_urn": "urn:li:share:7541225132690911232",
+      "visual_format": "text_only"
     }
   ],
   "posted_titles": [
@@ -1852,6 +1863,7 @@
     "li:Unbounded Context Windows vs. Strict State Pruning in Distributed LLM Serving",
     "li:Distributed Deadlock Detection Algorithms",
     "li:Unbounded Context Windows vs. Compacting Vector Stores: The Distributed Memory Trade-Off",
-    "li:Stateful Context Caching vs. Dynamic KV Eviction in Multi-Agent Workflows"
+    "li:Stateful Context Caching vs. Dynamic KV Eviction in Multi-Agent Workflows",
+    "li:What is an Applied AI Engineer? (The most in-demand role for devs right now)"
   ]
 }
