@@ -17,6 +17,11 @@ on:
         required: false
         default: ''
         type: string
+      update_avatar:
+        description: 'Optional repo-relative avatar image path to upload (leave empty to skip)'
+        required: false
+        default: ''
+        type: string
 
 concurrency:
   group: bluesky-engagement
@@ -78,6 +83,15 @@ jobs:
           NEW_BIO: ${{ inputs.update_bio }}
         run: |
           python -c "import os; from src.bluesky_client import BlueskyClient; c = BlueskyClient(handle=os.environ['BLUESKY_HANDLE'], app_password=os.environ['BLUESKY_APP_PASSWORD']); print(c.update_profile_description(os.environ['NEW_BIO']))"
+
+      - name: Update Bluesky Avatar (optional one-time)
+        if: ${{ inputs.update_avatar != '' }}
+        env:
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          NEW_AVATAR: ${{ inputs.update_avatar }}
+        run: |
+          python -c "import os; from src.bluesky_client import BlueskyClient; c = BlueskyClient(handle=os.environ['BLUESKY_HANDLE'], app_password=os.environ['BLUESKY_APP_PASSWORD']); print(c.update_profile_avatar(os.environ['NEW_AVATAR']))"
 
       - name: Collect Public Bluesky Analytics
         if: always()

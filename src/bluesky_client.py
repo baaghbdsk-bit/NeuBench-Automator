@@ -227,9 +227,17 @@ class BlueskyClient:
     def get_trending_topics(
         self,
         limit: int = 25,
-        preferred_categories: Tuple[str, ...] = ("science-tech", "entertainment"),
+        preferred_categories: Tuple[str, ...] = (
+            "science-tech",
+            "entertainment",
+            "science-tech",
+            "gaming",
+            "culture",
+            "news",
+            "sports",
+        ),
     ) -> List[Dict[str, Any]]:
-        """Fetches live Bluesky Trending Tab topics and interleaves preferred categories 50/50."""
+        """Fetches live Bluesky Trending Tab topics: tech-first, mixed with gaming, entertainment, culture, news, and sports."""
         url = "https://public.api.bsky.app/xrpc/app.bsky.unspecced.getTrends"
         try:
             res = requests.get(url, params={"limit": limit}, timeout=10)
@@ -239,8 +247,8 @@ class BlueskyClient:
         except Exception:
             return []
 
-        pref_keys = [c.lower() for c in preferred_categories]
-        buckets: Dict[str, List[Dict[str, Any]]] = {c: [] for c in pref_keys}
+        unique_keys = list(dict.fromkeys(c.lower() for c in preferred_categories))
+        buckets: Dict[str, List[Dict[str, Any]]] = {c: [] for c in unique_keys}
         others: List[Dict[str, Any]] = []
         for item in raw_trends:
             title = str(item.get("displayName") or item.get("topic") or "").strip()
@@ -253,24 +261,31 @@ class BlueskyClient:
                 "category": category,
                 "postCount": int(item.get("postCount") or 0),
                 "topic": str(item.get("topic") or "").strip(),
-                "_cat_rank": pref_keys.index(category) if category in pref_keys else len(pref_keys),
+                "_cat_rank": unique_keys.index(category) if category in unique_keys else len(unique_keys),
             }
             if category in buckets:
                 buckets[category].append(entry)
             else:
                 others.append(entry)
 
-        for cat in pref_keys:
+        for cat in unique_keys:
             buckets[cat].sort(key=lambda t: -t["postCount"])
         others.sort(key=lambda t: -t["postCount"])
 
-        # Interleave preferred categories (50/50 science-tech & entertainment)
+        # Interleave using preferred_categories weights (tech appears 2x for a tech-first human persona)
         interleaved: List[Dict[str, Any]] = []
-        max_len = max((len(v) for v in buckets.values()), default=0)
-        for i in range(max_len):
-            for cat in pref_keys:
-                if i < len(buckets[cat]):
-                    interleaved.append(buckets[cat][i])
+        cursors = {c: 0 for c in unique_keys}
+        while True:
+            added_any = False
+            for cat in preferred_categories:
+                key = cat.lower()
+                idx = cursors[key]
+                if idx < len(buckets[key]):
+                    interleaved.append(buckets[key][idx])
+                    cursors[key] = idx + 1
+                    added_any = True
+            if not added_any:
+                break
         interleaved.extend(others)
         return interleaved
 
@@ -320,6 +335,62 @@ class BlueskyClient:
             if res.status_code == 200:
                 return True, "updated profile description"
             return False, f"HTTP {res.status_code}: {res.text[:200]}"
+        except Exception as exc:
+            return False, str(exc)
+
+    def update_profile_avatar(self, image_path: str) -> Tuple[bool, str]:
+        """Upload and set Bluesky profile avatar via official ATProto API (preserving bio & banner)."""
+        if not self.session:
+            ok, msg = self.login()
+            if not ok:
+                return False, msg
+        did = self.session["did"]
+        headers = {"Authorization": f"Bearer {self.session['accessJwt']}"}
+        from pathlib import Path
+        img_file = Path(image_path)
+        if not img_file.exists():
+            return False, f"avatar file missing: {image_path}"
+        mime = "image/png" if img_file.suffix.lower() == ".png" else "image/jpeg"
+        try:
+            up = requests.post(
+                "https://bsky.social/xrpc/com.atproto.repo.uploadBlob",
+                headers={**headers, "Content-Type": mime},
+                data=img_file.read_bytes(),
+                timeout=30,
+            )
+            if up.status_code != 200:
+                return False, f"uploadBlob HTTP {up.status_code}: {up.text[:200]}"
+            blob = up.json().get("blob")
+            if not blob:
+                return False, "uploadBlob returned no blob"
+
+            existing: Dict[str, Any] = {}
+            r = requests.get(
+                "https://bsky.social/xrpc/com.atproto.repo.getRecord",
+                params={"repo": did, "collection": "app.bsky.actor.profile", "rkey": "self"},
+                headers=headers,
+                timeout=15,
+            )
+            if r.status_code == 200:
+                existing = r.json().get("value") or {}
+            record = dict(existing)
+            record["$type"] = "app.bsky.actor.profile"
+            record["avatar"] = blob
+
+            res = requests.post(
+                "https://bsky.social/xrpc/com.atproto.repo.putRecord",
+                json={
+                    "repo": did,
+                    "collection": "app.bsky.actor.profile",
+                    "rkey": "self",
+                    "record": record,
+                },
+                headers=headers,
+                timeout=15,
+            )
+            if res.status_code == 200:
+                return True, "updated profile avatar"
+            return False, f"putRecord HTTP {res.status_code}: {res.text[:200]}"
         except Exception as exc:
             return False, str(exc)
 
