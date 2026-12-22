@@ -552,51 +552,50 @@ Write for the pillar above. Do not make the post about a brand.
 Recent posts opened with these lines. Do not reuse their opening structure:
 {avoided}
 
-You are a technical editor for a live AI benchmark site. Write for engineers, founders, and technical operators. The carousel should be specific, useful, and worth saving. It should not sound like an AI assistant or a growth hacker.
+You are a relatable Tech & Career creator on LinkedIn for final-year college students, freshers (0-2 yrs), and working developers (2-9 yrs max). Write in easy-to-medium plain English so anyone can read it on their phone in 20 seconds, learn something genuinely useful, and want to save & follow. Never sound like dense staff-level theory, a lecture, or an AI assistant.
 
 Pillar guidance:
-- NEWS: explain what happened, why it matters, and what to do next.
-- EXPLAINER: define the mechanism in plain language.
-- DIFFERENCE: compare two terms or approaches and when to choose each.
-- DID_YOU_KNOW: lead with one surprising but accurate technical fact.
-- WHAT_IF: explore one realistic scenario and its engineering consequence.
-- SURVIVAL: give practical career or workflow advice.
-- BENCHMARK: explain how to measure or compare systems fairly.
+- NEWS: explain a trending tech/AI shift or role in plain English and why it matters for careers.
+- EXPLAINER: break down everyday tech or a trending role (like Forward Deployed Engineer) with simple real-world steps.
+- DIFFERENCE: compare two relatable options (A vs B) and ask readers which side they pick.
+- DID_YOU_KNOW: explain how everyday tech works behind the scenes (like uploading a photo to Instagram or AI apps).
+- WHAT_IF: explore a relatable scenario (like AI writing better boilerplate code) with an honest take and ask readers theirs.
+- SURVIVAL: practical interview prep, resume fixes, career skills, and real verified free resources.
+- BENCHMARK: simple, honest comparison of tools, study plans, or resources (zero research jargon).
 
 Return ONLY valid JSON in this exact shape:
 {{
   "pillar": "{pillar}",
-  "cover": {{"kicker": "SECURITY BRIEF", "headline": "...", "subhead": "..."}},
+  "cover": {{"kicker": "CAREER & TECH GUIDE", "headline": "...", "subhead": "..."}},
   "slides": [
-    {{"kicker": "01 / WHAT HAPPENED", "title": "...", "body": "...", "takeaway": "..."}},
-    {{"kicker": "02 / WHY IT MATTERS", "title": "...", "body": "...", "takeaway": "..."}},
+    {{"kicker": "01 / THE BASICS", "title": "...", "body": "...", "takeaway": "..."}},
+    {{"kicker": "02 / HOW IT WORKS", "title": "...", "body": "...", "takeaway": "..."}},
     {{"kicker": "03 / WHAT TO DO", "title": "...", "body": "...", "takeaway": "..."}}
   ],
-  "framework": {{"kicker": "THE CHECKLIST", "title": "...", "steps": [{{"label": "...", "detail": "..."}}, {{"label": "...", "detail": "..."}}, {{"label": "...", "detail": "..."}}]}},
-  "cta": {{"kicker": "ONE MORE THING", "headline": "...", "subtext": "...", "website": ""}},
+  "framework": {{"kicker": "QUICK CHECKLIST", "title": "...", "steps": [{{"label": "...", "detail": "..."}}, {{"label": "...", "detail": "..."}}, {{"label": "...", "detail": "..."}}]}},
+  "cta": {{"kicker": "SAVE & FOLLOW", "headline": "...", "subtext": "Follow for simple daily tech, roles & interview prep.", "website": ""}},
   "post_text": "...",
   "first_comment": "...",
   "alt_text": "...",
-  "hashtags": ["#MachineLearning", "#ArtificialIntelligence", "#Engineering"]
+  "hashtags": ["#TechCareers", "#SoftwareEngineering", "#AI"]
 }}
 
 Rules:
-- Use only facts present in the topic or context. Never invent a number, date, name, quote, funding amount, or study result. If a metric is not provided, describe the risk or the action qualitatively instead.
-- Use the named company, product, model, or incident from the topic. Do not swap a provided name for a generic label like "a major exchange" or "a leading model".
-- Vary the opening line across posts! Rotate between: (a) a contrarian claim ("Most teams overcomplicate X when..."), (b) a concrete trade-off ("A beats B on latency, until..."), (c) a production failure pattern, (d) a myth-buster, or (e) a direct first-person observation. Never reuse the exact same opening structure as the recent posts above.
+- Use only facts present in the topic or context. Never invent a number, salary guarantee, date, quote, or fake study result.
+- Keep difficulty strictly EASY-TO-MEDIUM (zero p99 tail latency, consensus, GPU memory bandwidth, or dense distributed-systems jargon).
+- Opening line of post_text MUST be short and punchy (under 80 characters!) so it grabs attention before LinkedIn's mobile "See more" cutoff.
+- Never open with "Most teams", "Most systems", "I spent", "I wasted", "Here is", "Let us dive in", "In today's", "Game changer", "Unlock", or "The future of".
 - Never use em dashes or en dashes. Use a period, comma, or colon.
-- Do not open with "I spent", "I wasted", "Here is", "Let us dive in", "In today's", "Game changer", "Unlock", or "The future of".
-- Each slide makes one point. Cover headline <= 70 chars, subhead <= 120 chars.
+- Each slide makes one clear point in plain English. Cover headline <= 70 chars, subhead <= 120 chars.
 - Slide title <= 60 chars, body <= 240 chars, takeaway <= 120 chars.
-- Framework: 3 or 4 steps. Label <= 30 chars, detail <= 90 chars.
-- Cover subhead states the consequence for the reader, not a generic industry observation.
-- CTA headline <= 60 chars and gives one concrete action tied to this topic that the reader can do today. Do not use a generic "test your systems" or "benchmark your workflows" pitch unless the topic is about benchmarks. Keep the website field empty.
-- post_text: 600 to 1000 chars. Plain text only. No markdown, no bold, no tables, no URLs, no emoji bullets. Short lines. End with ONE opinion-forcing question where readers pick a side or share what they recommend (e.g. "Which side are you picking?", "Option A or Option B in your stack?", "What do you recommend instead?"). Never ask generic "Thoughts?" or abstract homework questions. Do not mention a first comment.
-- first_comment: <= 350 chars. Add ONE new engineering detail or decision rule absent from the post. No question, no URLs, no invented stats.
+- Framework: 3 or 4 practical steps. Label <= 30 chars, detail <= 90 chars.
+- CTA headline <= 60 chars and gives one easy action tied to this topic. Keep the website field empty.
+- post_text: 600 to 1000 chars. Plain text only. Short 1-2 sentence lines. Deliver the actual value directly (NEVER write "Comment GUIDE for DM"). End with ONE easy, interactive question where readers pick A vs B or share their take (never generic "Thoughts?"). Add one natural line like "Follow for more plain-English tech and career prep."
+- first_comment: <= 350 chars. Add ONE extra practical tip or verified free resource (roadmap.sh, NeetCode, System Design Primer, Striver's A2Z, freeCodeCamp, MIT Missing Semester, SQLBolt, Exercism, Hugging Face Learn). No question, no invented URLs.
 - alt_text: <= 180 chars, describe what the carousel shows.
-- hashtags: 3 to 5 specific tags. Mix one broad tag with two or three topic-specific tags. Avoid generic tags like #Tech or #Business. Do not repeat the same three tags on every post.
+- hashtags: 3 specific tags mixing one broad tag with two topic-specific tags.
 """
-        system = "You are a precise LinkedIn technical editor. You write plain, specific English and you never invent facts."
+        system = "You are a friendly, relatable LinkedIn tech & career creator helping students and 0-9 yr devs. Write plain, simple English, short hooks under 80 chars, and never invent facts."
         raw = self._generate_json(prompt, system)
         plan = self._normalize_carousel_plan(raw, title, pillar)
         if (
@@ -703,68 +702,63 @@ Rules:
         Matches the visual format (animated flow GIF vs notebook carousel vs hero image).
         """
         audience_notes = {
-            "school_kid": "Explain with crystal-clear, relatable everyday analogies so even a curious teenager grasps the intuition.",
-            "college_student": "Focus on core algorithms, memory/compute mental models, and software engineering foundations.",
-            "working_pro": "Focus on production software trade-offs, architecture choices, and real-world system design.",
-            "staff_engineer": "Focus on distributed systems scaling, tail latency (p99), failure domains, and operational invariants.",
-            "ai_curious": "Focus on frontier LLM mechanics, inference optimization, memory bandwidth, and GPU compute efficiency."
+            "school_kid": "Explain with crystal-clear everyday analogies and zero intimidating jargon.",
+            "college_student": "Write for final-year college students and freshers (0-2 yrs): practical, easy to read, interview-helpful, zero jargon.",
+            "early_career": "Write for early-career developers (2-5 yrs): relatable day-to-day tech, smart career moves, and clear examples.",
+            "mid_career": "Write for working professionals (5-9 yrs max): practical trade-offs, trending roles, and useful AI habits. No staff-level jargon.",
+            "working_pro": "Write in easy-to-medium plain English for students and 0-9 yr working developers.",
+            "ai_curious": "Explain modern AI tools and roles simply so anyone in tech can use them today."
         }
         aud_note = audience_notes.get(target_audience, audience_notes["working_pro"])
 
         comp_context = f"\nComparing: '{concept_a}' vs '{concept_b}'" if (concept_a and concept_b) else ""
 
-        # Visual references are banned: a weak post cannot be rescued by an
-        # attachment, and the copy should stand on its own in the feed.
         visual_ref_instruction = 'Do not mention any attached image, visual, diagram, carousel, or guide. The text must stand alone.'
 
         hook_styles = [
-            "Open with a sharp contrarian engineering or career claim (e.g. 'Most teams...', 'Stop treating...') with a clear consequence and mechanism.",
-            "Open with a head-to-head trade-off ('A beats B on X, until Y breaks...') so the reader immediately sees both sides.",
-            "Open with a production or hiring myth-buster that challenges the industry default and explains why.",
-            "Open with a crisp first-person lesson or decision you changed your mind about ('I switched from...', 'I stopped...') without inventing fake day/week stories.",
-            "Open with a direct, high-stakes scenario readers recognize immediately and explain the hidden cost.",
+            "Open with a crisp, relatable truth UNDER 80 characters that makes students or devs stop scrolling.",
+            "Open with a simple curiosity question UNDER 80 characters about everyday tech or careers.",
+            "Open with a friendly myth-buster UNDER 80 characters that challenges common beginner advice.",
+            "Open with a short A vs B choice UNDER 80 characters people immediately want to pick a side on.",
         ]
         chosen_hook = random.choice(hook_styles)
 
-        career_guidance = ""
-        if format_type == "career_and_learning":
-            career_guidance = (
-                "\nCAREER & LEARNING MODE: Help software/AI engineers practically with job search, resume/portfolio bullets, interview prep, or top free learning resources.\n"
-                "- If recommending a video/talk/course, name REAL, well-known engineering resources by exact title and creator (e.g. Andrej Karpathy's 'Intro to Large Language Models', Anthropic's 'Building Effective Agents' guide, Stanford CS224N, Designing Data-Intensive Applications) so readers can search them directly — NEVER invent a YouTube URL or fake link.\n"
-                "- Ask readers which approach, job board, resume fix, or learning resource they recommend so people share their own picks in the comments.\n"
-            )
+        career_guidance = (
+            "\nEASY-MEDIUM CAREER & TECH MODE: Write so a final-year student can read it in 20 seconds on their phone and actually gain 1 useful takeaway.\n"
+            "- If recommending a free resource, ONLY use real verified staples (roadmap.sh, NeetCode, Striver's A2Z DSA Sheet, System Design Primer, ByteByteGo, MIT Missing Semester, SQLBolt, Exercism, freeCodeCamp, Microsoft generative-ai-for-beginners, Hugging Face Learn, DeepLearning.AI, Anthropic Cookbook). NEVER invent fake URLs or stats.\n"
+            "- Never use 'Comment GUIDE for DM' bait. Give the full value directly in the post.\n"
+        )
 
-        prompt = f"""You are a sharp AI engineer writing on LinkedIn for other engineers. You are not a brand and not a lecturer.
+        prompt = f"""You are a friendly, relatable Tech & Career creator writing on LinkedIn for final-year college students, freshers, and 0-9 yr developers.
 
 Topic: "{topic}"
 Summary / Context: "{summary}"{comp_context}
 Audience Tier: {target_audience} ({aud_note}){career_guidance}
 
-STRUCTURE REQUIREMENTS (1,200 to 1,900 characters total):
-1. THE HOOK — {chosen_hook} The reader must be able to take a side or disagree with you.
-   BANNED openers: "What is X", "Understanding the real-world mechanics of X", "Your X ... yet/but", "Every time", "Imagine", "In today's", "Game changer", "Unlock", "I spent X days/weeks", "I wasted three days".
-   BANNED: invented numbers. Use NO number unless the exact value and unit appear in the Summary / Context above. If no number is supplied, describe the trade-off qualitatively. Never use "up to", ranges, or hedged statistics.
-2. PLAIN-ENGLISH INTUITION:
-   Explain WHAT this mechanism or career rule is and WHY it matters in simple language. Zero gatekeeping, zero buzzwords without definition.
-3. UNDER-THE-HOOD EXECUTION OR PRACTICAL PLAYBOOK:
-   Walk through what actually happens, step by step, and where people get stuck in production or job/interview prep.
-4. THE REAL TRADE-OFFS (BOTH SIDES):
-   Present the real trade-offs clearly so engineers have a reason to pick a side. Take a clear stance; do not hedge with "it depends".
+STRUCTURE REQUIREMENTS (900 to 1,500 characters total):
+1. THE HOOK — {chosen_hook}
+   BANNED openers: "Most teams", "Most systems", "What is X", "Understanding the real-world mechanics", "Every time", "Imagine", "In today's", "Game changer", "Unlock", "I spent X days".
+   BANNED: invented numbers or salary guarantees. Only use numbers already in the Topic / Summary above.
+2. PLAIN-ENGLISH EXPLANATION:
+   Explain what this is and why it matters in simple, friendly language. Zero heavy jargon.
+3. PRACTICAL STEPS OR REAL TAKEAWAYS:
+   Give 3 to 4 crisp, easy-to-follow bullet points (- ) readers can actually save and use.
+4. CLEAR TAKEAWAY + SOFT FOLLOW:
+   One short line summarizing the lesson + one subtle line like "Follow for simple daily tech, roles, and interview prep."
 5. NO VISUAL REFERENCES:
    {visual_ref_instruction}
-6. OPINION-FORCING DISCUSSION QUESTION:
-   End with exactly one short, low-friction question (< 100 chars) that pushes readers to pick a side or share their recommendation (e.g. "Which side are you picking?", "A or B in your stack?", "Which resource or approach do you recommend?"). Never "thoughts?", "what do you think?", "agree?", or "comment below".
+6. INTERACTIVE QUESTION:
+   End with ONE easy, short question (< 100 chars) inviting A vs B or a real opinion (never "thoughts?", "agree?", or "comment below").
 7. FORMATTING RULES:
-   - Short paragraphs (1 to 3 sentences) separated by double newlines.
-   - Simple bullet points (- ) where appropriate.
+   - Short 1-2 sentence paragraphs separated by double newlines.
    - NO markdown bolding with asterisks.
-   - NO emoji overload. Clean, editorial, professional.
+   - NO emoji overload.
    - End with at most 3 relevant hashtags.
 """
         system_instruction = (
-            "You are an AI systems engineer posting on LinkedIn. Write like a builder with a stake in being right: "
-            "first person, specific mechanisms, real trade-offs, an arguable position, and zero invented facts. "
-            "Output ONLY the complete article text."
+            "You are a relatable Tech & Career educator on LinkedIn helping final-year students and 0-9 yr devs. "
+            "Write easy-to-medium plain English with a punchy under-80-char hook, zero staff-level jargon, "
+            "zero invented facts, and one easy interactive question. Output ONLY the complete post text."
         )
         try:
             text = self._generate_with_fallback(prompt, system_instruction, temperature=0.7).strip('"').strip()
@@ -773,34 +767,20 @@ STRUCTURE REQUIREMENTS (1,200 to 1,900 characters total):
         except Exception as e:
             print(f"[AIGenerator] Full article generation notice: {e}")
 
-        # Safe fallback: first person, no invented numbers, no absolute claims,
-        # substantive length for text_only, one answerable question.
-        clean_topic = str(topic or "Distributed Systems Architecture").strip().rstrip("?")
+        clean_topic = str(topic or "Tech Career Growth").strip().rstrip("?")
         context = str(summary or "").strip() or (
-            "The mechanism matters more than the label: where work is routed, "
-            "what state is kept, and which failure mode appears first under load."
+            "Clear fundamentals, one solid project you can explain well, and consistent practice beat memorizing buzzwords every time."
         )
-        if format_type == "career_and_learning":
-            return (
-                f"Most engineers rewrite their resume or binge random tutorials instead of fixing what hiring managers and real builds actually test on {clean_topic}.\n\n"
-                f"The trap is spending weeks optimizing the wrong signal. {context}\n\n"
-                "Three practical moves consistently separate candidates who get callbacks from those stuck in automated rejections:\n"
-                "- Lead with concrete production trade-offs: explain what broke, what constraint you hit, and why you chose one architecture over another.\n"
-                "- Study high-signal engineering talks instead of surface summaries: Andrej Karpathy's LLM deep dives and Anthropic's 'Building Effective Agents' give real mental models.\n"
-                "- Go beyond generic Easy Apply queues by reaching out to small engineering teams shipping in public.\n\n"
-                "Between shipping one real public project and tailoring resumes for fifty roles, which one do you recommend first?\n\n"
-                "#SoftwareEngineering #TechCareers #AIEngineering"
-            )
         return (
-            f"Most teams treat {clean_topic} as a solved default until latency, memory, and failure domains diverge fast under real traffic.\n\n"
-            f"Teams pick the easy option early and pay the operational cost later. {context}\n\n"
-            "When you trace the execution lifecycle end to end, three boundaries decide whether the system holds up:\n"
-            "- Admission and backpressure: queues grow silently when upstream producers outpace downstream drains.\n"
-            "- State ownership and invalidation: stale caches and split-brain state create subtle correctness bugs before throughput even saturates.\n"
-            "- Recovery under partial failure: retries without jitter or idempotency turn a small blip into cascading latency.\n\n"
-            "The cost is paid at the boundary, not in the happy path. Measure tail behaviour and memory pressure there before tuning anything else.\n\n"
-            "Would you prioritize backpressure or state invalidation first in your stack?\n\n"
-            "#SystemDesign #SoftwareEngineering #Architecture"
+            f"{clean_topic} sounds complicated online. It is simpler than you think.\n\n"
+            f"{context}\n\n"
+            "Three practical steps to focus on right now:\n"
+            "- Learn the basics you actually use in real projects (APIs, SQL, Git, and debugging).\n"
+            "- Practice with verified free resources like roadmap.sh, NeetCode, or the System Design Primer.\n"
+            "- Build one small project you can clearly explain in 30 seconds during an interview.\n\n"
+            "Follow for simple daily tech, trending roles, and interview prep.\n\n"
+            "Which skill are you focusing on this month?\n\n"
+            "#TechCareers #SoftwareEngineering #InterviewPrep"
         )
 
     def generate_editorial_architecture_spec(

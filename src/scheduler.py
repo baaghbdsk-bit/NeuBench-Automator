@@ -2194,31 +2194,51 @@ class AutomaterEngine:
                     candidate_attempts.append(("trend", available_live_trends[0]))
 
                 if not (custom_topic and custom_topic.strip()):
-                    # Always generate an autonomous dynamic topic via Gemini
+                    # First pull from our curated 32-topic high-save/high-follow queue
+                    # (28 researched ideas + 4 ChatGPT winners, zero duplicates).
                     try:
-                        console.print(f"[bold cyan]🧠 AI Content Creator ideating topic for [{target_demographic.upper()}] ({chosen_format.upper()})...[/bold cyan]")
-                        dynamic_topic = self.ai.ideate_autonomous_tech_topic(
-                            target_audience=target_demographic,
-                            content_format=chosen_format,
-                            recent_topics=recent_posted_topics,
-                            live_news_signals=available_live_trends
+                        from src.linkedin_topic_bank import pick_next_curated_topic
+                        curated = pick_next_curated_topic(
+                            recent_titles=list(used_li) + list(recent_posted_topics),
+                            preferred_format=chosen_format,
                         )
-                        mode_tag = (
+                    except Exception:
+                        curated = None
+
+                    if curated:
+                        console.print(f"[bold cyan]📚 Curated LinkedIn Queue [{curated['format'].upper()}]:[/bold cyan] {curated['title']}")
+                        cur_mode = (
                             "comparison"
-                            if (chosen_format == "versus_comparison" or " vs " in dynamic_topic.get("title", "").lower())
+                            if (curated.get("format") == "versus_comparison" or " vs " in curated["title"].lower())
                             else "career_and_learning"
                         )
-                        if is_near_duplicate_topic(str(dynamic_topic.get("title", "")), recent_posted_topics):
-                            console.print("[yellow]↩️ AI ideated a topic too close to a recent post. Skipping it.[/yellow]")
-                        else:
-                            candidate_attempts.append((mode_tag, dynamic_topic))
-                    except Exception as ideate_err:
-                        console.print(f"[yellow]Dynamic ideation notice: {ideate_err}[/yellow]")
+                        candidate_attempts.append((cur_mode, curated))
+                    else:
+                        # Once all 32 curated topics are posted, fall back to Gemini Easy-Medium ideation
+                        try:
+                            console.print(f"[bold cyan]🧠 AI Content Creator ideating topic for [{target_demographic.upper()}] ({chosen_format.upper()})...[/bold cyan]")
+                            dynamic_topic = self.ai.ideate_autonomous_tech_topic(
+                                target_audience=target_demographic,
+                                content_format=chosen_format,
+                                recent_topics=recent_posted_topics,
+                                live_news_signals=available_live_trends
+                            )
+                            mode_tag = (
+                                "comparison"
+                                if (chosen_format == "versus_comparison" or " vs " in dynamic_topic.get("title", "").lower())
+                                else "career_and_learning"
+                            )
+                            if is_near_duplicate_topic(str(dynamic_topic.get("title", "")), recent_posted_topics):
+                                console.print("[yellow]↩️ AI ideated a topic too close to a recent post. Skipping it.[/yellow]")
+                            else:
+                                candidate_attempts.append((mode_tag, dynamic_topic))
+                        except Exception as ideate_err:
+                            console.print(f"[yellow]Dynamic ideation notice: {ideate_err}[/yellow]")
 
-                    # If needed, add remaining live trends as fallback
-                    for trend in available_live_trends[:2]:
-                        if ("trend", trend) not in candidate_attempts:
-                            candidate_attempts.append(("trend", trend))
+                        # If needed, add remaining live trends as fallback
+                        for trend in available_live_trends[:2]:
+                            if ("trend", trend) not in candidate_attempts:
+                                candidate_attempts.append(("trend", trend))
 
                 media_path = None
                 media_title = ""
@@ -2357,9 +2377,9 @@ class AutomaterEngine:
                 for entry in post_state.get("posts", [])[-6:]
                 if isinstance(entry, dict) and entry.get("visual_format")
             ][::-1]
-            # Empirical LinkedIn bias: text_only essays outperform GIFs/carousels on small accounts;
-            # reserve occasional notebook_carousel for 1-in-4 posts and avoid animated_flow_gif.
-            prefer_text_only = "text_only" if (total_li % 4 != 0) else None
+            # PDF Carousels drive the highest dwell time & Save rate on LinkedIn (6.4-7.0% vs 2.0-2.5% text_only).
+            # Default to notebook_carousel; falls back to text_only cleanly if rendering fails.
+            prefer_text_only = "notebook_carousel"
             visual_fmt, format_reason = portfolio.decide_portfolio_format(
                 topic_title,
                 summary=topic_summary,
