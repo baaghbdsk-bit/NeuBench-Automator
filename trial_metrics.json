@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-22T10:01:52.488870+00:00",
+    "last_updated": "2026-12-22T10:12:31.658873+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6825,
+    "total_cycles_executed": 6829,
     "original_posts_attempted": 2101,
     "original_posts_succeeded": 337,
     "replies_attempted": 1492,
     "replies_succeeded": 102,
     "reposts_attempted": 279,
     "reposts_succeeded": 28,
-    "actions_skipped": 5192,
+    "actions_skipped": 5194,
     "failed_operations": 215,
     "ai_generation_requests": 1821,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-19T12:01:58.334245+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky varied daily target",
-      "content_preview": "",
-      "reason": "Bluesky varied daily target reached (2/2).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-19T12:02:02.759720+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-19T12:02:02.766819+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 3.79
-    },
-    {
-      "timestamp": "2026-12-19T12:02:02.774345+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 3.8
-    },
     {
       "timestamp": "2026-12-19T12:03:31.469463+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4978,46 @@
       "content_preview": "",
       "reason": "All candidate and fallback topics are sensitive or already posted",
       "duration_s": 3.69
+    },
+    {
+      "timestamp": "2026-12-22T10:12:28.549116+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@angus.bsky.social",
+      "content_preview": "So basically our old emails and essays are going to be glowing like neon signs by next decade.\n\nAnyone actually changing",
+      "reason": "",
+      "duration_s": 7.59
+    },
+    {
+      "timestamp": "2026-12-22T10:12:29.723047+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "peter-butler.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 8.76
+    },
+    {
+      "timestamp": "2026-12-22T10:12:30.879808+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@spookycutewitch.bsky.social",
+      "content_preview": "Honestly fair, nothing screams \"I don't trust you\" quite like running a human's casual text through a glorified Magic 8-",
+      "reason": "",
+      "duration_s": 9.92
+    },
+    {
+      "timestamp": "2026-12-22T10:12:31.658844+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "posttim.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 10.7
     }
   ]
 }
