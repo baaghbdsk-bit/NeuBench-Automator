@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-22T19:52:45.622695+00:00",
+    "last_updated": "2026-12-22T19:56:11.259818+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6891,
+    "total_cycles_executed": 6892,
     "original_posts_attempted": 2118,
     "original_posts_succeeded": 337,
     "replies_attempted": 1507,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 28,
     "actions_skipped": 5248,
     "failed_operations": 215,
-    "ai_generation_requests": 1826,
+    "ai_generation_requests": 1827,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-19T20:01:50.627115+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky varied daily target",
-      "content_preview": "",
-      "reason": "Bluesky varied daily target reached (2/2).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-19T20:01:55.008464+00:00",
       "action_type": "reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "LinkedIn cooldown active: last posted 16.4m ago (minimum interval: 150m)",
       "duration_s": 0.02
+    },
+    {
+      "timestamp": "2026-12-22T19:56:11.259794+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "Most teams waste hours debugging AI output because they treat code generation tools as senior engineers instead of junio",
+      "reason": "",
+      "duration_s": 44.94
     }
   ]
 }
