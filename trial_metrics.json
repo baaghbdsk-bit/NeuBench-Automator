@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-22T20:28:04.472501+00:00",
+    "last_updated": "2026-12-22T20:32:27.767329+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6901,
+    "total_cycles_executed": 6905,
     "original_posts_attempted": 2120,
     "original_posts_succeeded": 337,
     "replies_attempted": 1508,
     "replies_succeeded": 105,
     "reposts_attempted": 282,
     "reposts_succeeded": 28,
-    "actions_skipped": 5254,
+    "actions_skipped": 5255,
     "failed_operations": 215,
     "ai_generation_requests": 1827,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-19T21:01:55.292658+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-19T21:01:55.315491+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-19T21:01:55.324169+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky varied daily target",
-      "content_preview": "",
-      "reason": "Bluesky varied daily target reached (2/2).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-19T21:02:00.168070+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
     {
       "timestamp": "2026-12-19T21:02:00.176536+00:00",
       "action_type": "reply",
@@ -5018,6 +4978,46 @@
       "content_preview": "Already stressing about how many of these I still need to catch up on before January. What's the one movie everyone is p",
       "reason": "",
       "duration_s": 10.34
+    },
+    {
+      "timestamp": "2026-12-22T20:32:17.326038+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": true,
+      "target": "@decypress.bsky.social",
+      "content_preview": "Exactly, it’s just playing whack-a-mole with a thesaurus. What's the over/under on how fast the AI models just adapt and",
+      "reason": "",
+      "duration_s": 3.84
+    },
+    {
+      "timestamp": "2026-12-22T20:32:20.854408+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": true,
+      "target": "kirtfox.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 7.37
+    },
+    {
+      "timestamp": "2026-12-22T20:32:22.087199+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": true,
+      "target": "@wingedregent.bsky.social",
+      "content_preview": "Classic internet cycle of dropping a wild absolute statement, getting called out, and quietly stealth-editing it away. W",
+      "reason": "",
+      "duration_s": 8.61
+    },
+    {
+      "timestamp": "2026-12-22T20:32:27.767311+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": true,
+      "target": "@doublehelix.bsky.social",
+      "content_preview": "If I have to read \"delve,\" \"testament,\" or \"navigate\" one more time in an email, I'm going back to carrier pigeons. What",
+      "reason": "",
+      "duration_s": 14.29
     }
   ]
 }
