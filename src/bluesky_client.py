@@ -227,9 +227,9 @@ class BlueskyClient:
     def get_trending_topics(
         self,
         limit: int = 25,
-        preferred_categories: Tuple[str, ...] = ("entertainment", "science-tech"),
+        preferred_categories: Tuple[str, ...] = ("science-tech", "entertainment"),
     ) -> List[Dict[str, Any]]:
-        """Fetches live Bluesky Trending Tab topics via public XRPC and prioritizes preferred categories."""
+        """Fetches live Bluesky Trending Tab topics and interleaves preferred categories 50/50."""
         url = "https://public.api.bsky.app/xrpc/app.bsky.unspecced.getTrends"
         try:
             res = requests.get(url, params={"limit": limit}, timeout=10)
@@ -239,24 +239,89 @@ class BlueskyClient:
         except Exception:
             return []
 
-        pref_order = {cat.lower(): idx for idx, cat in enumerate(preferred_categories)}
-        normalized: List[Dict[str, Any]] = []
+        pref_keys = [c.lower() for c in preferred_categories]
+        buckets: Dict[str, List[Dict[str, Any]]] = {c: [] for c in pref_keys}
+        others: List[Dict[str, Any]] = []
         for item in raw_trends:
             title = str(item.get("displayName") or item.get("topic") or "").strip()
             if not title:
                 continue
             category = str(item.get("category") or "other").strip().lower()
-            normalized.append({
+            entry = {
                 "title": title,
                 "summary": str(item.get("description") or "").strip(),
                 "category": category,
                 "postCount": int(item.get("postCount") or 0),
                 "topic": str(item.get("topic") or "").strip(),
-                "_cat_rank": pref_order.get(category, len(pref_order)),
-            })
+                "_cat_rank": pref_keys.index(category) if category in pref_keys else len(pref_keys),
+            }
+            if category in buckets:
+                buckets[category].append(entry)
+            else:
+                others.append(entry)
 
-        normalized.sort(key=lambda t: (t["_cat_rank"], -t["postCount"]))
-        return normalized
+        for cat in pref_keys:
+            buckets[cat].sort(key=lambda t: -t["postCount"])
+        others.sort(key=lambda t: -t["postCount"])
+
+        # Interleave preferred categories (50/50 science-tech & entertainment)
+        interleaved: List[Dict[str, Any]] = []
+        max_len = max((len(v) for v in buckets.values()), default=0)
+        for i in range(max_len):
+            for cat in pref_keys:
+                if i < len(buckets[cat]):
+                    interleaved.append(buckets[cat][i])
+        interleaved.extend(others)
+        return interleaved
+
+    def update_profile_description(
+        self,
+        description: str,
+        display_name: Optional[str] = None,
+    ) -> Tuple[bool, str]:
+        """Update Bluesky profile bio via official ATProto API, preserving avatar & banner."""
+        if not self.session:
+            ok, msg = self.login()
+            if not ok:
+                return False, msg
+        did = self.session["did"]
+        headers = {"Authorization": f"Bearer {self.session['accessJwt']}"}
+        existing: Dict[str, Any] = {}
+        try:
+            r = requests.get(
+                "https://bsky.social/xrpc/com.atproto.repo.getRecord",
+                params={"repo": did, "collection": "app.bsky.actor.profile", "rkey": "self"},
+                headers=headers,
+                timeout=15,
+            )
+            if r.status_code == 200:
+                existing = r.json().get("value") or {}
+        except Exception:
+            pass
+
+        record = dict(existing)
+        record["$type"] = "app.bsky.actor.profile"
+        record["description"] = description.strip()[:256]
+        if display_name is not None:
+            record["displayName"] = display_name.strip()[:64]
+
+        try:
+            res = requests.post(
+                "https://bsky.social/xrpc/com.atproto.repo.putRecord",
+                json={
+                    "repo": did,
+                    "collection": "app.bsky.actor.profile",
+                    "rkey": "self",
+                    "record": record,
+                },
+                headers=headers,
+                timeout=15,
+            )
+            if res.status_code == 200:
+                return True, "updated profile description"
+            return False, f"HTTP {res.status_code}: {res.text[:200]}"
+        except Exception as exc:
+            return False, str(exc)
 
     def search_viral_posts(self, query: str = "AI LLM benchmark", limit: int = 5) -> List[Dict[str, Any]]:
         """Searches top relevant posts on Bluesky via XRPC API."""

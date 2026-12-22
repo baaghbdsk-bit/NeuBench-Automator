@@ -12,6 +12,11 @@ on:
         required: false
         default: 'false'
         type: string
+      update_bio:
+        description: 'Optional new Bluesky bio (leave empty to skip)'
+        required: false
+        default: ''
+        type: string
 
 concurrency:
   group: bluesky-engagement
@@ -65,12 +70,26 @@ jobs:
             python main.py bluesky-replies
           fi
 
+      - name: Update Bluesky Bio (optional one-time)
+        if: ${{ inputs.update_bio != '' }}
+        env:
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          NEW_BIO: ${{ inputs.update_bio }}
+        run: |
+          python -c "import os; from src.bluesky_client import BlueskyClient; c = BlueskyClient(); print(c.update_profile_description(os.environ['NEW_BIO']))"
+
+      - name: Collect Public Bluesky Analytics
+        if: always()
+        continue-on-error: true
+        run: python -m src.bluesky_analytics
+
       - name: Persist Reply State
         if: always()
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          for state_file in post_history.json trial_metrics.json; do
+          for state_file in post_history.json trial_metrics.json data/bluesky_outcomes.json; do
             if [ -f "$state_file" ]; then
               git add "$state_file"
             fi
