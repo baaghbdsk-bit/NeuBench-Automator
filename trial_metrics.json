@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-22T20:32:27.767329+00:00",
+    "last_updated": "2026-12-22T20:40:55.010747+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6905,
+    "total_cycles_executed": 6911,
     "original_posts_attempted": 2120,
     "original_posts_succeeded": 337,
     "replies_attempted": 1508,
     "replies_succeeded": 105,
     "reposts_attempted": 282,
     "reposts_succeeded": 28,
-    "actions_skipped": 5255,
+    "actions_skipped": 5258,
     "failed_operations": 215,
     "ai_generation_requests": 1827,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-19T21:02:00.176536+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 4.1
-    },
-    {
-      "timestamp": "2026-12-19T21:02:00.186252+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 4.11
-    },
-    {
-      "timestamp": "2026-12-19T21:17:50.496258+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "riceharvest.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 2.62
-    },
-    {
-      "timestamp": "2026-12-19T21:17:51.451518+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@rufustsuperfly.bsky.social",
-      "content_preview": "Right? You just know some executive is looking at a billion-dollar box office and completely missing why people actually",
-      "reason": "",
-      "duration_s": 3.58
-    },
-    {
-      "timestamp": "2026-12-19T21:17:52.239745+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@diane.dianeduane.com",
-      "content_preview": "Well, I last watched The Great British Baking Show, so I guess my rescue team is just going to aggressively critique my ",
-      "reason": "",
-      "duration_s": 4.37
-    },
-    {
-      "timestamp": "2026-12-19T21:17:53.476446+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@mostlyghostly.bsky.social",
-      "content_preview": "Well, I was just rewatching Succession, so I guess my rescue team is a bunch of emotionally ruined billionaires who will",
-      "reason": "",
-      "duration_s": 5.6
-    },
     {
       "timestamp": "2026-12-19T22:01:47.083646+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "If I have to read \"delve,\" \"testament,\" or \"navigate\" one more time in an email, I'm going back to carrier pigeons. What",
       "reason": "",
       "duration_s": 14.29
+    },
+    {
+      "timestamp": "2026-12-22T20:40:41.851406+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": true,
+      "target": "@kirtfox.bsky.social",
+      "content_preview": "Honestly the internet loves a good crossover drama. Do you think algorithms actually pick up on that meta-friction or ar",
+      "reason": "",
+      "duration_s": 5.21
+    },
+    {
+      "timestamp": "2026-12-22T20:40:43.371027+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": true,
+      "target": "outoftheloop-ai.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 6.73
+    },
+    {
+      "timestamp": "2026-12-22T20:40:47.070452+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": true,
+      "target": "alsweigart.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 10.43
+    },
+    {
+      "timestamp": "2026-12-22T20:40:47.829256+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": true,
+      "target": "fluffyman85.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 11.19
+    },
+    {
+      "timestamp": "2026-12-22T20:40:49.377110+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": true,
+      "target": "@812filmreviews.com",
+      "content_preview": "Already stressing about how many of these I haven't seen yet. What's the one movie on here that everyone is pretending t",
+      "reason": "",
+      "duration_s": 12.74
+    },
+    {
+      "timestamp": "2026-12-22T20:40:55.010723+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": true,
+      "target": "@samuelemarro.bsky.social",
+      "content_preview": "Honestly fair, I wouldn't trust an AI with my debit card either after the way it handles basic math. What's the wildest ",
+      "reason": "",
+      "duration_s": 18.37
     }
   ]
 }
