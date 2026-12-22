@@ -2118,27 +2118,26 @@ class AutomaterEngine:
 
                 total_li = len(post_state.get("posts", [])) + len([e for e in self.tracker.metrics.get("recent_events", []) if "linkedin" in e.get("action_type", "")])
 
-                # Dynamic Audience & Format Matrix (Zero Hardcoded Topics)
+                # 7-day Easy-Medium, Practical & Interactive LinkedIn Rotation
+                # Built for final-year college students, freshers, and 0-9 yr working pros.
+                # Complicated staff-level / research-heavy posts are removed completely.
                 DEMOGRAPHIC_SPECTRUM = [
-                    "working_pro",      # Working software engineers and professionals
-                    "staff_engineer",   # Senior and staff systems architects
-                    "ai_curious",       # AI builders and practitioners
+                    "college_student",  # Final-year students & freshers (0-2 yrs)
+                    "early_career",     # Developers & engineers (2-5 yrs)
+                    "mid_career",       # Working professionals (5-9 yrs max)
                 ]
                 CONTENT_FORMATS = [
-                    "trend_news",              # Live research, model releases, and industry debates
-                    "versus_comparison",       # Real-world engineering trade-offs (A vs B)
-                    "career_and_learning",     # Practical engineer career, job/resume tips, best learning videos (30%)
-                    "systems_breakdown",       # Production failure modes and architecture lessons
-                    "trend_news",
-                    "versus_comparison",
-                    "career_and_learning",
-                    "systems_breakdown",
-                    "trend_news",
-                    "career_and_learning",
+                    "trending_role",       # Day 1: Trending role explained (FDE, Applied AI, Platform Eng, etc.)
+                    "interview_prep",      # Day 2: Interview prep + verified free resources
+                    "versus_comparison",   # Day 3: Interactive A vs B career/dev dilemma
+                    "career_mistake",      # Day 4: Relatable mistake + 1-line fix
+                    "simple_tech_tip",     # Day 5: Easy plain-English tech/AI tip
+                    "role_roadmap",        # Day 6: How to break into a trending role (30-day roadmap)
+                    "community_question",  # Day 7: Relatable interactive poll/question
                 ]
 
                 target_demographic = DEMOGRAPHIC_SPECTRUM[total_li % len(DEMOGRAPHIC_SPECTRUM)]
-                chosen_format = CONTENT_FORMATS[(total_li // len(DEMOGRAPHIC_SPECTRUM)) % len(CONTENT_FORMATS)]
+                chosen_format = CONTENT_FORMATS[total_li % len(CONTENT_FORMATS)]
                 console.print(f"[bold]🎯 Target Demographic:[/bold] {target_demographic.upper()} | [bold]Format:[/bold] {chosen_format.upper()}")
 
                 # 1. Ingest live signals (HackerNews, arXiv, TechCrunch, engineering briefs)
@@ -2205,13 +2204,9 @@ class AutomaterEngine:
                             live_news_signals=available_live_trends
                         )
                         mode_tag = (
-                            "career_and_learning"
-                            if chosen_format == "career_and_learning"
-                            else (
-                                "comparison"
-                                if (chosen_format == "versus_comparison" or " vs " in dynamic_topic.get("title", "").lower())
-                                else "concept"
-                            )
+                            "comparison"
+                            if (chosen_format == "versus_comparison" or " vs " in dynamic_topic.get("title", "").lower())
+                            else "career_and_learning"
                         )
                         if is_near_duplicate_topic(str(dynamic_topic.get("title", "")), recent_posted_topics):
                             console.print("[yellow]↩️ AI ideated a topic too close to a recent post. Skipping it.[/yellow]")

@@ -1,6 +1,7 @@
 import json
 import re
 import random
+import time
 from typing import List, Optional, Dict, Any, Tuple
 from google import genai
 from google.genai import types
@@ -171,24 +172,30 @@ class AIGenerator:
         self.client = genai.Client(api_key=config.GEMINI_API_KEY)
 
     def _generate_with_fallback(self, prompt: str, system_instruction: str, temperature: float = 0.85) -> str:
-        """Tries models sequentially in case of 503 high demand spikes."""
+        """Tries models sequentially with transient 503/504/429 retry backoff."""
         last_error = None
         for model in FALLBACK_MODELS:
-            try:
-                response = self.client.models.generate_content(
-                    model=model,
-                    contents=prompt,
-                    config=types.GenerateContentConfig(
-                        system_instruction=system_instruction,
-                        temperature=temperature,
-                        http_options={"timeout": 20000},
+            for attempt in range(2):
+                try:
+                    response = self.client.models.generate_content(
+                        model=model,
+                        contents=prompt,
+                        config=types.GenerateContentConfig(
+                            system_instruction=system_instruction,
+                            temperature=temperature,
+                            http_options={"timeout": 45000},
+                        )
                     )
-                )
-                if response and response.text:
-                    return response.text.strip()
-            except Exception as e:
-                last_error = e
-                continue
+                    if response and response.text:
+                        return response.text.strip()
+                except Exception as e:
+                    last_error = e
+                    msg = str(e)
+                    is_transient = any(tok in msg for tok in ("503", "504", "429", "UNAVAILABLE", "DEADLINE_EXCEEDED"))
+                    if is_transient and attempt == 0:
+                        time.sleep(2.5)
+                        continue
+                    break
         raise RuntimeError(f"All Gemini models failed: {last_error}")
 
     def _generate_with_voice_repair(
@@ -1665,22 +1672,25 @@ Return ONLY valid JSON matching this schema:
         demographics—from school kids to working professionals, staff architects, and AI terminology seekers.
         """
         demographics = {
-            "school_kid": "School Kids and Curious Beginners (10-16 yrs) - Pure real-world analogies, zero intimidating jargon, focus on the magical intuition behind everyday tech and AI.",
-            "college_student": "College Students and Aspiring Coders - Core CS fundamentals, data structures, algorithms, developer tools, interview clarity.",
-            "working_pro": "Working Software Professionals and Devs - Production backend architectures, database indexing, caching, microservices, cloud trade-offs, reliability.",
-            "staff_engineer": "Senior and Staff Systems Architects - Deep distributed systems, GPU memory bandwidth, consensus, low-level mechanics, high-scale reliability.",
-            "ai_curious": "AI-Curious Enthusiasts and Practitioners - Modern AI terminology, LLMs, tokens, embeddings, quantization, context windows, RAG, agentic workflows."
+            "college_student": "Final-Year College Students & Freshers (0-2 yrs) - Clear plain-English explanations, career clarity, projects, and practical interview readiness. Zero intimidating jargon.",
+            "early_career": "Early-Career Developers (2-5 yrs) - Relatable day-to-day dev struggles, practical AI/coding habits, smart career moves, and interview prep.",
+            "mid_career": "Mid-Level Working Professionals (5-9 yrs max) - Practical tech decisions, role growth, staying relevant with AI, and clear trade-offs. Never staff-level/principal research jargon.",
+            "working_pro": "Working Software Professionals (0-9 yrs) - Relatable, practical tech, career tips, and clear explanations anyone in tech can read in 20 seconds.",
+            "ai_curious": "Students & Developers Learning AI - Simple, practical AI tools, workflows, and concepts in plain English."
         }
         formats = {
-            "versus_comparison": "Versus / Comparison (A vs B) - Contrast two competing tools, frameworks, architectures, or paradigms with clear trade-offs.",
-            "terminology_demystified": "Terminology Demystified - Demystify an intimidating tech or AI term with crystal-clear intuition and diagrams.",
-            "systems_breakdown": "Systems and How It Works - Deconstruct how a real-world system or algorithm works under the hood.",
-            "trend_news": "Live Tech and Research Breakdown - Translate a recent tech development, research paper, or benchmark into practical engineering insight.",
-            "career_and_learning": "Engineer Career, Job Search, Resume & Learning Guide - Practical, opinionated help for software/AI engineers: where to find real engineering roles, how to fix resume project bullets, portfolio/interview prep, or the single best free video/talk to learn a topic (like agentic AI or systems design)."
+            "trending_role": "Trending Tech Role Explained - Break down one in-demand modern role in plain English (e.g., Forward Deployed Engineer (FDE), Applied AI Engineer, Platform Engineer, Solutions Architect, AI Product Engineer, DevRel, MLOps, Data Engineer): what they actually do, why companies hire them, and the 4 core skills to learn.",
+            "interview_prep": "Interview Prep & Best Free Resource - Practical interview prep guide for students and 0-9 yr pros (e.g., 30-sec project pitch, SQL/API/debugging basics interviewers actually ask, resume bullet glow-up, behavioral answers) plus real verified free places to practice (roadmap.sh, NeetCode, System Design Primer, freeCodeCamp, official docs).",
+            "versus_comparison": "Interactive A vs B Dilemma - Relatable, easy-to-debate choice for students and 0-9 yr devs (e.g., DSA grind vs building real projects, switch at 2 yrs vs stay for 4, ship fast vs clean code first, certifications vs portfolio). End with a clear A or B comment prompt.",
+            "career_mistake": "Relatable Mistake + 1-Line Fix - One common coding, AI, or career trap (e.g., tutorial hell, blindly copying AI output, over-engineering college projects, skipping error logs, weak Git habits) paired with a simple practical fix.",
+            "simple_tech_tip": "Simple Practical Tech / AI Tip - One genuinely useful tool, workflow, or concept explained in plain English (easy-medium level) that a student or dev can actually apply today.",
+            "role_roadmap": "How to Break Into a Trending Role - A simple 30-day beginner roadmap or 2 standout portfolio project ideas for an in-demand role (such as Forward Deployed Engineer, Applied AI Engineer, or Platform Engineer).",
+            "community_question": "Interactive Community Question - A relatable, thought-provoking poll-style question about tech careers, learning, AI tools, or interviews that both students and 4-9 yr devs want to answer in the comments.",
+            "career_and_learning": "Easy-Medium Career, Interview & Learning Guide - Practical, save-worthy help for students and 0-9 yr software/AI engineers with real free resources and an easy question at the end."
         }
 
-        aud_key = target_audience if target_audience in demographics else random.choice(list(demographics.keys()))
-        fmt_key = content_format if content_format in formats else random.choice(list(formats.keys()))
+        aud_key = target_audience if target_audience in demographics else "working_pro"
+        fmt_key = content_format if content_format in formats else "career_and_learning"
 
         selected_aud_desc = demographics[aud_key]
         selected_fmt_desc = formats[fmt_key]
@@ -1688,28 +1698,16 @@ Return ONLY valid JSON matching this schema:
         recent_sample = [str(t).strip() for t in (recent_topics or [])[-30:] if str(t).strip()]
         recent_block = "\n".join(f"- {t}" for t in recent_sample) if recent_sample else "None recorded yet."
 
-        news_block = ""
-        if live_news_signals:
-            top_signals = []
-            for s in live_news_signals[:6]:
-                stitle = str(s.get("title", "")).strip()
-                ssummary = str(s.get("summary") or s.get("context") or "")[:150].strip()
-                if stitle:
-                    top_signals.append(f"• {stitle}: {ssummary}")
-            if top_signals:
-                news_block = "LIVE TECH NEWS AND RESEARCH SIGNALS FROM TODAY:\n" + "\n".join(top_signals)
+        extra_fmt_rules = (
+            "\n5. Keep difficulty strictly EASY-TO-MEDIUM (never staff-level, principal-level, GPU memory bandwidth, consensus proofs, or dense research-paper jargon). "
+            "A final-year college student should read it on their phone in 20 seconds and immediately feel they learned something useful."
+            "\n6. Every post MUST provide 1 clear practical takeaway (worth saving/following) AND be framed interactively (easy A vs B choice, quick opinion, or simple question to invite comments)."
+            "\n7. Only cite real, well-known free resources (e.g. roadmap.sh, NeetCode, System Design Primer, freeCodeCamp, official docs) — NEVER invent fake URLs or stats."
+        )
 
-        extra_fmt_rules = ""
-        if fmt_key == "career_and_learning":
-            extra_fmt_rules = (
-                "\n5. Since format is 'career_and_learning', pick a specific, high-help topic for software/AI engineers — such as: "
-                "best places to apply for AI/backend roles beyond Easy Apply, how to rewrite an AI/agent project bullet on a resume, "
-                "portfolio projects that actually get interviews vs generic RAG wrappers, or the best free video/talk to learn agentic AI or system design. "
-                "Frame it so engineers can debate or recommend their own favorite resource/strategy in the comments."
-            )
-
-        prompt = f"""You are a world-class Tech and AI Content Creator and Educator.
-Your mission is to make computing and artificial intelligence fascinating, actionable, and crystal clear.
+        prompt = f"""You are a relatable, practical Tech & Career Content Creator on LinkedIn for NeuBench.
+Your audience is ~500 followers made up of final-year college students, recent grads (0-2 yrs), and working developers (2-9 yrs max).
+They follow pages that are EASY to read, ACTUALLY USEFUL, and worth commenting on — NOT dense staff-level theory.
 
 TARGET AUDIENCE FOR THIS PIECE:
 [{aud_key.upper()}] - {selected_aud_desc}
@@ -1717,47 +1715,44 @@ TARGET AUDIENCE FOR THIS PIECE:
 DESIRED CONTENT FORMAT:
 [{fmt_key.upper()}] - {selected_fmt_desc}
 
-{news_block}
-
 RECENT TOPICS ALREADY COVERED (CRITICAL: DO NOT REPEAT OR CLOSELY DUPLICATE ANY OF THESE):
 {recent_block}
 
 INSTRUCTIONS:
-1. Choose a timely, opinionated, debate-worthy Tech, AI, or Engineer-Career topic that working engineers actually argue about or need help with on LinkedIn (production failures, inference cost, agent reliability, RAG vs long-context, eval traps, resume/job-search strategy, or best learning videos).
-2. AVOID generic CS-101 / textbook titles (never pick 'CPU vs GPU', 'Stack vs Heap', 'How DNS Works', or 'What is X' definitions).
-3. If live news signals are provided above and format is not 'career_and_learning', strongly prefer reacting to a real current development or engineering controversy from today's signals.
-4. If format is 'versus_comparison', pick real production trade-offs (e.g. 'RAG vs Long-Context Windows', 'Fine-Tuning vs Prompt + Evals', 'Sync Tool Calls vs Async Agent Queues').
-5. Do NOT repeat any core concept from RECENT TOPICS ALREADY COVERED (even with slightly reworded titles).{extra_fmt_rules}
+1. Choose ONE fresh, practical, relatable Tech, AI, Interview Prep, or Trending-Role topic tailored to students and 0-9 yr developers.
+2. NEVER pick staff-level, principal-level, heavy distributed systems internals, or dense research-paper topics.
+3. For 'versus_comparison', pick relatable career/dev trade-offs (A vs B) that both students and 5-yr devs immediately have an opinion on.
+4. Do NOT repeat any core role, concept, or question from RECENT TOPICS ALREADY COVERED (even with reworded titles).{extra_fmt_rules}
 
 Return valid JSON matching this schema:
 {{
-  "title": "Engaging, professional topic title",
+  "title": "Clear, relatable, curiosity-sparking title (plain English, zero heavy jargon)",
   "target_audience": "{aud_key}",
   "content_format": "{fmt_key}",
-  "category": "e.g. SYSTEMS ARCHITECTURE | AI and ML | DATA STRUCTURES | CLOUD and DEVOPS | NETWORKING",
-  "concept_a": "Name of primary concept / tool",
-  "concept_b": "Name of secondary concept / tool (if comparison, else empty)",
-  "summary": "2-3 punchy sentences explaining the core concept, intuition, and why it matters.",
-  "golden_rule": "One memorable, actionable rule of thumb or takeaway.",
-  "real_world_analogy": "A relatable real-world analogy suitable for this audience.",
-  "school_analogy": "How you would explain this simply to a 14-year-old.",
-  "pro_nuance": "The technical caveat or architectural trade-off that only experienced engineers know.",
+  "category": "e.g. TRENDING ROLES | INTERVIEW PREP | CAREER TIPS | AI TOOLS | DEV HABITS",
+  "concept_a": "Primary concept / role / option A",
+  "concept_b": "Secondary option B (if A vs B comparison, else empty)",
+  "summary": "2-3 short, plain-English sentences explaining what it is, why it matters right now, and how it helps the reader.",
+  "golden_rule": "One simple, memorable, actionable takeaway.",
+  "real_world_analogy": "A simple everyday analogy suitable for college students and working devs.",
+  "school_analogy": "How you would explain this in one easy sentence to a beginner.",
+  "pro_nuance": "One practical tip most people miss (still easy to understand, zero intimidating jargon).",
   "key_takeaways": [
-    "First crucial insight",
-    "Second crucial insight",
-    "Third crucial insight"
+    "First practical takeaway",
+    "Second practical takeaway",
+    "Third practical takeaway"
   ],
   "flow_steps": [
-    {{"label": "Step 1 name", "desc": "What happens in step 1", "icon": "tokens"}},
-    {{"label": "Step 2 name", "desc": "What happens in step 2", "icon": "embedding"}},
-    {{"label": "Step 3 name", "desc": "What happens in step 3", "icon": "attention"}},
-    {{"label": "Step 4 name", "desc": "What happens in step 4", "icon": "predict"}}
+    {{"label": "Step 1 name", "desc": "Simple action in step 1", "icon": "tokens"}},
+    {{"label": "Step 2 name", "desc": "Simple action in step 2", "icon": "embedding"}},
+    {{"label": "Step 3 name", "desc": "Simple action in step 3", "icon": "attention"}},
+    {{"label": "Step 4 name", "desc": "Simple action in step 4", "icon": "predict"}}
   ]
 }}
 """
         system_instruction = (
-            "You are an elite, world-class Tech and AI Educator and Content Creator. "
-            "You invent novel, highly educational, technically sound concepts without repeating recent history. "
+            "You are a friendly, practical Tech & Career educator on LinkedIn helping final-year students and 0-9 yr developers "
+            "understand trending roles, prep for interviews, and build real skills without intimidating jargon. "
             "Return valid JSON only matching the schema exactly."
         )
 
