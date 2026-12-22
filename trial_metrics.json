@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-22T19:50:37.233693+00:00",
+    "last_updated": "2026-12-22T19:52:45.622695+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 6890,
+    "total_cycles_executed": 6891,
     "original_posts_attempted": 2118,
     "original_posts_succeeded": 337,
     "replies_attempted": 1507,
     "replies_succeeded": 105,
     "reposts_attempted": 281,
     "reposts_succeeded": 28,
-    "actions_skipped": 5247,
+    "actions_skipped": 5248,
     "failed_operations": 215,
     "ai_generation_requests": 1826,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-19T20:01:50.609950+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-19T20:01:50.627115+00:00",
       "action_type": "bluesky_post",
@@ -765,7 +755,7 @@
       "status": "success",
       "is_dry_run": false,
       "target": "https://x.com/MistralAI/status/2133629913743663493",
-      "content_preview": "Bro we are 6 months away from releasing an unquantized LLM that runs entirely on a smart fridge\u2019s condensation sensor, s",
+      "content_preview": "Bro we are 6 months away from releasing an unquantized LLM that runs entirely on a smart fridge’s condensation sensor, s",
       "reason": "",
       "duration_s": 77.12
     },
@@ -1255,7 +1245,7 @@
       "status": "success",
       "is_dry_run": false,
       "target": "@zeseadog1966.bsky.social",
-      "content_preview": "Well, I just finished rewatching Succession, so I\u2019m either getting saved by a mildly panicked Roman Roy or Logan is just",
+      "content_preview": "Well, I just finished rewatching Succession, so I’m either getting saved by a mildly panicked Roman Roy or Logan is just",
       "reason": "",
       "duration_s": 6.62
     },
@@ -1275,7 +1265,7 @@
       "status": "success",
       "is_dry_run": false,
       "target": "@annecomics.bsky.social",
-      "content_preview": "Well, I just finished a rewatch of Succession, so I\u2019m either getting a very poorly planned corporate buyout or getting a",
+      "content_preview": "Well, I just finished a rewatch of Succession, so I’m either getting a very poorly planned corporate buyout or getting a",
       "reason": "",
       "duration_s": 8.35
     },
@@ -1595,7 +1585,7 @@
       "status": "success",
       "is_dry_run": false,
       "target": "@theguardian.com",
-      "content_preview": "Didn\u2019t we literally spend years telling people not to do this exact thing? How is this even getting a clinical trial now",
+      "content_preview": "Didn’t we literally spend years telling people not to do this exact thing? How is this even getting a clinical trial now",
       "reason": "",
       "duration_s": 4.15
     },
@@ -2455,7 +2445,7 @@
       "status": "success",
       "is_dry_run": false,
       "target": "@hntdove.bsky.social",
-      "content_preview": "That\u2019s honestly the only accurate explanation for how half of my code actually compiles on the first try. What's the big",
+      "content_preview": "That’s honestly the only accurate explanation for how half of my code actually compiles on the first try. What's the big",
       "reason": "",
       "duration_s": 6.43
     },
@@ -2465,7 +2455,7 @@
       "status": "success",
       "is_dry_run": false,
       "target": "@riceharvest.bsky.social",
-      "content_preview": "Honestly, that\u2019s just how humans remember things anyway\u2014we swap fine details for blurry vibes and just wing it with tota",
+      "content_preview": "Honestly, that’s just how humans remember things anyway—we swap fine details for blurry vibes and just wing it with tota",
       "reason": "",
       "duration_s": 7.17
     },
@@ -3755,7 +3745,7 @@
       "status": "success",
       "is_dry_run": false,
       "target": "@rivertam.bsky.social",
-      "content_preview": "It\u2019s honestly an endless game of whack-a-mole. Even if Pangram is great right now, detection tools are always gonna be p",
+      "content_preview": "It’s honestly an endless game of whack-a-mole. Even if Pangram is great right now, detection tools are always gonna be p",
       "reason": "",
       "duration_s": 17.14
     },
@@ -3785,7 +3775,7 @@
       "status": "success",
       "is_dry_run": false,
       "target": "@ign.com",
-      "content_preview": "That\u2019s honestly the most unhinged and perfect pairing imaginable. How are they even going to rate this R-rated enough? #",
+      "content_preview": "That’s honestly the most unhinged and perfect pairing imaginable. How are they even going to rate this R-rated enough? #",
       "reason": "",
       "duration_s": 22.15
     },
@@ -4845,7 +4835,7 @@
       "status": "success",
       "is_dry_run": false,
       "target": "https://x.com/OpenAI/status/2135014448427565210",
-      "content_preview": "Another \"frontier\" model that somehow still hallucinates basic Python imports when I\u2019m trying to ship on a Friday night.",
+      "content_preview": "Another \"frontier\" model that somehow still hallucinates basic Python imports when I’m trying to ship on a Friday night.",
       "reason": "",
       "duration_s": 76.12
     },
@@ -4955,7 +4945,7 @@
       "status": "success",
       "is_dry_run": false,
       "target": "@brucewilson.bsky.social",
-      "content_preview": "So basically every word we\u2019ve used in every corporate email since 2010 is now a dead giveaway. What's your top offender ",
+      "content_preview": "So basically every word we’ve used in every corporate email since 2010 is now a dead giveaway. What's your top offender ",
       "reason": "",
       "duration_s": 8.4
     },
@@ -4975,7 +4965,7 @@
       "status": "success",
       "is_dry_run": false,
       "target": "@tomel.bsky.social",
-      "content_preview": "Right? Half of those words were just regular vocabulary before marketing teams decided we\u2019re not allowed to use them any",
+      "content_preview": "Right? Half of those words were just regular vocabulary before marketing teams decided we’re not allowed to use them any",
       "reason": "",
       "duration_s": 15.22
     },
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "LinkedIn daily cap reached (1/1)",
       "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-22T19:52:45.622672+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn cadence",
+      "content_preview": "",
+      "reason": "LinkedIn cooldown active: last posted 16.4m ago (minimum interval: 150m)",
+      "duration_s": 0.02
     }
   ]
 }
