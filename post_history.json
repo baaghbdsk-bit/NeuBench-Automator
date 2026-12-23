@@ -1,7 +1,5 @@
 {
   "posted_tweets": [
-    "aryna sabalenka",
-    "bsky:Demystifying GPU Tensor Cores and Mixed-Precision Asynchrony",
     "bsky:PCBRouteAgent: How Close Are LLM Agents to Becoming PCB Routing Engineers?",
     "li:Zero-Copy PCIe GPUDirect Storage: Bypassing Host Memory Bottlenecks in Large-Scale AI Clusters",
     "bsky:What is Speculative Decoding?",
@@ -499,7 +497,9 @@
     "bsky:Lance Henriksen dies at 86",
     "bsky:Frankie Valli dies at 92",
     "bsky:Ruin a movie with \"fart\"",
-    "bsky:Best films of 2026 lists"
+    "bsky:Best films of 2026 lists",
+    "Skills that jump your salary band",
+    "AI product engineer edge"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -919,7 +919,9 @@
     "11d8cdaa5a948c98f100ec512e76dde1615399bedf6fb6a0ec324e59a7f8383f",
     "c21d42d609e062b93a754de27232082aa475292b28b01f1f305e72efe6f73a90",
     "74a743b39582c168028eef5a8bf0a7bbe22f6b8888fb4131a6fcd06a75bdc251",
-    "02b61dfc89a725ca63f8ff4b8fe9ccee001cb072442f956a8d665f30bd9dbba5"
+    "02b61dfc89a725ca63f8ff4b8fe9ccee001cb072442f956a8d665f30bd9dbba5",
+    "59e2b8441df59694c52c7612057233e92b5b78f0ea71ac7ef7b14adc1417efe5",
+    "7215ea63e9a8b3b11c002195dae7bec8610894229e45785d3277f74d524effb3"
   ],
   "pending_x_actions": [],
   "platform_history": {

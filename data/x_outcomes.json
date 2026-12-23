@@ -380,6 +380,26 @@
       "replies": null,
       "reposts": null,
       "profile_visits": null
+    },
+    {
+      "posted_at": "2026-12-23T08:02:36.059449+00:00",
+      "title": "Skills that jump your salary band",
+      "text": "I watched a junior dev jump two bands simply by learning how to trace SQL queries and write clear post-mortems instead of asking \"is the API down?\".\n\nAI writes the boilerplate. Knowing what's actually breaking in prod is the only leverage left.",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
+    },
+    {
+      "posted_at": "2026-12-23T08:03:05.057340+00:00",
+      "title": "AI product engineer edge",
+      "text": "I watched a senior full-stack dev spend three days trying to make a token stream feel snappy over a flaky SSE connection.\n\nIf you don't know how to code latency fallbacks and optimistic UI states, you're just a prompt wrapper with a database.",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
     }
   ]
 }
