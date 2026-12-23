@@ -400,6 +400,16 @@
       "replies": null,
       "reposts": null,
       "profile_visits": null
+    },
+    {
+      "posted_at": "2026-12-23T09:02:21.552953+00:00",
+      "title": "API design habits interviewers love",
+      "text": "Good APIs explain why they failed.\n\nIf a request fails, return a clear message instead of a generic error. It saves frontend teams hours of guesswork.",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
     }
   ]
 }

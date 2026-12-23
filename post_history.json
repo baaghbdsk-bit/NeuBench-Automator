@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:PCBRouteAgent: How Close Are LLM Agents to Becoming PCB Routing Engineers?",
     "li:Zero-Copy PCIe GPUDirect Storage: Bypassing Host Memory Bottlenecks in Large-Scale AI Clusters",
     "bsky:What is Speculative Decoding?",
     "bsky:Claude Fable 5.2 Scores 65 on Artificial Analysis, Highest So Far",
@@ -499,7 +498,8 @@
     "bsky:Ruin a movie with \"fart\"",
     "bsky:Best films of 2026 lists",
     "Skills that jump your salary band",
-    "AI product engineer edge"
+    "AI product engineer edge",
+    "API design habits interviewers love"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -921,7 +921,8 @@
     "74a743b39582c168028eef5a8bf0a7bbe22f6b8888fb4131a6fcd06a75bdc251",
     "02b61dfc89a725ca63f8ff4b8fe9ccee001cb072442f956a8d665f30bd9dbba5",
     "59e2b8441df59694c52c7612057233e92b5b78f0ea71ac7ef7b14adc1417efe5",
-    "7215ea63e9a8b3b11c002195dae7bec8610894229e45785d3277f74d524effb3"
+    "7215ea63e9a8b3b11c002195dae7bec8610894229e45785d3277f74d524effb3",
+    "0acf3aa0f6df29619d7fe4ea1f600b2ed6ebe7810dee84a5396dbb2fa0a6681c"
   ],
   "pending_x_actions": [],
   "platform_history": {
