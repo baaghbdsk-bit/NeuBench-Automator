@@ -1074,6 +1074,15 @@
       "reposts": 1,
       "quotes": 0,
       "metrics_updated_at": "2026-12-23T09:58:30.844096+00:00"
+    },
+    {
+      "posted_at": "2026-12-23T11:02:48.045958+00:00",
+      "title": "Clint Eastwood's Play Misty for Me",
+      "post_ref": "Post published to Bluesky successfully! (URI: at://did:plc:g63e3oxmiwmv24oviigzzbro/app.bsky.feed.post/3n5dg5zteyi2p)",
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "quotes": null
     }
   ],
   "profile_snapshot": {

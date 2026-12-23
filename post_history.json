@@ -1,7 +1,5 @@
 {
   "posted_tweets": [
-    "li:Zero-Copy PCIe GPUDirect Storage: Bypassing Host Memory Bottlenecks in Large-Scale AI Clusters",
-    "bsky:What is Speculative Decoding?",
     "bsky:Claude Fable 5.2 Scores 65 on Artificial Analysis, Highest So Far",
     "bsky:What is KV Caching? The Secret to Fast LLM Generation",
     "bsky:ODE Policy: Robot Learning via Action Dynamics, Not Actions",
@@ -499,7 +497,9 @@
     "bsky:Best films of 2026 lists",
     "Skills that jump your salary band",
     "AI product engineer edge",
-    "API design habits interviewers love"
+    "API design habits interviewers love",
+    "Free system design learning",
+    "bsky:Clint Eastwood's Play Misty for Me"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -922,7 +922,8 @@
     "02b61dfc89a725ca63f8ff4b8fe9ccee001cb072442f956a8d665f30bd9dbba5",
     "59e2b8441df59694c52c7612057233e92b5b78f0ea71ac7ef7b14adc1417efe5",
     "7215ea63e9a8b3b11c002195dae7bec8610894229e45785d3277f74d524effb3",
-    "0acf3aa0f6df29619d7fe4ea1f600b2ed6ebe7810dee84a5396dbb2fa0a6681c"
+    "0acf3aa0f6df29619d7fe4ea1f600b2ed6ebe7810dee84a5396dbb2fa0a6681c",
+    "d5c2e9e3cc7a50ffdf24910aa924fec76e223861cc9563e9d95486b6151951c5"
   ],
   "pending_x_actions": [],
   "platform_history": {
@@ -1352,7 +1353,8 @@
         "post:142195f4ab7481981ff0ec4e871c33b9a3bb42b8a5bf706be9c120703dab87e6",
         "post:bc576c528211eebca2f4cc2543a4fa25ac15c73f5dd641abd4bd21dc49050b97",
         "post:f83e9e1de7582741e3c81d329f104adc59c23ad024c30ff04f491dac32de3e87",
-        "post:6e8c0b9c6ca81dbbb3b47e393418dec58dbe07c457e70d3eabf7a12061d49184"
+        "post:6e8c0b9c6ca81dbbb3b47e393418dec58dbe07c457e70d3eabf7a12061d49184",
+        "post:194325045e8f799c18104ab861964aae781d6f78e9ee1c440e70283aa2db4642"
       ],
       "pending": [
         {
