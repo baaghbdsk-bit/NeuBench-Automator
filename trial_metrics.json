@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-23T22:01:58.116726+00:00",
+    "last_updated": "2026-12-23T22:42:27.088190+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7098,
-    "original_posts_attempted": 2175,
+    "total_cycles_executed": 7104,
+    "original_posts_attempted": 2177,
     "original_posts_succeeded": 341,
-    "replies_attempted": 1557,
+    "replies_attempted": 1559,
     "replies_succeeded": 107,
     "reposts_attempted": 288,
     "reposts_succeeded": 29,
-    "actions_skipped": 5429,
+    "actions_skipped": 5435,
     "failed_operations": 215,
     "ai_generation_requests": 1841,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-21T01:02:04.175069+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-21T01:02:07.452428+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "Grand Theft Auto VI",
-      "content_preview": "People already out here planning their exact snack rotation and PTO days for when that new open-world crime game drops l",
-      "reason": "",
-      "duration_s": 3.27
-    },
-    {
-      "timestamp": "2026-12-21T01:02:12.427703+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-21T01:02:12.437372+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 4.25
-    },
-    {
-      "timestamp": "2026-12-21T01:02:12.447217+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 4.26
-    },
-    {
-      "timestamp": "2026-12-21T02:01:59.688606+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-21T02:01:59.712582+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 4.03
+    },
+    {
+      "timestamp": "2026-12-23T22:42:22.411429+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-23T22:42:22.434419+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-23T22:42:22.443073+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky varied daily target",
+      "content_preview": "",
+      "reason": "Bluesky varied daily target reached (1/1).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-23T22:42:27.071586+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-23T22:42:27.079602+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.92
+    },
+    {
+      "timestamp": "2026-12-23T22:42:27.088172+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 3.93
     }
   ]
 }
