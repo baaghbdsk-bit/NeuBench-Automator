@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-21T19:56:11.247578+00:00",
+  "last_success_at": "2026-12-23T18:18:20.848897+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1718,6 +1718,17 @@
       "posted_at": "2026-12-21T19:56:11.247578+00:00",
       "post_urn": "urn:li:ugcPost:7541230123157622785",
       "visual_format": "notebook_carousel"
+    },
+    {
+      "topic_key": "title:5d99b37c5737a300d6520dc452b7937d",
+      "title": "Monolith vs. Microservices for a new startup: which do you pick?",
+      "url": "",
+      "content_hash": "faa59c3836b4e2b7fcd9be0c53dc71b1",
+      "opener": "Should a new startup build a monolith or microservices?",
+      "status": "success",
+      "posted_at": "2026-12-23T18:18:20.848897+00:00",
+      "post_urn": "urn:li:share:7541567887052783616",
+      "visual_format": "text_only"
     }
   ],
   "posted_titles": [
@@ -1876,6 +1887,7 @@
     "li:Unbounded Context Windows vs. Compacting Vector Stores: The Distributed Memory Trade-Off",
     "li:Stateful Context Caching vs. Dynamic KV Eviction in Multi-Agent Workflows",
     "li:What is an Applied AI Engineer? (The most in-demand role for devs right now)",
-    "li:5 AI tools that can change how you work in 2027 (grouped by real job task)"
+    "li:5 AI tools that can change how you work in 2027 (grouped by real job task)",
+    "li:Monolith vs. Microservices for a new startup: which do you pick?"
   ]
 }

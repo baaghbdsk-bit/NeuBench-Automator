@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-23T18:02:04.769631+00:00",
+    "last_updated": "2026-12-23T18:18:20.860069+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7071,
+    "total_cycles_executed": 7072,
     "original_posts_attempted": 2168,
     "original_posts_succeeded": 341,
     "replies_attempted": 1551,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 29,
     "actions_skipped": 5407,
     "failed_operations": 215,
-    "ai_generation_requests": 1839,
+    "ai_generation_requests": 1840,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-20T21:02:13.691607+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (3/3).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-20T21:02:59.187235+00:00",
       "action_type": "reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 3.77
+    },
+    {
+      "timestamp": "2026-12-23T18:18:20.860041+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "Should a new startup build a monolith or microservices?\n\nWhen you are starting a new software project, it is very easy t",
+      "reason": "",
+      "duration_s": 105.44
     }
   ]
 }
