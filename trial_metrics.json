@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-24T09:03:19.007589+00:00",
+    "last_updated": "2026-12-24T10:01:48.190890+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7169,
-    "original_posts_attempted": 2196,
+    "total_cycles_executed": 7175,
+    "original_posts_attempted": 2198,
     "original_posts_succeeded": 345,
-    "replies_attempted": 1575,
+    "replies_attempted": 1577,
     "replies_succeeded": 109,
     "reposts_attempted": 291,
     "reposts_succeeded": 30,
-    "actions_skipped": 5489,
+    "actions_skipped": 5495,
     "failed_operations": 215,
     "ai_generation_requests": 1851,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-21T11:02:01.088046+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "Lance Henriksen dies at 86",
-      "content_preview": "Man, losing Lance Henriksen hurts. Bishop in Aliens is iconic, but he made everything he was in better. Absolute legend ",
-      "reason": "",
-      "duration_s": 2.63
-    },
-    {
-      "timestamp": "2026-12-21T11:02:05.796023+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-21T11:02:05.804631+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.94
-    },
-    {
-      "timestamp": "2026-12-21T11:02:05.814230+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 3.95
-    },
-    {
-      "timestamp": "2026-12-21T12:02:41.712239+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-21T12:02:41.727009+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-21T12:02:41.732570+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "Bro won a Nobel Prize and his immediate response was to go get mentally humiliated by Magnus and Hikaru for fun.",
       "reason": "",
       "duration_s": 70.18
+    },
+    {
+      "timestamp": "2026-12-24T10:01:43.880217+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-24T10:01:43.903936+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-24T10:01:43.917814+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky 17:30 IST slot",
+      "content_preview": "",
+      "reason": "Holding final Bluesky slot (1/2) for ~17:30 IST.",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-24T10:01:48.175660+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-24T10:01:48.185162+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.8
+    },
+    {
+      "timestamp": "2026-12-24T10:01:48.190880+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 3.8
     }
   ]
 }
