@@ -993,7 +993,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-23T18:59:46.263715+00:00"
+      "metrics_updated_at": "2026-12-24T01:28:58.621364+00:00"
     },
     {
       "posted_at": "2026-12-20T01:01:59.310731+00:00",
@@ -1003,7 +1003,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-23T18:59:46.263715+00:00"
+      "metrics_updated_at": "2026-12-24T01:28:58.621364+00:00"
     },
     {
       "posted_at": "2026-12-20T11:02:19.035985+00:00",
@@ -1013,7 +1013,7 @@
       "replies": 1,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-23T18:59:46.263715+00:00"
+      "metrics_updated_at": "2026-12-24T01:28:58.621364+00:00"
     },
     {
       "posted_at": "2026-12-21T00:02:18.780797+00:00",
@@ -1023,7 +1023,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-23T18:59:46.263715+00:00"
+      "metrics_updated_at": "2026-12-24T01:28:58.621364+00:00"
     },
     {
       "posted_at": "2026-12-21T01:02:07.460722+00:00",
@@ -1033,7 +1033,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-23T18:59:46.263715+00:00"
+      "metrics_updated_at": "2026-12-24T01:28:58.621364+00:00"
     },
     {
       "posted_at": "2026-12-21T11:02:01.096913+00:00",
@@ -1043,7 +1043,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-23T18:59:46.263715+00:00"
+      "metrics_updated_at": "2026-12-24T01:28:58.621364+00:00"
     },
     {
       "posted_at": "2026-12-22T00:02:07.210261+00:00",
@@ -1053,7 +1053,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-23T18:59:46.263715+00:00"
+      "metrics_updated_at": "2026-12-24T01:28:58.621364+00:00"
     },
     {
       "posted_at": "2026-12-22T00:14:00.493141+00:00",
@@ -1063,7 +1063,7 @@
       "replies": 0,
       "reposts": 1,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-23T18:59:46.263715+00:00"
+      "metrics_updated_at": "2026-12-24T01:28:58.621364+00:00"
     },
     {
       "posted_at": "2026-12-22T11:02:04.296591+00:00",
@@ -1073,7 +1073,7 @@
       "replies": 0,
       "reposts": 1,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-23T18:59:46.263715+00:00"
+      "metrics_updated_at": "2026-12-24T01:28:58.621364+00:00"
     },
     {
       "posted_at": "2026-12-23T11:02:48.045958+00:00",
@@ -1083,23 +1083,24 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-23T18:59:46.263715+00:00"
+      "metrics_updated_at": "2026-12-24T01:28:58.621364+00:00"
     },
     {
       "posted_at": "2026-12-24T00:03:00.157106+00:00",
       "title": "Russo brothers on Avengers: Doomsday",
       "post_ref": "Post published to Bluesky successfully! (URI: at://did:plc:g63e3oxmiwmv24oviigzzbro/app.bsky.feed.post/3n5err5dopv2h)",
-      "likes": null,
-      "replies": null,
-      "reposts": null,
-      "quotes": null
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "metrics_updated_at": "2026-12-24T01:28:58.621364+00:00"
     }
   ],
   "profile_snapshot": {
-    "captured_at": "2026-12-23T18:59:46.263715+00:00",
+    "captured_at": "2026-12-24T01:28:58.621364+00:00",
     "handle": "neubench.bsky.social",
     "followers": 29,
     "following": 19,
-    "posts": 722
+    "posts": 726
   }
 }
