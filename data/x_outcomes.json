@@ -420,6 +420,16 @@
       "replies": null,
       "reposts": null,
       "profile_visits": null
+    },
+    {
+      "posted_at": "2026-12-24T00:02:56.761987+00:00",
+      "title": "Juniors leaning on AI too early",
+      "text": "I watched a junior freeze in an interview because the autocomplete failed to trace a basic SQL JOIN. If you can't debug raw HTTP headers without an LLM writing the curl command, you're not an engineer yet, you're an editor.",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
     }
   ]
 }
