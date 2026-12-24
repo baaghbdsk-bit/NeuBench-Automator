@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:Coding or Cheating? An Investigation of Frontier Coding LLMs",
     "bsky:Anthropic reportedly plans to move forward with IPO plans",
     "bsky:Flide: Accelerating Decision Inference with Exact State Forking",
     "bsky:AutoVend: Benchmarking LLM Agents on Long-Horizon Autonomous Vending Operations",
@@ -499,7 +498,8 @@
     "Juniors leaning on AI too early",
     "bsky:Russo brothers on Avengers: Doomsday",
     "Platform engineering vs DevOps",
-    "Clone projects on resumes"
+    "Clone projects on resumes",
+    "Tutorial hell trap"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -930,7 +930,8 @@
     "d5c2e9e3cc7a50ffdf24910aa924fec76e223861cc9563e9d95486b6151951c5",
     "05ccbfae7557a53aad7b7ee7f886249e2a111bd69193fca9efb2b8ea75431576",
     "161813e8438b587e6fc07fbe72ed8febb2b8eb4f64a44a38040e73a6d117b6e8",
-    "10b3b88b8661f454b9df974adec0e0c7ec9dc248b7882bdd60ad1f1baca75a81"
+    "10b3b88b8661f454b9df974adec0e0c7ec9dc248b7882bdd60ad1f1baca75a81",
+    "17bdd7dc2441ee2abcbd5bc27f12dd8ae55e98c02b8d28eddd8706dddc5b12d9"
   ],
   "pending_x_actions": [],
   "platform_history": {
