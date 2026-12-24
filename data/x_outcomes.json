@@ -430,6 +430,26 @@
       "replies": null,
       "reposts": null,
       "profile_visits": null
+    },
+    {
+      "posted_at": "2026-12-24T02:02:46.539108+00:00",
+      "title": "Platform engineering vs DevOps",
+      "text": "We replaced our manual ticket queue with self-service developer platforms.\n\nNow deployment bottlenecks are gone, and senior engineers focus on building products instead of fixing pipelines.\n\nDevOps works best when it's treated like a product, not a help desk.",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
+    },
+    {
+      "posted_at": "2026-12-24T02:03:21.331024+00:00",
+      "title": "Clone projects on resumes",
+      "text": "I threw out 40 resumes last week because of yet another generic weather app.\n\nIf you didn't spend three hours debugging why your Redis cache dropped half your tokens under load, I don't care about your CRUD boilerplate.\n\nShow me one messy tool that actually broke in production in",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
     }
   ]
 }
