@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-24T17:02:23.296605+00:00",
+    "last_updated": "2026-12-24T17:59:43.469648+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7227,
+    "total_cycles_executed": 7228,
     "original_posts_attempted": 2213,
     "original_posts_succeeded": 345,
     "replies_attempted": 1590,
@@ -13,22 +13,12 @@
     "reposts_attempted": 293,
     "reposts_succeeded": 30,
     "actions_skipped": 5542,
-    "failed_operations": 215,
-    "ai_generation_requests": 1853,
+    "failed_operations": 216,
+    "ai_generation_requests": 1854,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-21T20:01:58.457332+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (3/3).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-21T20:02:02.805633+00:00",
       "action_type": "reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 3.97
+    },
+    {
+      "timestamp": "2026-12-24T17:59:43.469620+00:00",
+      "action_type": "linkedin_post",
+      "status": "failed",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "Stop building microservices for a 3-person startup.\n\nWhen you are building a new product from scratch, the biggest enemy",
+      "reason": "Session expired or logged out. Please re-run 'python scripts/login_linkedin.py'.",
+      "duration_s": 108.61
     }
   ]
 }
