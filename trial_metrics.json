@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-24T10:01:48.190890+00:00",
+    "last_updated": "2026-12-24T10:22:26.945954+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7175,
+    "total_cycles_executed": 7181,
     "original_posts_attempted": 2198,
     "original_posts_succeeded": 345,
     "replies_attempted": 1577,
     "replies_succeeded": 109,
     "reposts_attempted": 291,
     "reposts_succeeded": 30,
-    "actions_skipped": 5495,
+    "actions_skipped": 5498,
     "failed_operations": 215,
     "ai_generation_requests": 1851,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-21T12:02:41.732570+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (3/3).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-21T12:03:24.526420+00:00",
-      "action_type": "quote_tweet",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/sama/status/2133338112294302061",
-      "content_preview": "Still waiting for the flying car part while watching my 140-token prompt cost $0.42 to simulate a cardboard box rolling ",
-      "reason": "",
-      "duration_s": 42.26
-    },
-    {
-      "timestamp": "2026-12-21T12:04:39.078748+00:00",
-      "action_type": "linkedin_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "LinkedIn B2B",
-      "content_preview": "Most teams implementing multi-agent loops waste compute because they treat prompt history as a stateless stream. They re",
-      "reason": "",
-      "duration_s": 9.98
-    },
-    {
-      "timestamp": "2026-12-21T13:02:03.312706+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-21T13:02:03.333852+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-21T13:02:03.344086+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (3/3).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-21T13:02:08.210076+00:00",
       "action_type": "reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 3.8
+    },
+    {
+      "timestamp": "2026-12-24T10:22:16.950781+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "earljwjones.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 3.55
+    },
+    {
+      "timestamp": "2026-12-24T10:22:18.103081+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@phillewis.bsky.social",
+      "content_preview": "Wild that he kept directing movies into his nineties. What's your absolute favorite of his? #film",
+      "reason": "",
+      "duration_s": 4.7
+    },
+    {
+      "timestamp": "2026-12-24T10:22:18.702405+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "apnews.com",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 5.3
+    },
+    {
+      "timestamp": "2026-12-24T10:22:24.220167+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "vero1986.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 10.82
+    },
+    {
+      "timestamp": "2026-12-24T10:22:25.302048+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@culturecrave.co",
+      "content_preview": "Crazy that he literally kept making movies into his nineties. What’s your absolute favorite of his directed films? #Clin",
+      "reason": "",
+      "duration_s": 11.9
+    },
+    {
+      "timestamp": "2026-12-24T10:22:26.945929+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@allinwithchris.bsky.social",
+      "content_preview": "Hard to believe he finally went. What’s your absolute favorite movie of his that actually holds up today? #movies",
+      "reason": "",
+      "duration_s": 13.54
     }
   ]
 }
