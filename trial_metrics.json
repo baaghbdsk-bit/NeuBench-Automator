@@ -1,74 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-25T10:02:06.077521+00:00",
+    "last_updated": "2026-12-25T10:30:40.712535+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7353,
+    "total_cycles_executed": 7358,
     "original_posts_attempted": 2251,
     "original_posts_succeeded": 349,
     "replies_attempted": 1623,
     "replies_succeeded": 110,
     "reposts_attempted": 297,
     "reposts_succeeded": 30,
-    "actions_skipped": 5659,
+    "actions_skipped": 5661,
     "failed_operations": 216,
     "ai_generation_requests": 1879,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-22T14:02:01.163276+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-22T14:02:01.193338+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-22T14:02:01.203062+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (3/3).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-22T14:02:06.024423+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-22T14:02:06.033723+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.97
-    },
     {
       "timestamp": "2026-12-22T14:02:06.046031+00:00",
       "action_type": "original_post",
@@ -5018,6 +4968,56 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 4.13
+    },
+    {
+      "timestamp": "2026-12-25T10:30:36.022506+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "earljwjones.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 3.7
+    },
+    {
+      "timestamp": "2026-12-25T10:30:37.411553+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@scottgibbs.bsky.social",
+      "content_preview": "Gotta be a parking lot in Atlanta, right? What's your guess for the ultimate cinematic landmark this time? #Marvel",
+      "reason": "",
+      "duration_s": 5.09
+    },
+    {
+      "timestamp": "2026-12-25T10:30:38.590391+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@helenkennedy.com",
+      "content_preview": "How do you miss by thousands and just leave the website saying six? At that point it’s not an error, it’s just refusing ",
+      "reason": "",
+      "duration_s": 6.27
+    },
+    {
+      "timestamp": "2026-12-25T10:30:39.408138+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "lockebox11.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 7.09
+    },
+    {
+      "timestamp": "2026-12-25T10:30:40.712507+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@gregxb.bsky.social",
+      "content_preview": "The bar is truly on the floor at this point. What’s your actual limit for seeing past behind-the-scenes drama to just en",
+      "reason": "",
+      "duration_s": 8.39
     }
   ]
 }
