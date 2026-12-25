@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-25T13:21:36.739874+00:00",
+    "last_updated": "2026-12-25T14:02:14.599297+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7382,
-    "original_posts_attempted": 2259,
+    "total_cycles_executed": 7388,
+    "original_posts_attempted": 2261,
     "original_posts_succeeded": 349,
-    "replies_attempted": 1630,
+    "replies_attempted": 1632,
     "replies_succeeded": 110,
     "reposts_attempted": 298,
     "reposts_succeeded": 30,
-    "actions_skipped": 5685,
+    "actions_skipped": 5691,
     "failed_operations": 216,
-    "ai_generation_requests": 1883,
+    "ai_generation_requests": 1884,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-22T19:03:17.229652+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/OpenAI/status/2135114759423078503",
-      "content_preview": "Can't wait to pay $40 a month to watch my compiler argue with your model about which zero-day it should patch first.",
-      "reason": "",
-      "duration_s": 50.92
-    },
-    {
-      "timestamp": "2026-12-22T19:19:33.763179+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@brucewilson.bsky.social",
-      "content_preview": "So basically every word we’ve used in every corporate email since 2010 is now a dead giveaway. What's your top offender ",
-      "reason": "",
-      "duration_s": 8.4
-    },
-    {
-      "timestamp": "2026-12-22T19:19:37.243271+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "manohladargis.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 11.88
-    },
-    {
-      "timestamp": "2026-12-22T19:19:40.587603+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@tomel.bsky.social",
-      "content_preview": "Right? Half of those words were just regular vocabulary before marketing teams decided we’re not allowed to use them any",
-      "reason": "",
-      "duration_s": 15.22
-    },
-    {
-      "timestamp": "2026-12-22T19:19:42.970822+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@posttim.bsky.social",
-      "content_preview": "So true, people totally sleep on how massive and diverse that movement actually is outside the US. What was the movie th",
-      "reason": "",
-      "duration_s": 17.61
-    },
-    {
-      "timestamp": "2026-12-21T19:36:21.857688+00:00",
-      "action_type": "linkedin_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "LinkedIn B2B",
-      "content_preview": "Most engineering teams fail at AI adoption because they waste quarters trying to train custom models instead of wiring e",
-      "reason": "",
-      "duration_s": 9.58
-    },
     {
       "timestamp": "2026-12-21T19:48:55.782064+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 4.16
+    },
+    {
+      "timestamp": "2026-12-25T14:02:02.616849+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-25T14:02:02.638852+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-25T14:02:09.711937+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "UK forecast for mild Christmas",
+      "content_preview": "",
+      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
+      "duration_s": 7.07
+    },
+    {
+      "timestamp": "2026-12-25T14:02:14.118512+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-25T14:02:14.368360+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 4.09
+    },
+    {
+      "timestamp": "2026-12-25T14:02:14.599271+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 4.32
     }
   ]
 }
