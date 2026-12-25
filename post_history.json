@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:Flide: Accelerating Decision Inference with Exact State Forking",
     "bsky:AutoVend: Benchmarking LLM Agents on Long-Horizon Autonomous Vending Operations",
     "bsky:What is a Logit? The Raw Probability Precursors in Neural Networks",
     "li:Recursion vs. Iteration",
@@ -499,7 +498,8 @@
     "Platform engineering vs DevOps",
     "Clone projects on resumes",
     "Tutorial hell trap",
-    "bsky:Clint Eastwood dies at 96"
+    "bsky:Clint Eastwood dies at 96",
+    "Breaking production lessons"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -933,7 +933,8 @@
     "05ccbfae7557a53aad7b7ee7f886249e2a111bd69193fca9efb2b8ea75431576",
     "161813e8438b587e6fc07fbe72ed8febb2b8eb4f64a44a38040e73a6d117b6e8",
     "10b3b88b8661f454b9df974adec0e0c7ec9dc248b7882bdd60ad1f1baca75a81",
-    "17bdd7dc2441ee2abcbd5bc27f12dd8ae55e98c02b8d28eddd8706dddc5b12d9"
+    "17bdd7dc2441ee2abcbd5bc27f12dd8ae55e98c02b8d28eddd8706dddc5b12d9",
+    "4ca50d7aa50e497ae4f3e8285ab378593142cbc77731a350d5dc3f3f1140592c"
   ],
   "pending_x_actions": [],
   "platform_history": {
