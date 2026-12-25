@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-25T17:58:58.243339+00:00",
+    "last_updated": "2026-12-25T18:03:24.188294+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7407,
-    "original_posts_attempted": 2267,
+    "total_cycles_executed": 7411,
+    "original_posts_attempted": 2268,
     "original_posts_succeeded": 349,
-    "replies_attempted": 1637,
-    "replies_succeeded": 110,
+    "replies_attempted": 1638,
+    "replies_succeeded": 111,
     "reposts_attempted": 299,
     "reposts_succeeded": 30,
-    "actions_skipped": 5708,
+    "actions_skipped": 5710,
     "failed_operations": 216,
-    "ai_generation_requests": 1888,
+    "ai_generation_requests": 1890,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-22T20:41:33.748492+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": true,
-      "target": "@alsweigart.bsky.social",
-      "content_preview": "Right? People act like \"delve\" and \"tapestry\" are suddenly illegal instead of just annoying writing habits we’ve all use",
-      "reason": "",
-      "duration_s": 13.55
-    },
-    {
-      "timestamp": "2026-12-22T20:47:44.080079+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": true,
-      "target": "@fluffyman85.bsky.social",
-      "content_preview": "Right? People are out here rushing lists while half the biggest releases are still sitting in post-production. Are you a",
-      "reason": "",
-      "duration_s": 3.98
-    },
-    {
-      "timestamp": "2026-12-22T20:47:49.300607+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": true,
-      "target": "@812filmreviews.com",
-      "content_preview": "We’re barely halfway through the year and half these movies aren't even out yet, but my watchlist is already ruined. Wha",
-      "reason": "",
-      "duration_s": 9.2
-    },
-    {
-      "timestamp": "2026-12-22T20:47:51.664519+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": true,
-      "target": "samuelemarro.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 11.56
-    },
     {
       "timestamp": "2026-12-22T20:47:52.782352+00:00",
       "action_type": "bluesky_reply",
@@ -5018,6 +4978,46 @@
       "content_preview": "Ever wonder what happens when you share a photo?\n\nThat image takes a massive trip in milliseconds before it reaches anot",
       "reason": "",
       "duration_s": 12.84
+    },
+    {
+      "timestamp": "2026-12-25T18:02:19.799067+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-25T18:02:19.814847+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-25T18:02:25.857039+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LetterboxdFriday movie shares",
+      "content_preview": "I love seeing people's Letterboxd grids today because it's either an obscure three-hour French film from 1968 or the mos",
+      "reason": "",
+      "duration_s": 6.04
+    },
+    {
+      "timestamp": "2026-12-25T18:03:24.188247+00:00",
+      "action_type": "reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "https://x.com/AnthropicAI/status/2135433803820892562",
+      "content_preview": "Bro we are paying $200 a month for API tokens to help physicists find invisible rocks in space while my local Python scr",
+      "reason": "",
+      "duration_s": 57.8
     }
   ]
 }

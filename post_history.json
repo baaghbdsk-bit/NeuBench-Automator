@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:All Quiet on the Neural Front: Language Models Do Not Report Injected Pain States",
     "li:How Touchscreens Actually Feel Your Finger: The Magic of Projected Capacitance",
     "bsky:What is a Logit? The Raw Scoring Engine Behind AI Predictions",
     "li:Unpacking AI Context Windows: How Long-Context LLMs Read Entire Books",
@@ -499,7 +498,8 @@
     "bsky:HBO Harry Potter boycott calls",
     "MCP servers in plain English",
     "Monolith first for startups",
-    "bsky:UK forecast for mild Christmas"
+    "bsky:UK forecast for mild Christmas",
+    "bsky:LetterboxdFriday movie shares"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -615,7 +615,8 @@
     "https://x.com/AnthropicAI/status/2135097431272693850",
     "https://x.com/sama/status/2135841878721589325",
     "https://x.com/demishassabis/status/2134734679341433298",
-    "https://x.com/demishassabis/status/2133966950648643796"
+    "https://x.com/demishassabis/status/2133966950648643796",
+    "https://x.com/AnthropicAI/status/2135433803820892562"
   ],
   "reposted_urls": [
     "https://x.com/ndtv/status/2113019999380193613",
@@ -1372,7 +1373,8 @@
         "post:a0f536ac18e324a6bcfc76c0abee6216cd1afb647b2e5d951c5c9235b43be418",
         "post:7ac22cb94f2731a8a9103fad72c50f1248d870a9e8f9071ffdf0ce88e2546890",
         "post:eee8859fd0fa3fa3f08d7e66a2d58a7d4c48023488bc2edb2013c33ba84ca336",
-        "post:f7329c24c4f33d5eab196e337f70824b931c467e4959b03e9afe085201e1ea8e"
+        "post:f7329c24c4f33d5eab196e337f70824b931c467e4959b03e9afe085201e1ea8e",
+        "post:b94d4b026f4f9cdb85c64ccb107774939c4b8c9dfbf03e485a070494e5a57669"
       ],
       "pending": [
         {
