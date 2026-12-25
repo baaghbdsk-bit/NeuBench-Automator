@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-25T18:03:24.188294+00:00",
+    "last_updated": "2026-12-25T18:43:19.962441+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7411,
+    "total_cycles_executed": 7417,
     "original_posts_attempted": 2268,
     "original_posts_succeeded": 349,
     "replies_attempted": 1638,
     "replies_succeeded": 111,
     "reposts_attempted": 299,
     "reposts_succeeded": 30,
-    "actions_skipped": 5710,
+    "actions_skipped": 5713,
     "failed_operations": 216,
     "ai_generation_requests": 1890,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-22T20:47:52.782352+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": true,
-      "target": "labib12.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 12.68
-    },
-    {
-      "timestamp": "2026-12-22T20:47:56.997094+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": true,
-      "target": "@clearpress.bsky.social",
-      "content_preview": "Wild how YouTube's automated filters catch normal tech discussions while letting actual scams run completely unchecked. ",
-      "reason": "",
-      "duration_s": 16.89
-    },
-    {
-      "timestamp": "2026-12-22T21:01:58.184100+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-22T21:01:58.296140+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-22T21:01:58.303211+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (3/3).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-22T21:02:02.927066+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
     {
       "timestamp": "2026-12-22T21:02:02.934170+00:00",
       "action_type": "reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "Bro we are paying $200 a month for API tokens to help physicists find invisible rocks in space while my local Python scr",
       "reason": "",
       "duration_s": 57.8
+    },
+    {
+      "timestamp": "2026-12-25T18:43:09.964828+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "earljwjones.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 3.97
+    },
+    {
+      "timestamp": "2026-12-25T18:43:11.088951+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@lockebox11.bsky.social",
+      "content_preview": "At this point half the cast is just going to be variants of Robert Downey Jr talking to himself for two hours.\n\nWho are ",
+      "reason": "",
+      "duration_s": 5.09
+    },
+    {
+      "timestamp": "2026-12-25T18:43:12.763055+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "culturecrave.co",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 6.76
+    },
+    {
+      "timestamp": "2026-12-25T18:43:16.072369+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@hardlewis.bsky.social",
+      "content_preview": "Honestly the third act completely won me over when I thought for sure it was going off the rails. What part actually sur",
+      "reason": "",
+      "duration_s": 10.07
+    },
+    {
+      "timestamp": "2026-12-25T18:43:18.762802+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "jpjordan.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 12.76
+    },
+    {
+      "timestamp": "2026-12-25T18:43:19.962414+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@grantwhite.bsky.social",
+      "content_preview": "At this point the roster is so big they’re gonna need a whole stadium just for the group hero shot. Are we actually read",
+      "reason": "",
+      "duration_s": 13.96
     }
   ]
 }
