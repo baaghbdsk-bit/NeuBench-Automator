@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-25T15:02:01.366687+00:00",
+    "last_updated": "2026-12-25T16:02:22.292511+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7394,
-    "original_posts_attempted": 2263,
+    "total_cycles_executed": 7400,
+    "original_posts_attempted": 2265,
     "original_posts_succeeded": 349,
-    "replies_attempted": 1634,
+    "replies_attempted": 1635,
     "replies_succeeded": 110,
-    "reposts_attempted": 298,
+    "reposts_attempted": 299,
     "reposts_succeeded": 30,
-    "actions_skipped": 5697,
+    "actions_skipped": 5702,
     "failed_operations": 216,
-    "ai_generation_requests": 1885,
+    "ai_generation_requests": 1886,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-22T20:02:03.418463+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (3/3).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-22T20:02:08.142061+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-22T20:02:08.151132+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 4.01
-    },
-    {
-      "timestamp": "2026-12-22T20:02:08.161076+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 4.02
-    },
-    {
-      "timestamp": "2026-12-22T20:27:58.591850+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": true,
-      "target": "@manohladargis.bsky.social",
-      "content_preview": "Ah yes, communicating with other humans using zero adjectives and no imagination. What a thrilling future. What's the ov",
-      "reason": "",
-      "duration_s": 4.46
-    },
-    {
-      "timestamp": "2026-12-22T20:27:59.575294+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": true,
-      "target": "@frownt.bsky.social",
-      "content_preview": "Right? We are two weeks away from writers getting flagged by detectors just for using the word \"the.\" What’s your go-to ",
-      "reason": "",
-      "duration_s": 5.45
-    },
     {
       "timestamp": "2026-12-22T20:28:04.472458+00:00",
       "action_type": "bluesky_reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 3.74
+    },
+    {
+      "timestamp": "2026-12-25T16:02:06.208556+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-25T16:02:06.311482+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-25T16:02:17.890430+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "UK forecast for mild Christmas",
+      "content_preview": "I hate wearing a heavy winter coat just to go for a festive walk, so a sixteen-degree Christmas sounds honestly amazing.",
+      "reason": "",
+      "duration_s": 11.57
+    },
+    {
+      "timestamp": "2026-12-25T16:02:22.276894+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-25T16:02:22.284446+00:00",
+      "action_type": "quote_tweet",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unquoted trending tweet found",
+      "duration_s": 3.79
+    },
+    {
+      "timestamp": "2026-12-25T16:02:22.292486+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 3.8
     }
   ]
 }

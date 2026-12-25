@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:How Many Exposures Does a World Model Need? Learning Unseen Game Mechanics at Test Time",
     "bsky:All Quiet on the Neural Front: Language Models Do Not Report Injected Pain States",
     "li:How Touchscreens Actually Feel Your Finger: The Magic of Projected Capacitance",
     "bsky:What is a Logit? The Raw Scoring Engine Behind AI Predictions",
@@ -499,7 +498,8 @@
     "Context engineering over prompt tricks",
     "bsky:HBO Harry Potter boycott calls",
     "MCP servers in plain English",
-    "Monolith first for startups"
+    "Monolith first for startups",
+    "bsky:UK forecast for mild Christmas"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1371,7 +1371,8 @@
         "post:194325045e8f799c18104ab861964aae781d6f78e9ee1c440e70283aa2db4642",
         "post:a0f536ac18e324a6bcfc76c0abee6216cd1afb647b2e5d951c5c9235b43be418",
         "post:7ac22cb94f2731a8a9103fad72c50f1248d870a9e8f9071ffdf0ce88e2546890",
-        "post:eee8859fd0fa3fa3f08d7e66a2d58a7d4c48023488bc2edb2013c33ba84ca336"
+        "post:eee8859fd0fa3fa3f08d7e66a2d58a7d4c48023488bc2edb2013c33ba84ca336",
+        "post:f7329c24c4f33d5eab196e337f70824b931c467e4959b03e9afe085201e1ea8e"
       ],
       "pending": [
         {
