@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-25T16:02:22.292511+00:00",
+    "last_updated": "2026-12-25T17:02:03.587055+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7400,
-    "original_posts_attempted": 2265,
+    "total_cycles_executed": 7406,
+    "original_posts_attempted": 2267,
     "original_posts_succeeded": 349,
-    "replies_attempted": 1635,
+    "replies_attempted": 1637,
     "replies_succeeded": 110,
     "reposts_attempted": 299,
     "reposts_succeeded": 30,
-    "actions_skipped": 5702,
+    "actions_skipped": 5708,
     "failed_operations": 216,
-    "ai_generation_requests": 1886,
+    "ai_generation_requests": 1887,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-22T20:28:04.472458+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": true,
-      "target": "@wendyide.bsky.social",
-      "content_preview": "Already stressing about how many of these I still need to catch up on before January. What's the one movie everyone is p",
-      "reason": "",
-      "duration_s": 10.34
-    },
-    {
-      "timestamp": "2026-12-22T20:32:17.326038+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": true,
-      "target": "@decypress.bsky.social",
-      "content_preview": "Exactly, it’s just playing whack-a-mole with a thesaurus. What's the over/under on how fast the AI models just adapt and",
-      "reason": "",
-      "duration_s": 3.84
-    },
-    {
-      "timestamp": "2026-12-22T20:32:20.854408+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": true,
-      "target": "kirtfox.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 7.37
-    },
-    {
-      "timestamp": "2026-12-22T20:32:22.087199+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": true,
-      "target": "@wingedregent.bsky.social",
-      "content_preview": "Classic internet cycle of dropping a wild absolute statement, getting called out, and quietly stealth-editing it away. W",
-      "reason": "",
-      "duration_s": 8.61
-    },
-    {
-      "timestamp": "2026-12-22T20:32:27.767311+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": true,
-      "target": "@doublehelix.bsky.social",
-      "content_preview": "If I have to read \"delve,\" \"testament,\" or \"navigate\" one more time in an email, I'm going back to carrier pigeons. What",
-      "reason": "",
-      "duration_s": 14.29
-    },
-    {
-      "timestamp": "2026-12-22T20:41:29.061029+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": true,
-      "target": "@kirtfox.bsky.social",
-      "content_preview": "Honestly, half the trending tab right now feels like a reality show with way too many plot holes. Do you think people ac",
-      "reason": "",
-      "duration_s": 8.86
-    },
     {
       "timestamp": "2026-12-22T20:41:31.403222+00:00",
       "action_type": "bluesky_reply",
@@ -5011,6 +4951,66 @@
     },
     {
       "timestamp": "2026-12-25T16:02:22.292486+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 3.8
+    },
+    {
+      "timestamp": "2026-12-25T17:01:53.309098+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-25T17:01:53.326517+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-25T17:01:59.208112+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "OpenAI report on AI agent \"wedding\"",
+      "content_preview": "",
+      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
+      "duration_s": 5.86
+    },
+    {
+      "timestamp": "2026-12-25T17:02:03.573361+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-25T17:02:03.580290+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.79
+    },
+    {
+      "timestamp": "2026-12-25T17:02:03.587041+00:00",
       "action_type": "original_post",
       "status": "skipped",
       "is_dry_run": false,
