@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-25T05:13:48.435274+00:00",
+    "last_updated": "2026-12-25T06:02:07.299638+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7323,
-    "original_posts_attempted": 2241,
+    "total_cycles_executed": 7329,
+    "original_posts_attempted": 2243,
     "original_posts_succeeded": 349,
-    "replies_attempted": 1614,
+    "replies_attempted": 1616,
     "replies_succeeded": 110,
     "reposts_attempted": 296,
     "reposts_succeeded": 30,
-    "actions_skipped": 5629,
+    "actions_skipped": 5635,
     "failed_operations": 216,
-    "ai_generation_requests": 1874,
+    "ai_generation_requests": 1875,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-22T10:01:52.482537+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.68
-    },
-    {
-      "timestamp": "2026-12-22T10:01:52.488856+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 3.69
-    },
-    {
-      "timestamp": "2026-12-22T10:12:28.549116+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@angus.bsky.social",
-      "content_preview": "So basically our old emails and essays are going to be glowing like neon signs by next decade.\n\nAnyone actually changing",
-      "reason": "",
-      "duration_s": 7.59
-    },
-    {
-      "timestamp": "2026-12-22T10:12:29.723047+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "peter-butler.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 8.76
-    },
-    {
-      "timestamp": "2026-12-22T10:12:30.879808+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@spookycutewitch.bsky.social",
-      "content_preview": "Honestly fair, nothing screams \"I don't trust you\" quite like running a human's casual text through a glorified Magic 8-",
-      "reason": "",
-      "duration_s": 9.92
-    },
-    {
-      "timestamp": "2026-12-22T10:12:31.658844+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "posttim.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 10.7
-    },
     {
       "timestamp": "2026-12-22T11:02:00.974248+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 3.93
+    },
+    {
+      "timestamp": "2026-12-25T06:01:51.802077+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-25T06:01:51.831507+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-25T06:02:02.982872+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Meta glasses Dutch court case",
+      "content_preview": "",
+      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
+      "duration_s": 11.14
+    },
+    {
+      "timestamp": "2026-12-25T06:02:07.280854+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-25T06:02:07.290344+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.76
+    },
+    {
+      "timestamp": "2026-12-25T06:02:07.299623+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 3.77
     }
   ]
 }
