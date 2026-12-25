@@ -1104,6 +1104,15 @@
       "reposts": 0,
       "quotes": 0,
       "metrics_updated_at": "2026-12-25T01:20:30.930027+00:00"
+    },
+    {
+      "posted_at": "2026-12-25T03:02:05.375140+00:00",
+      "title": "HBO Harry Potter boycott calls",
+      "post_ref": "Post published to Bluesky successfully! (URI: at://did:plc:g63e3oxmiwmv24oviigzzbro/app.bsky.feed.post/3n5hmac7w2w2y)",
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "quotes": null
     }
   ],
   "profile_snapshot": {
