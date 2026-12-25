@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "li:Recursion vs. Iteration",
     "bsky:Sage-Taiyi: A Metacognitive Architecture for Scientific Discovery",
     "bsky:How Many Exposures Does a World Model Need? Learning Unseen Game Mechanics at Test Time",
     "bsky:All Quiet on the Neural Front: Language Models Do Not Report Injected Pain States",
@@ -499,7 +498,8 @@
     "bsky:Clint Eastwood dies at 96",
     "Breaking production lessons",
     "Context engineering over prompt tricks",
-    "bsky:HBO Harry Potter boycott calls"
+    "bsky:HBO Harry Potter boycott calls",
+    "MCP servers in plain English"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -935,7 +935,8 @@
     "10b3b88b8661f454b9df974adec0e0c7ec9dc248b7882bdd60ad1f1baca75a81",
     "17bdd7dc2441ee2abcbd5bc27f12dd8ae55e98c02b8d28eddd8706dddc5b12d9",
     "4ca50d7aa50e497ae4f3e8285ab378593142cbc77731a350d5dc3f3f1140592c",
-    "4aafb7f393e23806c31e1c430271a25d30702f471f132a0db4f2a67b3043646b"
+    "4aafb7f393e23806c31e1c430271a25d30702f471f132a0db4f2a67b3043646b",
+    "315a0e6258dc07a335bbd4b885c12e02a859d274b9016fd1fb8c314e3e84cf4d"
   ],
   "pending_x_actions": [],
   "platform_history": {
