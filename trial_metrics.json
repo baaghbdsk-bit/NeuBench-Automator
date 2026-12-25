@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-25T12:02:01.269126+00:00",
+    "last_updated": "2026-12-25T13:02:11.124179+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7370,
-    "original_posts_attempted": 2255,
+    "total_cycles_executed": 7376,
+    "original_posts_attempted": 2257,
     "original_posts_succeeded": 349,
-    "replies_attempted": 1626,
+    "replies_attempted": 1628,
     "replies_succeeded": 110,
     "reposts_attempted": 298,
     "reposts_succeeded": 30,
-    "actions_skipped": 5673,
+    "actions_skipped": 5679,
     "failed_operations": 216,
-    "ai_generation_requests": 1881,
+    "ai_generation_requests": 1882,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-22T17:02:47.400180+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-22T17:02:47.406339+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (3/3).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-22T17:04:04.046681+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/OpenAI/status/2135014448427565210",
-      "content_preview": "Another \"frontier\" model that somehow still hallucinates basic Python imports when I’m trying to ship on a Friday night.",
-      "reason": "",
-      "duration_s": 76.12
-    },
-    {
-      "timestamp": "2026-12-22T18:08:34.572270+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-22T18:08:34.593858+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-22T18:08:34.600900+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (3/3).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-22T18:08:39.134084+00:00",
       "action_type": "reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 4.71
+    },
+    {
+      "timestamp": "2026-12-25T13:02:01.281369+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-25T13:02:01.306979+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-25T13:02:06.157168+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Dutch Meta glasses court case",
+      "content_preview": "",
+      "reason": "weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
+      "duration_s": 4.84
+    },
+    {
+      "timestamp": "2026-12-25T13:02:11.104321+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-25T13:02:11.114042+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 4.07
+    },
+    {
+      "timestamp": "2026-12-25T13:02:11.124154+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 4.08
     }
   ]
 }
