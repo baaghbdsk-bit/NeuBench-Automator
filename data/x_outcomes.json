@@ -490,6 +490,16 @@
       "replies": null,
       "reposts": null,
       "profile_visits": null
+    },
+    {
+      "posted_at": "2026-12-25T05:02:36.911711+00:00",
+      "title": "Monolith first for startups",
+      "text": "I watched a seed-stage team spend 3 weeks debugging gRPC timeouts between four empty microservices before they even had 10 users.\n\nBuild a monolith until your deployment pipeline actually hurts. Distributed systems on day one is just LARPing at enterprise.",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
     }
   ]
 }

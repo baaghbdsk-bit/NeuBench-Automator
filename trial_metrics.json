@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-25T04:02:42.506218+00:00",
+    "last_updated": "2026-12-25T05:02:36.912659+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7311,
-    "original_posts_attempted": 2237,
-    "original_posts_succeeded": 348,
-    "replies_attempted": 1610,
+    "total_cycles_executed": 7317,
+    "original_posts_attempted": 2239,
+    "original_posts_succeeded": 349,
+    "replies_attempted": 1612,
     "replies_succeeded": 110,
     "reposts_attempted": 296,
     "reposts_succeeded": 30,
-    "actions_skipped": 5618,
+    "actions_skipped": 5623,
     "failed_operations": 216,
-    "ai_generation_requests": 1870,
+    "ai_generation_requests": 1873,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-22T08:01:54.585491+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky 17:30 IST slot",
-      "content_preview": "",
-      "reason": "Holding final Bluesky slot (2/3) for ~17:30 IST.",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-22T08:01:59.331443+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-22T08:01:59.339902+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 3.99
-    },
-    {
-      "timestamp": "2026-12-22T08:01:59.349817+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 4.0
-    },
-    {
-      "timestamp": "2026-12-22T09:02:38.679686+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-22T09:02:38.696616+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-22T09:02:38.702711+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "I stopped pasting schemas into chat yesterday and wired up a local MCP server instead. Context stays fresh, but my token",
       "reason": "",
       "duration_s": 34.43
+    },
+    {
+      "timestamp": "2026-12-25T05:01:59.874832+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Applied AI vs ML Engineer",
+      "content_preview": "",
+      "reason": "weak voice 5/10: {'pov': 2, 'stakes': 1, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
+      "duration_s": 3.16
+    },
+    {
+      "timestamp": "2026-12-25T05:01:59.897660+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-25T05:02:06.061454+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Meta glasses Dutch court case",
+      "content_preview": "",
+      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
+      "duration_s": 6.16
+    },
+    {
+      "timestamp": "2026-12-25T05:02:10.711510+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-25T05:02:10.730768+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 4.07
+    },
+    {
+      "timestamp": "2026-12-25T05:02:36.904175+00:00",
+      "action_type": "original_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Monolith first for startups",
+      "content_preview": "I watched a seed-stage team spend 3 weeks debugging gRPC timeouts between four empty microservices before they even had ",
+      "reason": "",
+      "duration_s": 30.24
     }
   ]
 }
