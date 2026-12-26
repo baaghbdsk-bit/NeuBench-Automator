@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-26T17:01:57.176400+00:00",
+    "last_updated": "2026-12-26T17:40:44.452153+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7573,
+    "total_cycles_executed": 7579,
     "original_posts_attempted": 2314,
     "original_posts_succeeded": 353,
     "replies_attempted": 1676,
     "replies_succeeded": 114,
     "reposts_attempted": 306,
     "reposts_succeeded": 33,
-    "actions_skipped": 5850,
+    "actions_skipped": 5853,
     "failed_operations": 216,
     "ai_generation_requests": 1915,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-23T18:59:40.651264+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "jmrivera.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 4.44
-    },
-    {
-      "timestamp": "2026-12-23T18:59:41.524778+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@discussingfilm.net",
-      "content_preview": "Honestly that's the only way a massive crossover doesn't completely swallow up everyone's individual style. Are you hype",
-      "reason": "",
-      "duration_s": 5.31
-    },
-    {
-      "timestamp": "2026-12-23T18:59:45.697633+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@brunodias.dev",
-      "content_preview": "At this rate we're just testing how well an AI understands 2023 internet culture on an infinite loop. Are we ever going ",
-      "reason": "",
-      "duration_s": 9.48
-    },
-    {
-      "timestamp": "2026-12-23T19:01:51.227386+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-23T19:01:51.369231+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-23T19:01:51.640856+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky varied daily target",
-      "content_preview": "",
-      "reason": "Bluesky varied daily target reached (1/1).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-23T19:01:55.877580+00:00",
       "action_type": "reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 3.9
+    },
+    {
+      "timestamp": "2026-12-26T17:40:29.410981+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "jtp.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 6.52
+    },
+    {
+      "timestamp": "2026-12-26T17:40:30.070245+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "jpjordan.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 7.18
+    },
+    {
+      "timestamp": "2026-12-26T17:40:34.710773+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@sharonk.bsky.social",
+      "content_preview": "Now I'm just picturing the Avengers trying to navigate British pub culture after saving the universe. What's the most ra",
+      "reason": "",
+      "duration_s": 11.82
+    },
+    {
+      "timestamp": "2026-12-26T17:40:38.581768+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "kalina2hu.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 15.69
+    },
+    {
+      "timestamp": "2026-12-26T17:40:39.577598+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@icysedgwick.bsky.social",
+      "content_preview": "Still convinced Boxing Day is about hiding from leftover turkey in a blanket fort, but folklore makes it sound way more ",
+      "reason": "",
+      "duration_s": 16.69
+    },
+    {
+      "timestamp": "2026-12-26T17:40:44.452135+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@mwdooley.bsky.social",
+      "content_preview": "Terriers is the gold standard for this. Every time I rewatch it I get mad all over again that it didn’t get a second sea",
+      "reason": "",
+      "duration_s": 21.56
     }
   ]
 }
