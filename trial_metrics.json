@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-26T21:01:54.999248+00:00",
+    "last_updated": "2026-12-26T21:33:27.914105+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7595,
-    "original_posts_attempted": 2318,
+    "total_cycles_executed": 7599,
+    "original_posts_attempted": 2319,
     "original_posts_succeeded": 353,
-    "replies_attempted": 1679,
+    "replies_attempted": 1680,
     "replies_succeeded": 114,
     "reposts_attempted": 307,
     "reposts_succeeded": 33,
-    "actions_skipped": 5869,
+    "actions_skipped": 5873,
     "failed_operations": 216,
     "ai_generation_requests": 1915,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-23T22:01:58.099829+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-23T22:01:58.108050+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 4.02
-    },
-    {
-      "timestamp": "2026-12-23T22:01:58.116706+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 4.03
-    },
-    {
-      "timestamp": "2026-12-23T22:42:22.411429+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-23T22:42:22.434419+00:00",
       "action_type": "linkedin_post",
@@ -5011,6 +4971,46 @@
     },
     {
       "timestamp": "2026-12-26T21:01:54.999220+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "Total daily limit reached (21/20).",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-26T21:33:27.276632+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Total daily cap",
+      "content_preview": "",
+      "reason": "Total daily limit reached (21/20).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-26T21:33:27.292515+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Total daily cap",
+      "content_preview": "",
+      "reason": "Total daily limit reached (21/20).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-26T21:33:27.301913+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Total daily cap",
+      "content_preview": "",
+      "reason": "Total daily limit reached (21/20).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-26T21:33:27.914069+00:00",
       "action_type": "reply",
       "status": "skipped",
       "is_dry_run": false,
