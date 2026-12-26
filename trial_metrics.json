@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-26T02:02:02.123602+00:00",
+    "last_updated": "2026-12-26T03:02:42.494069+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7475,
-    "original_posts_attempted": 2285,
+    "total_cycles_executed": 7479,
+    "original_posts_attempted": 2286,
     "original_posts_succeeded": 350,
-    "replies_attempted": 1653,
-    "replies_succeeded": 111,
+    "replies_attempted": 1654,
+    "replies_succeeded": 112,
     "reposts_attempted": 301,
     "reposts_succeeded": 31,
-    "actions_skipped": 5765,
+    "actions_skipped": 5768,
     "failed_operations": 216,
-    "ai_generation_requests": 1899,
+    "ai_generation_requests": 1901,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-23T05:02:00.319368+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky 17:30 IST slot",
-      "content_preview": "",
-      "reason": "Holding final Bluesky slot (0/1) for ~17:30 IST.",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-23T05:02:05.121534+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-23T05:02:05.131788+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 4.08
-    },
-    {
-      "timestamp": "2026-12-23T05:02:05.141208+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 4.09
-    },
     {
       "timestamp": "2026-12-23T05:24:39.644607+00:00",
       "action_type": "original_post",
@@ -5018,6 +4978,46 @@
       "content_preview": "",
       "reason": "weak voice 5/10: {'pov': 1, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
       "duration_s": 9.44
+    },
+    {
+      "timestamp": "2026-12-26T03:02:06.115831+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Senior dev reality check",
+      "content_preview": "",
+      "reason": "weak voice 2/10: {'pov': 0, 'stakes': 0, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
+      "duration_s": 1.58
+    },
+    {
+      "timestamp": "2026-12-26T03:02:06.131915+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-26T03:02:06.137864+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky 17:30 IST slot",
+      "content_preview": "",
+      "reason": "Holding final Bluesky slot (1/2) for ~17:30 IST.",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-26T03:02:42.494034+00:00",
+      "action_type": "reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "https://x.com/paulg/status/2135469396973769097",
+      "content_preview": "Wait till you find out he just used Claude 3.5 Sonnet to write it.",
+      "reason": "",
+      "duration_s": 35.86
     }
   ]
 }
