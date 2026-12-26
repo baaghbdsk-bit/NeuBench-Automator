@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-25T17:58:58.232057+00:00",
+  "last_success_at": "2026-12-26T17:00:26.790056+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1740,6 +1740,17 @@
       "posted_at": "2026-12-25T17:58:58.232057+00:00",
       "post_urn": "urn:li:share:7542287788357062656",
       "visual_format": "text_only"
+    },
+    {
+      "topic_key": "title:5d99b37c5737a300d6520dc452b7937d",
+      "title": "Monolith vs. Microservices for a new startup: which do you pick?",
+      "url": "",
+      "content_hash": "e32085434d5936d2fd1aa74cb724dff4",
+      "opener": "Should a new startup build a monolith or microservices?",
+      "status": "success",
+      "posted_at": "2026-12-26T17:00:26.790056+00:00",
+      "post_urn": "urn:li:share:7542635447940890624",
+      "visual_format": "text_only"
     }
   ],
   "posted_titles": [
@@ -1900,6 +1911,7 @@
     "li:What is an Applied AI Engineer? (The most in-demand role for devs right now)",
     "li:5 AI tools that can change how you work in 2027 (grouped by real job task)",
     "li:Monolith vs. Microservices for a new startup: which do you pick?",
-    "li:You upload a photo to Instagram: where does it actually go?"
+    "li:You upload a photo to Instagram: where does it actually go?",
+    "li:Monolith vs. Microservices for a new startup: which do you pick?"
   ]
 }

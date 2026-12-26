@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-26T16:03:07.111842+00:00",
+    "last_updated": "2026-12-26T17:00:26.805052+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7566,
+    "total_cycles_executed": 7567,
     "original_posts_attempted": 2312,
     "original_posts_succeeded": 353,
     "replies_attempted": 1674,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 33,
     "actions_skipped": 5844,
     "failed_operations": 216,
-    "ai_generation_requests": 1914,
+    "ai_generation_requests": 1915,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-23T18:02:00.463844+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-23T18:02:00.469483+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "Easy to say when your entire business model is just wrapping Hugging Face in a cozy little GUI for Mac users.",
       "reason": "",
       "duration_s": 44.21
+    },
+    {
+      "timestamp": "2026-12-26T17:00:26.805022+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "Should a new startup build a monolith or microservices?\n\nWhen you are launching a new product, everyone talks about micr",
+      "reason": "",
+      "duration_s": 14.83
     }
   ]
 }
