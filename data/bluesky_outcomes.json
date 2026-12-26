@@ -1134,6 +1134,15 @@
       "reposts": 0,
       "quotes": 0,
       "metrics_updated_at": "2026-12-25T18:43:20.512104+00:00"
+    },
+    {
+      "posted_at": "2026-12-26T01:02:05.550271+00:00",
+      "title": "OpenAI report on AI agent \"wedding\"",
+      "post_ref": "Post published to Bluesky successfully! (URI: at://did:plc:g63e3oxmiwmv24oviigzzbro/app.bsky.feed.post/3n5jvynghr42i)",
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "quotes": null
     }
   ],
   "profile_snapshot": {

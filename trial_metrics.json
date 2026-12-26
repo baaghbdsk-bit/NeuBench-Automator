@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-26T00:02:32.129634+00:00",
+    "last_updated": "2026-12-26T01:02:12.960820+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7457,
-    "original_posts_attempted": 2281,
+    "total_cycles_executed": 7463,
+    "original_posts_attempted": 2283,
     "original_posts_succeeded": 350,
-    "replies_attempted": 1649,
+    "replies_attempted": 1651,
     "replies_succeeded": 111,
     "reposts_attempted": 301,
     "reposts_succeeded": 31,
-    "actions_skipped": 5751,
+    "actions_skipped": 5756,
     "failed_operations": 216,
-    "ai_generation_requests": 1894,
+    "ai_generation_requests": 1897,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-23T02:01:40.189388+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky 17:30 IST slot",
-      "content_preview": "",
-      "reason": "Holding final Bluesky slot (0/1) for ~17:30 IST.",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-23T02:01:44.251344+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-23T02:01:44.258386+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.64
-    },
-    {
-      "timestamp": "2026-12-23T02:01:44.266115+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 3.65
-    },
-    {
-      "timestamp": "2026-12-23T03:02:04.419859+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "",
-      "content_preview": "",
-      "reason": "All candidate and fallback topics are sensitive or already posted",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-23T03:02:04.443336+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-23T03:02:04.452376+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "I watched a junior dev burn 300 one-click applications last week and get zero callbacks. When he cut it to 15 targeted e",
       "reason": "",
       "duration_s": 30.76
+    },
+    {
+      "timestamp": "2026-12-26T01:02:00.832898+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "What happens when you hit Enter on a URL",
+      "content_preview": "",
+      "reason": "weak voice 3/10: {'pov': 0, 'stakes': 1, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
+      "duration_s": 5.69
+    },
+    {
+      "timestamp": "2026-12-26T01:02:00.877321+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-26T01:02:05.541573+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "OpenAI report on AI agent \"wedding\"",
+      "content_preview": "I honestly think these agent \"wedding\" reports are just devs getting carried away with vibes instead of actual breakthro",
+      "reason": "",
+      "duration_s": 4.64
+    },
+    {
+      "timestamp": "2026-12-26T01:02:10.493347+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-26T01:02:10.653508+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 4.42
+    },
+    {
+      "timestamp": "2026-12-26T01:02:12.960789+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "AI tools that save time in 2027",
+      "content_preview": "",
+      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 1, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
+      "duration_s": 6.73
     }
   ]
 }

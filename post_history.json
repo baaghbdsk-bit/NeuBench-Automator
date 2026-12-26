@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:What is a Logit? The Raw Scoring Engine Behind AI Predictions",
     "li:Unpacking AI Context Windows: How Long-Context LLMs Read Entire Books",
     "bsky:Cyberattacks threaten to make open-source AI a little less open, Hugging Face exec warns",
     "bsky:How Self-Driving Cars See the Road",
@@ -499,7 +498,8 @@
     "Monolith first for startups",
     "bsky:UK forecast for mild Christmas",
     "bsky:LetterboxdFriday movie shares",
-    "Easy Apply fatigue"
+    "Easy Apply fatigue",
+    "bsky:OpenAI report on AI agent \"wedding\""
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1376,7 +1376,8 @@
         "post:7ac22cb94f2731a8a9103fad72c50f1248d870a9e8f9071ffdf0ce88e2546890",
         "post:eee8859fd0fa3fa3f08d7e66a2d58a7d4c48023488bc2edb2013c33ba84ca336",
         "post:f7329c24c4f33d5eab196e337f70824b931c467e4959b03e9afe085201e1ea8e",
-        "post:b94d4b026f4f9cdb85c64ccb107774939c4b8c9dfbf03e485a070494e5a57669"
+        "post:b94d4b026f4f9cdb85c64ccb107774939c4b8c9dfbf03e485a070494e5a57669",
+        "post:576b11602f63be323107ae066459dbea7fa8c676961443f141e60a5108c409eb"
       ],
       "pending": [
         {
