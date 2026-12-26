@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "li:How Touchscreens Actually Feel Your Finger: The Magic of Projected Capacitance",
     "bsky:What is a Logit? The Raw Scoring Engine Behind AI Predictions",
     "li:Unpacking AI Context Windows: How Long-Context LLMs Read Entire Books",
     "bsky:Cyberattacks threaten to make open-source AI a little less open, Hugging Face exec warns",
@@ -499,7 +498,8 @@
     "MCP servers in plain English",
     "Monolith first for startups",
     "bsky:UK forecast for mild Christmas",
-    "bsky:LetterboxdFriday movie shares"
+    "bsky:LetterboxdFriday movie shares",
+    "Easy Apply fatigue"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -939,7 +939,8 @@
     "4ca50d7aa50e497ae4f3e8285ab378593142cbc77731a350d5dc3f3f1140592c",
     "4aafb7f393e23806c31e1c430271a25d30702f471f132a0db4f2a67b3043646b",
     "315a0e6258dc07a335bbd4b885c12e02a859d274b9016fd1fb8c314e3e84cf4d",
-    "1145b7a332e018d258b97e8636deee1ef62b1ccecf898d19e8f61d8130f47ed2"
+    "1145b7a332e018d258b97e8636deee1ef62b1ccecf898d19e8f61d8130f47ed2",
+    "8563d4b722cf4a0aab5291379c0b9b1448f67521d13754649dca5c2b25e23b70"
   ],
   "pending_x_actions": [],
   "platform_history": {
