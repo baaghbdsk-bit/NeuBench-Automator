@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-26T18:01:42.157279+00:00",
+    "last_updated": "2026-12-26T19:02:08.028537+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7583,
-    "original_posts_attempted": 2315,
+    "total_cycles_executed": 7587,
+    "original_posts_attempted": 2316,
     "original_posts_succeeded": 353,
-    "replies_attempted": 1677,
+    "replies_attempted": 1678,
     "replies_succeeded": 114,
     "reposts_attempted": 306,
     "reposts_succeeded": 33,
-    "actions_skipped": 5857,
+    "actions_skipped": 5861,
     "failed_operations": 216,
     "ai_generation_requests": 1915,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-23T20:01:48.079323+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-23T20:01:48.085771+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky varied daily target",
-      "content_preview": "",
-      "reason": "Bluesky varied daily target reached (1/1).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-23T20:01:52.472275+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-23T20:01:52.478803+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 3.84
-    },
     {
       "timestamp": "2026-12-23T20:01:52.484907+00:00",
       "action_type": "original_post",
@@ -5018,6 +4978,46 @@
       "content_preview": "",
       "reason": "Total daily limit reached (21/20).",
       "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-26T19:02:07.335573+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Total daily cap",
+      "content_preview": "",
+      "reason": "Total daily limit reached (21/20).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-26T19:02:07.353732+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Total daily cap",
+      "content_preview": "",
+      "reason": "Total daily limit reached (21/20).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-26T19:02:07.362924+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Total daily cap",
+      "content_preview": "",
+      "reason": "Total daily limit reached (21/20).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-26T19:02:08.028511+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "Total daily limit reached (21/20).",
+      "duration_s": 0.01
     }
   ]
 }
