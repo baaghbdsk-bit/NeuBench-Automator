@@ -530,6 +530,16 @@
       "replies": null,
       "reposts": null,
       "profile_visits": null
+    },
+    {
+      "posted_at": "2026-12-26T06:02:24.349148+00:00",
+      "title": "DSA sheet choice paralysis",
+      "text": "I watched a junior dev switch between 5 different DSA sheets every week for a month and solve zero hard problems.\n\nSticking to one mediocre list until you actually build pattern memory beats collecting curated GitHub repos every time.\n\nWhich sheet are you abandoning today?",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
     }
   ]
 }

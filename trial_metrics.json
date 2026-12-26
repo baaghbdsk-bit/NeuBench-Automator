@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-26T05:12:11.749860+00:00",
+    "last_updated": "2026-12-26T06:02:28.924831+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7497,
-    "original_posts_attempted": 2292,
-    "original_posts_succeeded": 352,
-    "replies_attempted": 1659,
+    "total_cycles_executed": 7503,
+    "original_posts_attempted": 2294,
+    "original_posts_succeeded": 353,
+    "replies_attempted": 1661,
     "replies_succeeded": 112,
     "reposts_attempted": 302,
     "reposts_succeeded": 31,
-    "actions_skipped": 5784,
+    "actions_skipped": 5789,
     "failed_operations": 216,
-    "ai_generation_requests": 1907,
+    "ai_generation_requests": 1908,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-23T08:02:36.237254+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky 17:30 IST slot",
-      "content_preview": "",
-      "reason": "Holding final Bluesky slot (0/1) for ~17:30 IST.",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-23T08:02:40.706497+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-23T08:02:40.713166+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 3.8
-    },
-    {
-      "timestamp": "2026-12-23T08:03:05.037294+00:00",
-      "action_type": "original_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "AI product engineer edge",
-      "content_preview": "I watched a senior full-stack dev spend three days trying to make a token stream feel snappy over a flaky SSE connection",
-      "reason": "",
-      "duration_s": 28.13
-    },
-    {
-      "timestamp": "2026-12-23T09:02:21.544070+00:00",
-      "action_type": "original_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "API design habits interviewers love",
-      "content_preview": "Good APIs explain why they failed.\n\nIf a request fails, return a clear message instead of a generic error. It saves fron",
-      "reason": "",
-      "duration_s": 23.48
-    },
-    {
-      "timestamp": "2026-12-23T09:02:21.574234+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-23T09:02:21.582832+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "first line is a question, not a claim; weak voice 4/10: {'pov': 0, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
       "duration_s": 6.36
+    },
+    {
+      "timestamp": "2026-12-26T06:02:24.339489+00:00",
+      "action_type": "original_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "DSA sheet choice paralysis",
+      "content_preview": "I watched a junior dev switch between 5 different DSA sheets every week for a month and solve zero hard problems.\n\nStick",
+      "reason": "",
+      "duration_s": 31.68
+    },
+    {
+      "timestamp": "2026-12-26T06:02:24.370090+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-26T06:02:24.378659+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky 17:30 IST slot",
+      "content_preview": "",
+      "reason": "Holding final Bluesky slot (1/2) for ~17:30 IST.",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-26T06:02:28.907214+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-26T06:02:28.915851+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.85
+    },
+    {
+      "timestamp": "2026-12-26T06:02:28.924810+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 3.86
     }
   ]
 }
