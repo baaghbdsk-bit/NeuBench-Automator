@@ -1043,7 +1043,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-26T01:10:56.202941+00:00"
+      "metrics_updated_at": "2026-12-26T09:57:35.217692+00:00"
     },
     {
       "posted_at": "2026-12-22T00:02:07.210261+00:00",
@@ -1053,7 +1053,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-26T01:10:56.202941+00:00"
+      "metrics_updated_at": "2026-12-26T09:57:35.217692+00:00"
     },
     {
       "posted_at": "2026-12-22T00:14:00.493141+00:00",
@@ -1063,7 +1063,7 @@
       "replies": 0,
       "reposts": 1,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-26T01:10:56.202941+00:00"
+      "metrics_updated_at": "2026-12-26T09:57:35.217692+00:00"
     },
     {
       "posted_at": "2026-12-22T11:02:04.296591+00:00",
@@ -1073,7 +1073,7 @@
       "replies": 0,
       "reposts": 1,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-26T01:10:56.202941+00:00"
+      "metrics_updated_at": "2026-12-26T09:57:35.217692+00:00"
     },
     {
       "posted_at": "2026-12-23T11:02:48.045958+00:00",
@@ -1083,7 +1083,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-26T01:10:56.202941+00:00"
+      "metrics_updated_at": "2026-12-26T09:57:35.217692+00:00"
     },
     {
       "posted_at": "2026-12-24T00:03:00.157106+00:00",
@@ -1093,7 +1093,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-26T01:10:56.202941+00:00"
+      "metrics_updated_at": "2026-12-26T09:57:35.217692+00:00"
     },
     {
       "posted_at": "2026-12-24T11:02:36.954184+00:00",
@@ -1103,7 +1103,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-26T01:10:56.202941+00:00"
+      "metrics_updated_at": "2026-12-26T09:57:35.217692+00:00"
     },
     {
       "posted_at": "2026-12-25T03:02:05.375140+00:00",
@@ -1113,7 +1113,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-26T01:10:56.202941+00:00"
+      "metrics_updated_at": "2026-12-26T09:57:35.217692+00:00"
     },
     {
       "posted_at": "2026-12-25T16:02:17.897637+00:00",
@@ -1123,7 +1123,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-26T01:10:56.202941+00:00"
+      "metrics_updated_at": "2026-12-26T09:57:35.217692+00:00"
     },
     {
       "posted_at": "2026-12-25T18:02:25.863193+00:00",
@@ -1133,7 +1133,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-26T01:10:56.202941+00:00"
+      "metrics_updated_at": "2026-12-26T09:57:35.217692+00:00"
     },
     {
       "posted_at": "2026-12-26T01:02:05.550271+00:00",
@@ -1143,14 +1143,14 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-26T01:10:56.202941+00:00"
+      "metrics_updated_at": "2026-12-26T09:57:35.217692+00:00"
     }
   ],
   "profile_snapshot": {
-    "captured_at": "2026-12-26T01:10:56.202941+00:00",
+    "captured_at": "2026-12-26T09:57:35.217692+00:00",
     "handle": "neubench.bsky.social",
     "followers": 30,
     "following": 19,
-    "posts": 747
+    "posts": 749
   }
 }
