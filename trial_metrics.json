@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-26T05:02:21.759584+00:00",
+    "last_updated": "2026-12-26T05:12:11.749860+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7491,
-    "original_posts_attempted": 2290,
-    "original_posts_succeeded": 351,
-    "replies_attempted": 1657,
+    "total_cycles_executed": 7497,
+    "original_posts_attempted": 2292,
+    "original_posts_succeeded": 352,
+    "replies_attempted": 1659,
     "replies_succeeded": 112,
     "reposts_attempted": 302,
     "reposts_succeeded": 31,
-    "actions_skipped": 5779,
+    "actions_skipped": 5784,
     "failed_operations": 216,
-    "ai_generation_requests": 1905,
+    "ai_generation_requests": 1907,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-23T07:02:01.902986+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky 17:30 IST slot",
-      "content_preview": "",
-      "reason": "Holding final Bluesky slot (0/1) for ~17:30 IST.",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-23T07:02:06.627636+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-23T07:02:06.636371+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 4.01
-    },
-    {
-      "timestamp": "2026-12-23T07:02:13.008757+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "AI tools that save time in 2027",
-      "content_preview": "",
-      "reason": "weak voice 5/10: {'pov': 1, 'stakes': 1, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
-      "duration_s": 10.38
-    },
-    {
-      "timestamp": "2026-12-23T08:02:35.699025+00:00",
-      "action_type": "original_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "Skills that jump your salary band",
-      "content_preview": "I watched a junior dev jump two bands simply by learning how to trace SQL queries and write clear post-mortems instead o",
-      "reason": "",
-      "duration_s": 29.99
-    },
-    {
-      "timestamp": "2026-12-23T08:02:36.230391+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-23T08:02:36.237254+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "weak voice 5/10: {'pov': 0, 'stakes': 1, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
       "duration_s": 7.23
+    },
+    {
+      "timestamp": "2026-12-26T05:12:04.517235+00:00",
+      "action_type": "original_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "30-second project pitch",
+      "content_preview": "I stop candidates when their project pitches ramble.\n\nIf you can't state the bottleneck, like latency or cost, you're ju",
+      "reason": "",
+      "duration_s": 24.59
+    },
+    {
+      "timestamp": "2026-12-26T05:12:04.579308+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-26T05:12:04.618463+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky 17:30 IST slot",
+      "content_preview": "",
+      "reason": "Holding final Bluesky slot (1/2) for ~17:30 IST.",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-26T05:12:09.253832+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-26T05:12:09.264989+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.87
+    },
+    {
+      "timestamp": "2026-12-26T05:12:11.749821+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "What happens when you hit Enter on a URL",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim; weak voice 4/10: {'pov': 0, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
+      "duration_s": 6.36
     }
   ]
 }

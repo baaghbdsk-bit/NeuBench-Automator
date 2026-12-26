@@ -520,6 +520,16 @@
       "replies": null,
       "reposts": null,
       "profile_visits": null
+    },
+    {
+      "posted_at": "2026-12-26T05:12:04.539341+00:00",
+      "title": "30-second project pitch",
+      "text": "I stop candidates when their project pitches ramble.\n\nIf you can't state the bottleneck, like latency or cost, you're just building wrappers. Most pitches are databases with an LLM slapped.",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
     }
   ]
 }

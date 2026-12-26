@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:Cyberattacks threaten to make open-source AI a little less open, Hugging Face exec warns",
     "bsky:How Self-Driving Cars See the Road",
     "bsky:SWAM: Scaling World Action Models with Cross-Modal Alignment",
     "bsky:How the Internet Actually Works",
@@ -499,7 +498,8 @@
     "bsky:LetterboxdFriday movie shares",
     "Easy Apply fatigue",
     "bsky:OpenAI report on AI agent \"wedding\"",
-    "Saying no to buzzword resumes"
+    "Saying no to buzzword resumes",
+    "30-second project pitch"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -942,7 +942,8 @@
     "315a0e6258dc07a335bbd4b885c12e02a859d274b9016fd1fb8c314e3e84cf4d",
     "1145b7a332e018d258b97e8636deee1ef62b1ccecf898d19e8f61d8130f47ed2",
     "8563d4b722cf4a0aab5291379c0b9b1448f67521d13754649dca5c2b25e23b70",
-    "22378302c07ddb8257ab6dfc4967b953c488707de065cc297402087ee0c61575"
+    "22378302c07ddb8257ab6dfc4967b953c488707de065cc297402087ee0c61575",
+    "a2d6b06cd408e2e5cc22bf6e48a23bcd9602366df7eb84bc94351cc1dd88b187"
   ],
   "pending_x_actions": [],
   "platform_history": {
