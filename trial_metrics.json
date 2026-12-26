@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-26T21:33:27.914105+00:00",
+    "last_updated": "2026-12-26T21:49:53.605801+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7599,
+    "total_cycles_executed": 7605,
     "original_posts_attempted": 2319,
     "original_posts_succeeded": 353,
     "replies_attempted": 1680,
     "replies_succeeded": 114,
     "reposts_attempted": 307,
     "reposts_succeeded": 33,
-    "actions_skipped": 5873,
+    "actions_skipped": 5877,
     "failed_operations": 216,
     "ai_generation_requests": 1915,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-23T22:42:22.434419+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-23T22:42:22.443073+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky varied daily target",
-      "content_preview": "",
-      "reason": "Bluesky varied daily target reached (1/1).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-23T22:42:27.071586+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-23T22:42:27.079602+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.92
-    },
-    {
-      "timestamp": "2026-12-23T22:42:27.088172+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 3.93
-    },
-    {
-      "timestamp": "2026-12-23T23:02:22.505972+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-23T23:02:22.521141+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "Total daily limit reached (21/20).",
       "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-26T21:49:48.961467+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "jtp.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 3.37
+    },
+    {
+      "timestamp": "2026-12-26T21:49:49.687874+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "lizstar.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 4.09
+    },
+    {
+      "timestamp": "2026-12-26T21:49:50.429288+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "crushbort.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 4.83
+    },
+    {
+      "timestamp": "2026-12-26T21:49:51.424985+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "jpjordan.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 5.83
+    },
+    {
+      "timestamp": "2026-12-26T21:49:52.559224+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@popbase.tv",
+      "content_preview": "Of course Eggers went and made the scariest werewolf movie ever made right out of the gate. Are we ready for a two-hour ",
+      "reason": "",
+      "duration_s": 6.96
+    },
+    {
+      "timestamp": "2026-12-26T21:49:53.605779+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@brianimator.bsky.social",
+      "content_preview": "Honestly just put me in the mud and give me whatever terrifying Slavic folklore he’s cooking up.\n\nAre we thinking slow-b",
+      "reason": "",
+      "duration_s": 8.01
     }
   ]
 }
