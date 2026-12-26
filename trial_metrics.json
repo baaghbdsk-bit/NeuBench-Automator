@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-26T07:03:03.668681+00:00",
+    "last_updated": "2026-12-26T08:02:50.431320+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7507,
-    "original_posts_attempted": 2295,
+    "total_cycles_executed": 7511,
+    "original_posts_attempted": 2296,
     "original_posts_succeeded": 353,
     "replies_attempted": 1662,
     "replies_succeeded": 113,
-    "reposts_attempted": 302,
-    "reposts_succeeded": 31,
-    "actions_skipped": 5792,
+    "reposts_attempted": 303,
+    "reposts_succeeded": 32,
+    "actions_skipped": 5795,
     "failed_operations": 216,
-    "ai_generation_requests": 1909,
+    "ai_generation_requests": 1910,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-23T09:58:15.416388+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "brunodias.dev",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 3.9
-    },
-    {
-      "timestamp": "2026-12-23T09:58:22.886808+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@shewithcapitalv.bsky.social",
-      "content_preview": "Play Misty For Me is genuinely terrifying in a way you totally don't expect from him. What's your absolute favorite out-",
-      "reason": "",
-      "duration_s": 11.37
-    },
-    {
-      "timestamp": "2026-12-23T09:58:23.784020+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "hbsj.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 12.26
-    },
-    {
-      "timestamp": "2026-12-23T09:58:25.799920+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "helenintgarden.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 14.28
-    },
     {
       "timestamp": "2026-12-23T09:58:28.910937+00:00",
       "action_type": "bluesky_reply",
@@ -5018,6 +4978,46 @@
       "content_preview": "Can't wait to watch it spend $42 in API calls to accidentally delete my entire node_modules folder because a tooltip pop",
       "reason": "",
       "duration_s": 41.21
+    },
+    {
+      "timestamp": "2026-12-26T08:02:09.385047+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-26T08:02:09.400495+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-26T08:02:09.407094+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky 17:30 IST slot",
+      "content_preview": "",
+      "reason": "Holding final Bluesky slot (1/2) for ~17:30 IST.",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-26T08:02:50.431284+00:00",
+      "action_type": "quote_tweet",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "https://x.com/sama/status/2135018874408239401",
+      "content_preview": "Bro dropped a cinematic trailer for a model that'll still hallucinate python imports by line 4",
+      "reason": "",
+      "duration_s": 40.5
     }
   ]
 }
