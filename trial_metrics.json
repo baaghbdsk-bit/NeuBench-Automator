@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-26T22:01:58.526585+00:00",
+    "last_updated": "2026-12-26T23:01:54.307912+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7609,
-    "original_posts_attempted": 2320,
+    "total_cycles_executed": 7613,
+    "original_posts_attempted": 2321,
     "original_posts_succeeded": 353,
-    "replies_attempted": 1681,
+    "replies_attempted": 1682,
     "replies_succeeded": 114,
     "reposts_attempted": 307,
     "reposts_succeeded": 33,
-    "actions_skipped": 5881,
+    "actions_skipped": 5885,
     "failed_operations": 216,
     "ai_generation_requests": 1915,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-24T00:02:56.777036+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-24T00:03:00.151153+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "Russo brothers on Avengers: Doomsday",
-      "content_preview": "Honestly exhausting trying to keep track of every director who ever touched the MCU coming back for this. At some point ",
-      "reason": "",
-      "duration_s": 3.37
-    },
-    {
-      "timestamp": "2026-12-24T00:03:47.691574+00:00",
-      "action_type": "quote_tweet",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/OpenAI/status/2135793003688288338",
-      "content_preview": "Naming your proprietary weight-slop after a 2011 Minecraft server plugin is peak 2026 marketing",
-      "reason": "",
-      "duration_s": 46.94
-    },
-    {
-      "timestamp": "2026-12-24T01:02:03.990183+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Why small side projects beat huge plans",
-      "content_preview": "",
-      "reason": "weak voice 4/10: {'pov': 0, 'stakes': 1, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
-      "duration_s": 4.68
-    },
     {
       "timestamp": "2026-12-24T01:02:04.012471+00:00",
       "action_type": "linkedin_post",
@@ -5011,6 +4971,46 @@
     },
     {
       "timestamp": "2026-12-26T22:01:58.526549+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "Total daily limit reached (23/20).",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-26T23:01:53.580789+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Total daily cap",
+      "content_preview": "",
+      "reason": "Total daily limit reached (23/20).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-26T23:01:53.592194+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Total daily cap",
+      "content_preview": "",
+      "reason": "Total daily limit reached (23/20).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-26T23:01:53.600543+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Total daily cap",
+      "content_preview": "",
+      "reason": "Total daily limit reached (23/20).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-26T23:01:54.307894+00:00",
       "action_type": "reply",
       "status": "skipped",
       "is_dry_run": false,
