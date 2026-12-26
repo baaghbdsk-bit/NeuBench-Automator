@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:SWAM: Scaling World Action Models with Cross-Modal Alignment",
     "bsky:How the Internet Actually Works",
     "li:B-Tree vs. LSM-Tree: How Databases Store and Write Your Data",
     "bsky:LCM-Promo: An LLM-Based Uplift Model for Promotion Allocation",
@@ -499,7 +498,8 @@
     "bsky:OpenAI report on AI agent \"wedding\"",
     "Saying no to buzzword resumes",
     "30-second project pitch",
-    "DSA sheet choice paralysis"
+    "DSA sheet choice paralysis",
+    "bsky:TV shows with only one season"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1384,7 +1384,8 @@
         "post:eee8859fd0fa3fa3f08d7e66a2d58a7d4c48023488bc2edb2013c33ba84ca336",
         "post:f7329c24c4f33d5eab196e337f70824b931c467e4959b03e9afe085201e1ea8e",
         "post:b94d4b026f4f9cdb85c64ccb107774939c4b8c9dfbf03e485a070494e5a57669",
-        "post:576b11602f63be323107ae066459dbea7fa8c676961443f141e60a5108c409eb"
+        "post:576b11602f63be323107ae066459dbea7fa8c676961443f141e60a5108c409eb",
+        "post:ebde738185da2496a5046ca9af8a9334091a4e789220d46ea92bfdeb00811d43"
       ],
       "pending": [
         {
