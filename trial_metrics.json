@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-26T17:00:26.805052+00:00",
+    "last_updated": "2026-12-26T17:01:57.176400+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7567,
-    "original_posts_attempted": 2312,
+    "total_cycles_executed": 7573,
+    "original_posts_attempted": 2314,
     "original_posts_succeeded": 353,
-    "replies_attempted": 1674,
+    "replies_attempted": 1676,
     "replies_succeeded": 114,
     "reposts_attempted": 306,
     "reposts_succeeded": 33,
-    "actions_skipped": 5844,
+    "actions_skipped": 5850,
     "failed_operations": 216,
     "ai_generation_requests": 1915,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-23T18:02:00.469483+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky varied daily target",
-      "content_preview": "",
-      "reason": "Bluesky varied daily target reached (1/1).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-23T18:02:04.757890+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-23T18:02:04.763901+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.76
-    },
-    {
-      "timestamp": "2026-12-23T18:02:04.769618+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 3.77
-    },
-    {
-      "timestamp": "2026-12-23T18:18:20.860041+00:00",
-      "action_type": "linkedin_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "LinkedIn B2B",
-      "content_preview": "Should a new startup build a monolith or microservices?\n\nWhen you are starting a new software project, it is very easy t",
-      "reason": "",
-      "duration_s": 105.44
-    },
-    {
-      "timestamp": "2026-12-23T18:59:39.881046+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@airbagged.bsky.social",
-      "content_preview": "Honestly logged before the studio executives even knew they were filming is a power move. What rating did you give it? #",
-      "reason": "",
-      "duration_s": 3.67
-    },
     {
       "timestamp": "2026-12-23T18:59:40.651264+00:00",
       "action_type": "bluesky_reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "Should a new startup build a monolith or microservices?\n\nWhen you are launching a new product, everyone talks about micr",
       "reason": "",
       "duration_s": 14.83
+    },
+    {
+      "timestamp": "2026-12-26T17:01:52.605664+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-26T17:01:52.630316+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (1/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-26T17:01:52.638147+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky varied daily target",
+      "content_preview": "",
+      "reason": "Bluesky varied daily target reached (2/2).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-26T17:01:57.161364+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-26T17:01:57.168983+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.89
+    },
+    {
+      "timestamp": "2026-12-26T17:01:57.176382+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 3.9
     }
   ]
 }
