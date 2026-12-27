@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-27T17:01:57.963783+00:00",
+    "last_updated": "2026-12-27T17:32:25.235271+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7740,
+    "total_cycles_executed": 7741,
     "original_posts_attempted": 2360,
     "original_posts_succeeded": 357,
     "replies_attempted": 1713,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 33,
     "actions_skipped": 6000,
     "failed_operations": 216,
-    "ai_generation_requests": 1948,
+    "ai_generation_requests": 1949,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-24T19:01:53.079789+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-24T19:01:53.102057+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 4.08
+    },
+    {
+      "timestamp": "2026-12-27T17:32:25.235250+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "Ever wonder what happens after you tap post on Instagram?\n\nWhen you upload a photo, it goes on a fast journey behind the",
+      "reason": "",
+      "duration_s": 6.54
     }
   ]
 }
