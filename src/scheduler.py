@@ -1604,7 +1604,13 @@ class AutomaterEngine:
             now_utc_str = utc_now_iso()
             utc_hour = int(now_utc_str[11:13])
             day_seed = int(stable_hash(now_utc_str[:10])[:8], 16)
-            daily_target = 1 + (day_seed % max_bsky_cap)
+            # Vary daily Bluesky posts naturally between 4 and 5 when cap >= 5
+            # so every day covers a mix of live trending discussions.
+            daily_target = (
+                4 + (day_seed % 2)
+                if max_bsky_cap >= 5
+                else max(1, max_bsky_cap)
+            )
             done_today = int(today_counts.get("bluesky_posts", 0) or 0)
             if done_today >= daily_target:
                 self.tracker.record_event(
@@ -1649,7 +1655,7 @@ class AutomaterEngine:
 
         used_topics_list = list(used_topics)
         live_bsky_trends = [
-            t for t in self.bluesky.get_trending_topics(limit=25, preferred_categories=("entertainment", "science-tech"))
+            t for t in self.bluesky.get_trending_topics(limit=25)
             if str(t.get("title", "")).strip().lower() not in used_topics
             and not is_near_duplicate_topic(str(t.get("title", "")), used_topics_list)
         ]

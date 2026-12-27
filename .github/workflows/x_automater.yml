@@ -4,7 +4,7 @@ name: Bluesky Cloud Autopilot
 # X automation has been removed; this workflow now runs Bluesky posts cleanly.
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '10 */4 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -64,8 +64,8 @@ jobs:
           MAX_DAILY_X_REPLIES: '0'
           MAX_DAILY_X_REPOSTS: '0'
           MAX_DAILY_LINKEDIN: '0'
-          MAX_DAILY_BLUESKY: '3'
-          MAX_DAILY_TOTAL: '3'
+          MAX_DAILY_BLUESKY: '5'
+          MAX_DAILY_TOTAL: '5'
         run: |
           ACTION="${{ inputs.action || 'bluesky' }}"
           if [ "$ACTION" = "auto" ] || [ -z "$ACTION" ]; then
