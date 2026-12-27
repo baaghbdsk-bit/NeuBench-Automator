@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-27T01:03:44.942868+00:00",
+    "last_updated": "2026-12-27T02:08:38.119285+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7624,
-    "original_posts_attempted": 2325,
+    "total_cycles_executed": 7630,
+    "original_posts_attempted": 2327,
     "original_posts_succeeded": 354,
-    "replies_attempted": 1684,
+    "replies_attempted": 1686,
     "replies_succeeded": 114,
     "reposts_attempted": 308,
     "reposts_succeeded": 33,
-    "actions_skipped": 5893,
+    "actions_skipped": 5899,
     "failed_operations": 216,
-    "ai_generation_requests": 1922,
+    "ai_generation_requests": 1924,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-24T02:02:46.608395+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-24T02:02:46.616946+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky 17:30 IST slot",
-      "content_preview": "",
-      "reason": "Holding final Bluesky slot (1/2) for ~17:30 IST.",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-24T02:02:51.402612+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-24T02:02:51.411123+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 4.01
-    },
-    {
-      "timestamp": "2026-12-24T02:03:21.323133+00:00",
-      "action_type": "original_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "Clone projects on resumes",
-      "content_preview": "I threw out 40 resumes last week because of yet another generic weather app.\n\nIf you didn't spend three hours debugging ",
-      "reason": "",
-      "duration_s": 33.92
-    },
-    {
-      "timestamp": "2026-12-24T03:02:19.400615+00:00",
-      "action_type": "original_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "Tutorial hell trap",
-      "content_preview": "I wasted $400 on coding courses just to freeze when my AI tool went down.\n\nWatching someone else type syntax doesn't bui",
-      "reason": "",
-      "duration_s": 22.9
-    },
     {
       "timestamp": "2026-12-24T03:02:19.430302+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "weak voice 4/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
       "duration_s": 50.54
+    },
+    {
+      "timestamp": "2026-12-27T02:08:31.026842+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LeetCode vs take-home tasks",
+      "content_preview": "",
+      "reason": "weak voice 5/10: {'pov': 0, 'stakes': 1, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
+      "duration_s": 1.52
+    },
+    {
+      "timestamp": "2026-12-27T02:08:31.051540+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-27T02:08:31.060982+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky 17:30 IST slot",
+      "content_preview": "",
+      "reason": "Holding final Bluesky slot (2/3) for ~17:30 IST.",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-27T02:08:36.048950+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-27T02:08:36.058056+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 4.12
+    },
+    {
+      "timestamp": "2026-12-27T02:08:38.119250+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Your Instagram photo upload journey",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim; weak voice 4/10: {'pov': 0, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
+      "duration_s": 6.18
     }
   ]
 }
