@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-26T23:01:54.307912+00:00",
+    "last_updated": "2026-12-27T00:02:15.617928+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7613,
-    "original_posts_attempted": 2321,
+    "total_cycles_executed": 7619,
+    "original_posts_attempted": 2323,
     "original_posts_succeeded": 353,
-    "replies_attempted": 1682,
+    "replies_attempted": 1683,
     "replies_succeeded": 114,
-    "reposts_attempted": 307,
+    "reposts_attempted": 308,
     "reposts_succeeded": 33,
-    "actions_skipped": 5885,
+    "actions_skipped": 5890,
     "failed_operations": 216,
-    "ai_generation_requests": 1915,
+    "ai_generation_requests": 1918,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-24T01:02:04.012471+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-24T01:02:04.033680+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky 17:30 IST slot",
-      "content_preview": "",
-      "reason": "Holding final Bluesky slot (1/2) for ~17:30 IST.",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-24T01:02:08.532797+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-24T01:02:08.549554+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.91
-    },
-    {
-      "timestamp": "2026-12-24T01:02:10.633045+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "CLAUDE.md and cursorrules files",
-      "content_preview": "",
-      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 1, 'specificity': 1, 'clean_open': 2}",
-      "duration_s": 5.99
-    },
-    {
-      "timestamp": "2026-12-24T01:28:51.524257+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "jmrivera.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 3.38
-    },
     {
       "timestamp": "2026-12-24T01:28:52.522698+00:00",
       "action_type": "bluesky_reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "Total daily limit reached (23/20).",
       "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-27T00:02:01.666928+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Debugging from error logs",
+      "content_preview": "",
+      "reason": "weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
+      "duration_s": 1.89
+    },
+    {
+      "timestamp": "2026-12-27T00:02:01.690983+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-27T00:02:06.852437+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Movies to remake with the Muppets",
+      "content_preview": "The internet voting to remake classic thriller movies with the Muppets is the best trend going right now. I need to see ",
+      "reason": "",
+      "duration_s": 5.15
+    },
+    {
+      "timestamp": "2026-12-27T00:02:11.663480+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-27T00:02:11.672107+00:00",
+      "action_type": "quote_tweet",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unquoted trending tweet found",
+      "duration_s": 4.03
+    },
+    {
+      "timestamp": "2026-12-27T00:02:15.617892+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Your Instagram photo upload journey",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim; weak voice 3/10: {'pov': 0, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
+      "duration_s": 7.98
     }
   ]
 }
