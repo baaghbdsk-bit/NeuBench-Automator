@@ -540,6 +540,16 @@
       "replies": null,
       "reposts": null,
       "profile_visits": null
+    },
+    {
+      "posted_at": "2026-12-27T01:02:50.586618+00:00",
+      "title": "Debugging from error logs",
+      "text": "Stop pasting whole files into AI before reading logs.\n\nA junior dev dumped 400 lines in instead of checking the stack trace. The AI just pointed to line 14.\n\nRead your errors first.",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
     }
   ]
 }

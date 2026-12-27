@@ -1,74 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-27T00:02:15.617928+00:00",
+    "last_updated": "2026-12-27T01:03:44.942868+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7619,
-    "original_posts_attempted": 2323,
-    "original_posts_succeeded": 353,
-    "replies_attempted": 1683,
+    "total_cycles_executed": 7624,
+    "original_posts_attempted": 2325,
+    "original_posts_succeeded": 354,
+    "replies_attempted": 1684,
     "replies_succeeded": 114,
     "reposts_attempted": 308,
     "reposts_succeeded": 33,
-    "actions_skipped": 5890,
+    "actions_skipped": 5893,
     "failed_operations": 216,
-    "ai_generation_requests": 1918,
+    "ai_generation_requests": 1922,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-24T01:28:52.522698+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@dailycosmicmarvel.bsky.social",
-      "content_preview": "That quote is doing so much heavy lifting to explain away casting RDJ as Doom. Are we actually ready to pretend this isn",
-      "reason": "",
-      "duration_s": 4.38
-    },
-    {
-      "timestamp": "2026-12-24T01:28:54.638483+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "moxiemeow.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 6.5
-    },
-    {
-      "timestamp": "2026-12-24T01:28:57.031145+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@dailycosmicmarvel.bsky.social",
-      "content_preview": "At this point they're just building the ultimate 2000s nerd nostalgia deck and honestly, I'm not even mad. Who are you m",
-      "reason": "",
-      "duration_s": 8.89
-    },
-    {
-      "timestamp": "2026-12-24T01:28:58.025800+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@cockremover.bsky.social",
-      "content_preview": "Right? We've been dealing with deepfakes and weird filters forever, people are just finally paying attention because the",
-      "reason": "",
-      "duration_s": 9.89
-    },
-    {
-      "timestamp": "2026-12-24T02:02:46.397702+00:00",
-      "action_type": "original_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "Platform engineering vs DevOps",
-      "content_preview": "We replaced our manual ticket queue with self-service developer platforms.\n\nNow deployment bottlenecks are gone, and sen",
-      "reason": "",
-      "duration_s": 28.69
-    },
     {
       "timestamp": "2026-12-24T02:02:46.608395+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4968,56 @@
       "content_preview": "",
       "reason": "first line is a question, not a claim; weak voice 3/10: {'pov': 0, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
       "duration_s": 7.98
+    },
+    {
+      "timestamp": "2026-12-27T01:02:50.580150+00:00",
+      "action_type": "original_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Debugging from error logs",
+      "content_preview": "Stop pasting whole files into AI before reading logs.\n\nA junior dev dumped 400 lines in instead of checking the stack tr",
+      "reason": "",
+      "duration_s": 33.57
+    },
+    {
+      "timestamp": "2026-12-27T01:02:50.601293+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-27T01:02:53.669583+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Robert Eggers' Werwulf",
+      "content_preview": "Robert Eggers doing a medieval horror movie with Willem Dafoe and Aaron Taylor-Johnson is basically printing money for p",
+      "reason": "",
+      "duration_s": 3.06
+    },
+    {
+      "timestamp": "2026-12-27T01:03:30.230117+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "huggingface",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 35.82
+    },
+    {
+      "timestamp": "2026-12-27T01:03:44.942830+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "GitHub README template",
+      "content_preview": "",
+      "reason": "weak voice 4/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
+      "duration_s": 50.54
     }
   ]
 }
