@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-27T09:02:02.056507+00:00",
+    "last_updated": "2026-12-27T10:01:56.796493+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7680,
-    "original_posts_attempted": 2342,
+    "total_cycles_executed": 7686,
+    "original_posts_attempted": 2344,
     "original_posts_succeeded": 355,
-    "replies_attempted": 1698,
+    "replies_attempted": 1700,
     "replies_succeeded": 115,
     "reposts_attempted": 311,
     "reposts_succeeded": 33,
-    "actions_skipped": 5944,
+    "actions_skipped": 5950,
     "failed_operations": 216,
-    "ai_generation_requests": 1940,
+    "ai_generation_requests": 1942,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-24T10:22:26.945929+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@allinwithchris.bsky.social",
-      "content_preview": "Hard to believe he finally went. What’s your absolute favorite movie of his that actually holds up today? #movies",
-      "reason": "",
-      "duration_s": 13.54
-    },
-    {
-      "timestamp": "2026-12-24T11:02:33.665257+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-24T11:02:33.680637+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-24T11:02:36.948412+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "Clint Eastwood dies at 96",
-      "content_preview": "End of an absolute era. The man literally defined a whole genre and stayed working behind the camera forever.\n\nWhat’s yo",
-      "reason": "",
-      "duration_s": 3.26
-    },
-    {
-      "timestamp": "2026-12-24T11:03:24.851869+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/demishassabis/status/2133966950648643796",
-      "content_preview": "Naming an LLM after a noble gas that makes your voice high and squeaky is a bold confession about your output quality.",
-      "reason": "",
-      "duration_s": 47.38
-    },
-    {
-      "timestamp": "2026-12-24T12:02:18.188961+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-24T12:02:18.390364+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "weak voice 6/10: {'pov': 1, 'stakes': 1, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
       "duration_s": 6.04
+    },
+    {
+      "timestamp": "2026-12-27T10:01:50.770280+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Boring readable code wins",
+      "content_preview": "",
+      "reason": "weak voice 6/10: {'pov': 0, 'stakes': 2, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
+      "duration_s": 4.1
+    },
+    {
+      "timestamp": "2026-12-27T10:01:50.813816+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-27T10:01:50.821015+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky 17:30 IST slot",
+      "content_preview": "",
+      "reason": "Holding final Bluesky slot (2/3) for ~17:30 IST.",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-27T10:01:55.132568+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-27T10:01:55.139703+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.76
+    },
+    {
+      "timestamp": "2026-12-27T10:01:56.796458+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "What happens when you hit Enter on a URL",
+      "content_preview": "",
+      "reason": "weak voice 4/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
+      "duration_s": 5.41
     }
   ]
 }
