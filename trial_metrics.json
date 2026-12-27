@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-27T08:02:07.161247+00:00",
+    "last_updated": "2026-12-27T09:02:02.056507+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7674,
-    "original_posts_attempted": 2340,
+    "total_cycles_executed": 7680,
+    "original_posts_attempted": 2342,
     "original_posts_succeeded": 355,
-    "replies_attempted": 1696,
+    "replies_attempted": 1698,
     "replies_succeeded": 115,
     "reposts_attempted": 311,
     "reposts_succeeded": 33,
-    "actions_skipped": 5938,
+    "actions_skipped": 5944,
     "failed_operations": 216,
-    "ai_generation_requests": 1938,
+    "ai_generation_requests": 1940,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-24T10:01:48.190880+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 3.8
-    },
-    {
-      "timestamp": "2026-12-24T10:22:16.950781+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "earljwjones.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 3.55
-    },
-    {
-      "timestamp": "2026-12-24T10:22:18.103081+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@phillewis.bsky.social",
-      "content_preview": "Wild that he kept directing movies into his nineties. What's your absolute favorite of his? #film",
-      "reason": "",
-      "duration_s": 4.7
-    },
-    {
-      "timestamp": "2026-12-24T10:22:18.702405+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "apnews.com",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 5.3
-    },
-    {
-      "timestamp": "2026-12-24T10:22:24.220167+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "vero1986.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 10.82
-    },
-    {
-      "timestamp": "2026-12-24T10:22:25.302048+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@culturecrave.co",
-      "content_preview": "Crazy that he literally kept making movies into his nineties. What’s your absolute favorite of his directed films? #Clin",
-      "reason": "",
-      "duration_s": 11.9
-    },
     {
       "timestamp": "2026-12-24T10:22:26.945929+00:00",
       "action_type": "bluesky_reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "weak voice 5/10: {'pov': 1, 'stakes': 1, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
       "duration_s": 6.48
+    },
+    {
+      "timestamp": "2026-12-27T09:01:55.308839+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LeetCode vs take-home tasks",
+      "content_preview": "",
+      "reason": "weak voice 6/10: {'pov': 1, 'stakes': 1, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
+      "duration_s": 1.76
+    },
+    {
+      "timestamp": "2026-12-27T09:01:55.330482+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-27T09:01:55.339401+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky 17:30 IST slot",
+      "content_preview": "",
+      "reason": "Holding final Bluesky slot (2/3) for ~17:30 IST.",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-27T09:01:59.977733+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-27T09:01:59.987705+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.97
+    },
+    {
+      "timestamp": "2026-12-27T09:02:02.056470+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "College code vs real codebases",
+      "content_preview": "",
+      "reason": "weak voice 6/10: {'pov': 1, 'stakes': 1, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
+      "duration_s": 6.04
     }
   ]
 }
