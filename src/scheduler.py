@@ -1809,6 +1809,7 @@ class AutomaterEngine:
         start_time: float,
         source_context: str = "",
         require_voice: bool = False,
+        allow_question_hook: bool = False,
     ) -> Optional[str]:
         """Reject fabricated numbers and template openers on X/Bluesky too."""
         ok, cleaned, issues = evidence_gate(
@@ -1817,6 +1818,7 @@ class AutomaterEngine:
             source_context=source_context,
             require_question=False,
             require_voice=require_voice,
+            easy_medium=allow_question_hook,
         )
         if ok:
             return cleaned
@@ -2987,6 +2989,7 @@ class AutomaterEngine:
                 ),
                 action_type="bluesky_reply", target=author, start_time=start_time,
                 source_context=text or "",
+                allow_question_hook=True,
             )
             if not reply_take:
                 continue
