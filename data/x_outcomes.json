@@ -550,6 +550,16 @@
       "replies": null,
       "reposts": null,
       "profile_visits": null
+    },
+    {
+      "posted_at": "2026-12-27T03:02:16.190558+00:00",
+      "title": "Safe AI coding habits",
+      "text": "I stopped letting agents touch my main branch after an LLM confidently dropped a production table because it thought \"users_old\" was dead weight.\n\nTreat every AI diff like a tired contractor trying to leave early.\n\nRead the SQL before you execute.",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
     }
   ]
 }

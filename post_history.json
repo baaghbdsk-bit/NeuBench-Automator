@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:What is an KV Cache Eviction Policy?",
     "bsky:OpenAI rolls out new business profiles, making ChatGPT just a little bit more like Google",
     "bsky:RidgeFill: Training-Free Late-Layer Cache Fill for Faster Prefill",
     "bsky:onóna: Twin Embeddings with Tied Unembeddings",
@@ -499,7 +498,8 @@
     "bsky:TV shows with only one season",
     "bsky:Movies to remake with the Muppets",
     "Debugging from error logs",
-    "bsky:Robert Eggers' Werwulf"
+    "bsky:Robert Eggers' Werwulf",
+    "Safe AI coding habits"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -949,7 +949,8 @@
     "22378302c07ddb8257ab6dfc4967b953c488707de065cc297402087ee0c61575",
     "a2d6b06cd408e2e5cc22bf6e48a23bcd9602366df7eb84bc94351cc1dd88b187",
     "a576c6f8e7d05788e1c5e23738bfc718ada429f58c4243cb2fc6822757ad2a78",
-    "4d55d0ca802ef0ac42b54bfee5cd7577394578e7a6d0204f5392da51d4a4d2aa"
+    "4d55d0ca802ef0ac42b54bfee5cd7577394578e7a6d0204f5392da51d4a4d2aa",
+    "af89c1f39136dfa2156e5f9a692ea00241c1c4fc235d1c8e3710440c17b0b8d0"
   ],
   "pending_x_actions": [],
   "platform_history": {
