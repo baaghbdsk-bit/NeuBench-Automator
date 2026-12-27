@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-27T16:01:49.134100+00:00",
+    "last_updated": "2026-12-27T17:01:57.963783+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7734,
-    "original_posts_attempted": 2358,
+    "total_cycles_executed": 7740,
+    "original_posts_attempted": 2360,
     "original_posts_succeeded": 357,
-    "replies_attempted": 1711,
+    "replies_attempted": 1713,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 5994,
+    "actions_skipped": 6000,
     "failed_operations": 216,
     "ai_generation_requests": 1948,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-24T18:44:06.197904+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "earljwjones.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 4.44
-    },
-    {
-      "timestamp": "2026-12-24T18:44:06.856078+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "apnews.com",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 5.1
-    },
-    {
-      "timestamp": "2026-12-24T18:44:07.588748+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "vero1986.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 5.83
-    },
-    {
-      "timestamp": "2026-12-24T18:44:08.947196+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@politico.com",
-      "content_preview": "End of an absolute era. What’s the one movie of his you’re putting on tonight? #movies",
-      "reason": "",
-      "duration_s": 7.19
-    },
-    {
-      "timestamp": "2026-12-24T18:44:09.524476+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "cockremover.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 7.77
-    },
-    {
-      "timestamp": "2026-12-24T18:44:12.638382+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "bnightengale.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 10.88
-    },
     {
       "timestamp": "2026-12-24T19:01:53.079789+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "Daily original posts limit reached (4/4).",
       "duration_s": 3.73
+    },
+    {
+      "timestamp": "2026-12-27T17:01:53.142128+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-27T17:01:53.165997+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-27T17:01:53.174719+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky daily cap",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (3/3).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-27T17:01:57.946018+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-27T17:01:57.954551+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 4.07
+    },
+    {
+      "timestamp": "2026-12-27T17:01:57.963768+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 4.08
     }
   ]
 }
