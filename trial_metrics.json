@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-27T11:02:39.841019+00:00",
+    "last_updated": "2026-12-27T12:02:26.687627+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7692,
-    "original_posts_attempted": 2346,
-    "original_posts_succeeded": 356,
-    "replies_attempted": 1702,
+    "total_cycles_executed": 7698,
+    "original_posts_attempted": 2348,
+    "original_posts_succeeded": 357,
+    "replies_attempted": 1703,
     "replies_succeeded": 115,
-    "reposts_attempted": 311,
+    "reposts_attempted": 312,
     "reposts_succeeded": 33,
-    "actions_skipped": 5955,
+    "actions_skipped": 5960,
     "failed_operations": 216,
-    "ai_generation_requests": 1945,
+    "ai_generation_requests": 1947,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-24T13:02:05.947102+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-24T13:02:05.954656+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky varied daily target",
-      "content_preview": "",
-      "reason": "Bluesky varied daily target reached (2/2).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-24T13:02:10.565885+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-24T13:02:10.574595+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.97
-    },
-    {
-      "timestamp": "2026-12-24T13:02:10.582187+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 3.98
-    },
-    {
-      "timestamp": "2026-12-24T13:31:15.600603+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-24T13:31:15.628251+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "weak voice 5/10: {'pov': 0, 'stakes': 1, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
       "duration_s": 5.34
+    },
+    {
+      "timestamp": "2026-12-27T12:02:18.361497+00:00",
+      "action_type": "original_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Kafka and K8s on student projects",
+      "content_preview": "I failed a candidate yesterday for running a 2-user student CRUD app on a 12-pod K8s cluster with Kafka in the middle.\n\n",
+      "reason": "",
+      "duration_s": 26.35
+    },
+    {
+      "timestamp": "2026-12-27T12:02:18.392116+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-27T12:02:21.782558+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Dutch Meta glasses court case",
+      "content_preview": "",
+      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
+      "duration_s": 3.38
+    },
+    {
+      "timestamp": "2026-12-27T12:02:26.670275+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-27T12:02:26.678918+00:00",
+      "action_type": "quote_tweet",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unquoted trending tweet found",
+      "duration_s": 4.12
+    },
+    {
+      "timestamp": "2026-12-27T12:02:26.687606+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X daily cap",
+      "content_preview": "",
+      "reason": "Daily original posts limit reached (4/4).",
+      "duration_s": 4.13
     }
   ]
 }

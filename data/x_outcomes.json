@@ -570,6 +570,16 @@
       "replies": null,
       "reposts": null,
       "profile_visits": null
+    },
+    {
+      "posted_at": "2026-12-27T12:02:18.370955+00:00",
+      "title": "Kafka and K8s on student projects",
+      "text": "I failed a candidate yesterday for running a 2-user student CRUD app on a 12-pod K8s cluster with Kafka in the middle.\n\nIf you can't explain why a single Postgres instance and a monolith would have failed first, your architecture is just cosplay.",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
     }
   ]
 }

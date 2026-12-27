@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:RidgeFill: Training-Free Late-Layer Cache Fill for Faster Prefill",
     "bsky:onóna: Twin Embeddings with Tied Unembeddings",
     "bsky:What is a Logit? The Raw Math Behind AI Probabilities",
     "काव्या मारन",
@@ -499,7 +498,8 @@
     "Debugging from error logs",
     "bsky:Robert Eggers' Werwulf",
     "Safe AI coding habits",
-    "Applied AI vs ML Engineer"
+    "Applied AI vs ML Engineer",
+    "Kafka and K8s on student projects"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -952,7 +952,8 @@
     "a576c6f8e7d05788e1c5e23738bfc718ada429f58c4243cb2fc6822757ad2a78",
     "4d55d0ca802ef0ac42b54bfee5cd7577394578e7a6d0204f5392da51d4a4d2aa",
     "af89c1f39136dfa2156e5f9a692ea00241c1c4fc235d1c8e3710440c17b0b8d0",
-    "51a9b9a1f9e7e24857afa492b9d8ec6e61a020947f3b79c1e79a177020c63c27"
+    "51a9b9a1f9e7e24857afa492b9d8ec6e61a020947f3b79c1e79a177020c63c27",
+    "0ab5613069ac81ced4a972e77a8a3d85e1a231052f458993d8d24f9a6a2d2925"
   ],
   "pending_x_actions": [],
   "platform_history": {
