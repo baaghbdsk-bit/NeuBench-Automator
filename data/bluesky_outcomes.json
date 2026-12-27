@@ -1174,6 +1174,15 @@
       "reposts": 1,
       "quotes": 0,
       "metrics_updated_at": "2026-12-27T05:44:30.424094+00:00"
+    },
+    {
+      "posted_at": "2026-12-27T12:53:14.910743+00:00",
+      "title": "Films and shows with a bunny",
+      "post_ref": "Post published to Bluesky successfully! (URI: at://did:plc:g63e3oxmiwmv24oviigzzbro/app.bsky.feed.post/3n5no77k3j72h)",
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "quotes": null
     }
   ],
   "profile_snapshot": {
