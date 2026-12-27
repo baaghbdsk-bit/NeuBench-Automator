@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-27T07:03:01.442449+00:00",
+    "last_updated": "2026-12-27T08:02:07.161247+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7668,
-    "original_posts_attempted": 2338,
+    "total_cycles_executed": 7674,
+    "original_posts_attempted": 2340,
     "original_posts_succeeded": 355,
-    "replies_attempted": 1695,
+    "replies_attempted": 1696,
     "replies_succeeded": 115,
-    "reposts_attempted": 310,
+    "reposts_attempted": 311,
     "reposts_succeeded": 33,
-    "actions_skipped": 5932,
+    "actions_skipped": 5938,
     "failed_operations": 216,
-    "ai_generation_requests": 1936,
+    "ai_generation_requests": 1938,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-24T09:03:19.007552+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/demishassabis/status/2134734679341433298",
-      "content_preview": "Bro won a Nobel Prize and his immediate response was to go get mentally humiliated by Magnus and Hikaru for fun.",
-      "reason": "",
-      "duration_s": 70.18
-    },
-    {
-      "timestamp": "2026-12-24T10:01:43.880217+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-24T10:01:43.903936+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-24T10:01:43.917814+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky 17:30 IST slot",
-      "content_preview": "",
-      "reason": "Holding final Bluesky slot (1/2) for ~17:30 IST.",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-24T10:01:48.175660+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-24T10:01:48.185162+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.8
-    },
     {
       "timestamp": "2026-12-24T10:01:48.190880+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "So you finally admitted half your users were just trying to route away from gated weights via a nicer UI.",
       "reason": "",
       "duration_s": 40.8
+    },
+    {
+      "timestamp": "2026-12-27T08:02:00.072871+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Why apps feel instant",
+      "content_preview": "",
+      "reason": "weak voice 5/10: {'pov': 0, 'stakes': 1, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
+      "duration_s": 1.81
+    },
+    {
+      "timestamp": "2026-12-27T08:02:00.095104+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-27T08:02:00.102166+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky 17:30 IST slot",
+      "content_preview": "",
+      "reason": "Holding final Bluesky slot (2/3) for ~17:30 IST.",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-27T08:02:04.851216+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-27T08:02:04.858582+00:00",
+      "action_type": "quote_tweet",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unquoted trending tweet found",
+      "duration_s": 4.18
+    },
+    {
+      "timestamp": "2026-12-27T08:02:07.161209+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "What happens when you hit Enter on a URL",
+      "content_preview": "",
+      "reason": "weak voice 5/10: {'pov': 1, 'stakes': 1, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
+      "duration_s": 6.48
     }
   ]
 }
