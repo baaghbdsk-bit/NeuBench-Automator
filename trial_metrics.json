@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-27T10:01:56.796493+00:00",
+    "last_updated": "2026-12-27T11:02:39.841019+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7686,
-    "original_posts_attempted": 2344,
-    "original_posts_succeeded": 355,
-    "replies_attempted": 1700,
+    "total_cycles_executed": 7692,
+    "original_posts_attempted": 2346,
+    "original_posts_succeeded": 356,
+    "replies_attempted": 1702,
     "replies_succeeded": 115,
     "reposts_attempted": 311,
     "reposts_succeeded": 33,
-    "actions_skipped": 5950,
+    "actions_skipped": 5955,
     "failed_operations": 216,
-    "ai_generation_requests": 1942,
+    "ai_generation_requests": 1945,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-24T12:02:18.390364+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-24T12:02:18.397798+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky varied daily target",
-      "content_preview": "",
-      "reason": "Bluesky varied daily target reached (2/2).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-24T12:02:23.094124+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-24T12:02:23.101148+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 4.07
-    },
-    {
-      "timestamp": "2026-12-24T12:02:23.108499+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 4.08
-    },
-    {
-      "timestamp": "2026-12-24T13:02:05.922953+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-24T13:02:05.947102+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "weak voice 4/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
       "duration_s": 5.41
+    },
+    {
+      "timestamp": "2026-12-27T11:02:31.024698+00:00",
+      "action_type": "original_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Applied AI vs ML Engineer",
+      "content_preview": "Building products beats tuning math.\n\nI watched an ML PhD spend three days optimizing a custom attention mask while an a",
+      "reason": "",
+      "duration_s": 27.45
+    },
+    {
+      "timestamp": "2026-12-27T11:02:31.060121+00:00",
+      "action_type": "linkedin_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "LinkedIn daily cap",
+      "content_preview": "",
+      "reason": "LinkedIn daily cap reached (0/0)",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-27T11:02:33.663589+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Dutch Meta glasses court case",
+      "content_preview": "",
+      "reason": "weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
+      "duration_s": 2.59
+    },
+    {
+      "timestamp": "2026-12-27T11:02:38.421216+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "X session",
+      "content_preview": "",
+      "reason": "X browser session not authenticated; discovery skipped",
+      "duration_s": 0
+    },
+    {
+      "timestamp": "2026-12-27T11:02:38.430178+00:00",
+      "action_type": "reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "High-engagement target",
+      "content_preview": "",
+      "reason": "No high-engagement unreplied trending tweet found",
+      "duration_s": 3.93
+    },
+    {
+      "timestamp": "2026-12-27T11:02:39.840990+00:00",
+      "action_type": "original_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Boring readable code wins",
+      "content_preview": "",
+      "reason": "weak voice 5/10: {'pov': 0, 'stakes': 1, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
+      "duration_s": 5.34
     }
   ]
 }

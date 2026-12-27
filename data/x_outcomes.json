@@ -560,6 +560,16 @@
       "replies": null,
       "reposts": null,
       "profile_visits": null
+    },
+    {
+      "posted_at": "2026-12-27T11:02:31.034801+00:00",
+      "title": "Applied AI vs ML Engineer",
+      "text": "Building products beats tuning math.\n\nI watched an ML PhD spend three days optimizing a custom attention mask while an applied dev just swapped in a better system prompt and cut latency.\n\nYou rarely need gradient calculus to ship fast.",
+      "impressions": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "profile_visits": null
     }
   ]
 }
