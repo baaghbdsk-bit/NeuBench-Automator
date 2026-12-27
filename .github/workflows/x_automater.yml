@@ -160,7 +160,7 @@ jobs:
           done
           git diff --cached --quiet || git commit -m "chore(cloud): autonomous update post metrics [skip ci]"
           pushed=false
-          for i in 1 2 3; do
+          for i in 1 2 3 4 5; do
             if git pull --rebase --autostash -X theirs origin main; then
               if git push origin main; then
                 pushed=true
@@ -169,6 +169,7 @@ jobs:
             else
               git rebase --abort || true
             fi
+            sleep $((i * 2))
           done
           if [ "$pushed" = false ]; then
             echo "::error::Could not push post-run state after 3 attempts"

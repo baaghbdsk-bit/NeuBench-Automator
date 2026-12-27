@@ -375,7 +375,11 @@ def pick_next_curated_topic(
     category_weights: Optional[Dict[str, float]] = None,
 ) -> Optional[Dict[str, str]]:
     """Return the next unused curated topic balancing the 30/30/25/15 mix."""
-    seen = {str(t).strip().lower() for t in (recent_titles or []) if str(t).strip()}
+    seen = {
+        str(t).strip().lower().removeprefix("li:").strip()
+        for t in (recent_titles or [])
+        if str(t).strip()
+    }
 
     def _is_used(item: Dict[str, str]) -> bool:
         title_l = item["title"].strip().lower()

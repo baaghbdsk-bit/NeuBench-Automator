@@ -150,6 +150,23 @@ class BlueskyClient:
             if not ok:
                 return self._finish(False, msg)
 
+        # Live profile duplicate guard: never double-post identical text even if CI state push raced.
+        if self.handle:
+            try:
+                norm_new = " ".join(text.lower().split())[:90]
+                feed_res = requests.get(
+                    "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed",
+                    params={"actor": self.handle, "limit": 10, "filter": "posts_no_replies"},
+                    timeout=8,
+                )
+                if feed_res.status_code == 200:
+                    for item in (feed_res.json() or {}).get("feed", []):
+                        existing = ((item.get("post") or {}).get("record") or {}).get("text") or ""
+                        if " ".join(existing.lower().split())[:90] == norm_new:
+                            return self._finish(False, "Duplicate Bluesky post blocked (already live on profile).")
+            except Exception:
+                pass
+
         url = "https://bsky.social/xrpc/com.atproto.repo.createRecord"
         now_iso = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
 

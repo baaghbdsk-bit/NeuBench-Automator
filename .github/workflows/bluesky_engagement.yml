@@ -24,7 +24,7 @@ on:
         type: string
 
 concurrency:
-  group: bluesky-engagement
+  group: omnichannel-state-sync
   cancel-in-progress: false
 
 permissions:

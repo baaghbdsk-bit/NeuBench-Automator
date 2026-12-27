@@ -2133,12 +2133,13 @@ class AutomaterEngine:
                 )
                 return False
             else:
-                # Sliding-window cross-platform deduplication (expanded to 60 topics to prevent repeating)
-                recent_posts_li = [str(entry.get("title", "")).strip().lower() for entry in post_state.get("posts", [])[-60:] if entry.get("title")]
+                # Keep EVERY recent LinkedIn post intact (do NOT slice [-60:] after appending
+                # Bluesky/X posts, which previously evicted all LinkedIn titles from memory!).
+                recent_posts_li = [str(entry.get("title", "")).strip().lower() for entry in post_state.get("posts", [])[-120:] if entry.get("title")]
                 recent_tweets = [re.sub(r"^(bsky|th|li|rd):\s*", "", str(t)).strip().lower() for t in self.tracker.history.get("posted_tweets", [])[-60:] if t]
                 recent_ai = [str(t).strip().lower() for t in self.tracker.history.get("posted_ai_topics", [])[-60:] if t]
-                recent_posted_topics = list(dict.fromkeys(recent_posts_li + recent_tweets + recent_ai))[-60:]
-                used_li = set(recent_posted_topics)
+                recent_posted_topics = list(dict.fromkeys(recent_posts_li + recent_tweets + recent_ai))
+                used_li = set(recent_posts_li) | set(recent_posted_topics)
 
                 total_li = len(post_state.get("posts", [])) + len([e for e in self.tracker.metrics.get("recent_events", []) if "linkedin" in e.get("action_type", "")])
 
@@ -2418,8 +2419,8 @@ class AutomaterEngine:
                 recent_formats=recent_formats
             )
             if visual_fmt == "animated_flow_gif":
-                visual_fmt = "text_only"
-                format_reason = "Overridden to text_only based on LinkedIn impression performance."
+                visual_fmt = "notebook_carousel"
+                format_reason = "Converted animated flow diagram to swipeable PDF carousel for better LinkedIn mobile readability."
             console.print(f"[bold magenta]🎨 Portfolio Manager Format Decision:[/bold magenta] [cyan]{visual_fmt}[/cyan] ({format_reason})")
 
             media_path = None
