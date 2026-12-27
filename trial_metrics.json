@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-27T05:02:10.571267+00:00",
+    "last_updated": "2026-12-27T05:44:29.624283+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7654,
+    "total_cycles_executed": 7658,
     "original_posts_attempted": 2335,
     "original_posts_succeeded": 355,
     "replies_attempted": 1692,
     "replies_succeeded": 114,
     "reposts_attempted": 310,
     "reposts_succeeded": 33,
-    "actions_skipped": 5922,
+    "actions_skipped": 5923,
     "failed_operations": 216,
     "ai_generation_requests": 1932,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-24T07:02:03.158424+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-24T07:02:03.167967+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky 17:30 IST slot",
-      "content_preview": "",
-      "reason": "Holding final Bluesky slot (1/2) for ~17:30 IST.",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-24T07:02:07.794321+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-24T07:02:07.803395+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.97
-    },
     {
       "timestamp": "2026-12-24T07:02:07.813793+00:00",
       "action_type": "original_post",
@@ -5018,6 +4978,46 @@
       "content_preview": "",
       "reason": "weak voice 4/10: {'pov': 0, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
       "duration_s": 6.27
+    },
+    {
+      "timestamp": "2026-12-27T05:44:24.473375+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@jtp.bsky.social",
+      "content_preview": "Honestly nothing captures the true cinematic experience quite like staring at someone’s shaky phone screen while half th",
+      "reason": "",
+      "duration_s": 5.31
+    },
+    {
+      "timestamp": "2026-12-27T05:44:27.008116+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@jpjordan.bsky.social",
+      "content_preview": "Honestly, the real multiversal crisis is just trying to keep track of which Chris is playing who at this point. Who's yo",
+      "reason": "",
+      "duration_s": 7.85
+    },
+    {
+      "timestamp": "2026-12-27T05:44:27.655660+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "lohlabug.bsky.social",
+      "content_preview": "",
+      "reason": "first line is a question, not a claim",
+      "duration_s": 8.49
+    },
+    {
+      "timestamp": "2026-12-27T05:44:29.624257+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@brianimator.bsky.social",
+      "content_preview": "Did you leave the theater with your sanity intact or is it as brutally cold as his usual stuff? #horrorsky",
+      "reason": "",
+      "duration_s": 10.46
     }
   ]
 }
