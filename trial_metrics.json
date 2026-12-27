@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-27T19:01:23.615062+00:00",
+    "last_updated": "2026-12-27T19:47:04.440182+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7748,
+    "total_cycles_executed": 7754,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6007,
+    "actions_skipped": 6011,
     "failed_operations": 216,
     "ai_generation_requests": 1949,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-24T20:02:25.101633+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky varied daily target",
-      "content_preview": "",
-      "reason": "Bluesky varied daily target reached (2/2).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-24T20:02:54.176387+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "sama",
-      "content_preview": "",
-      "reason": "unsourced number: 7B",
-      "duration_s": 28.55
-    },
-    {
-      "timestamp": "2026-12-24T20:02:54.184983+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 28.56
-    },
-    {
-      "timestamp": "2026-12-24T21:02:10.645618+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-24T21:02:10.707924+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-24T21:02:10.715187+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky varied daily target",
-      "content_preview": "",
-      "reason": "Bluesky varied daily target reached (2/2).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-24T21:02:15.731249+00:00",
       "action_type": "reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "Total daily limit reached (13/3).",
       "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-27T19:46:56.359770+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@jordanhirsch.net",
+      "content_preview": "Still trying to put the pieces of my brain back together after that one. What even is sleep?",
+      "reason": "",
+      "duration_s": 7.56
+    },
+    {
+      "timestamp": "2026-12-27T19:46:58.688047+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "lethalityjane.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (171 chars > 140)",
+      "duration_s": 9.89
+    },
+    {
+      "timestamp": "2026-12-27T19:47:01.263396+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "netscape.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (205 chars > 140)",
+      "duration_s": 12.47
+    },
+    {
+      "timestamp": "2026-12-27T19:47:02.218051+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "ptklein.com",
+      "content_preview": "",
+      "reason": "hook too long for mobile (154 chars > 140)",
+      "duration_s": 13.42
+    },
+    {
+      "timestamp": "2026-12-27T19:47:03.618593+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@brendelbored.bsky.social",
+      "content_preview": "Honestly at this point we're gonna need a flowchart and a pre-requisite college course just to know who's fighting who.\n",
+      "reason": "",
+      "duration_s": 14.82
+    },
+    {
+      "timestamp": "2026-12-27T19:47:04.440146+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "tomflood.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (185 chars > 140)",
+      "duration_s": 15.64
     }
   ]
 }
