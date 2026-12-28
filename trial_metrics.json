@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-28T18:01:42.892969+00:00",
+    "last_updated": "2026-12-28T18:56:55.705653+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7788,
+    "total_cycles_executed": 7789,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 33,
     "actions_skipped": 6035,
     "failed_operations": 216,
-    "ai_generation_requests": 1954,
+    "ai_generation_requests": 1955,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T01:20:27.106695+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "earljwjones.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 4.72
-    },
     {
       "timestamp": "2026-12-25T01:20:27.777335+00:00",
       "action_type": "bluesky_reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "That weird week between Christmas and New Year where nobody knows what day it is, time has stopped, and breakfast is jus",
       "reason": "",
       "duration_s": 13.16
+    },
+    {
+      "timestamp": "2026-12-28T18:56:55.693921+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "College football bowl week",
+      "content_preview": "Nothing ruins holiday productivity quite like college football locking up every single afternoon for a whole week straig",
+      "reason": "",
+      "duration_s": 2.68
     }
   ]
 }
