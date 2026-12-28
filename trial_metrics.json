@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-28T19:01:22.311977+00:00",
+    "last_updated": "2026-12-28T20:01:22.168940+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7790,
+    "total_cycles_executed": 7791,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6036,
+    "actions_skipped": 6037,
     "failed_operations": 216,
     "ai_generation_requests": 1955,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T01:20:28.646056+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "pattymo.com",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 6.26
-    },
     {
       "timestamp": "2026-12-25T01:20:29.602297+00:00",
       "action_type": "bluesky_reply",
@@ -5011,6 +5001,16 @@
     },
     {
       "timestamp": "2026-12-28T19:01:22.311961+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky varied daily target",
+      "content_preview": "",
+      "reason": "Bluesky varied daily target reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-28T20:01:22.168927+00:00",
       "action_type": "bluesky_post",
       "status": "skipped",
       "is_dry_run": false,
