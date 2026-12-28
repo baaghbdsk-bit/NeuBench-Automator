@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-28T11:29:09.432071+00:00",
+    "last_updated": "2026-12-28T12:01:32.907645+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7780,
+    "total_cycles_executed": 7781,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6029,
+    "actions_skipped": 6030,
     "failed_operations": 216,
     "ai_generation_requests": 1951,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T00:02:12.322122+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "GitHub README template",
-      "content_preview": "",
-      "reason": "weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
-      "duration_s": 5.48
-    },
     {
       "timestamp": "2026-12-25T01:01:56.856361+00:00",
       "action_type": "original_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "That puzzle had me staring at my screen for way too long this morning. What was your final time? #Boreen",
       "reason": "",
       "duration_s": 8.62
+    },
+    {
+      "timestamp": "2026-12-28T12:01:32.907609+00:00",
+      "action_type": "bluesky",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "Total daily limit reached (8/5).",
+      "duration_s": 0.01
     }
   ]
 }
