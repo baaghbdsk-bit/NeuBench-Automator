@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-28T17:01:46.766280+00:00",
+    "last_updated": "2026-12-28T18:01:42.892969+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7787,
+    "total_cycles_executed": 7788,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 33,
     "actions_skipped": 6035,
     "failed_operations": 216,
-    "ai_generation_requests": 1953,
+    "ai_generation_requests": 1954,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T01:20:26.455682+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@duststar.bsky.social",
-      "content_preview": "Michael Caine playing it completely straight opposite a cast of singing frogs and pigs will never not be cinema. What's ",
-      "reason": "",
-      "duration_s": 4.07
-    },
     {
       "timestamp": "2026-12-25T01:20:27.106695+00:00",
       "action_type": "bluesky_reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "first line is a question, not a claim; weak voice 4/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
       "duration_s": 9.76
+    },
+    {
+      "timestamp": "2026-12-28T18:01:42.880246+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Week between the holidays",
+      "content_preview": "That weird week between Christmas and New Year where nobody knows what day it is, time has stopped, and breakfast is jus",
+      "reason": "",
+      "duration_s": 13.16
     }
   ]
 }
