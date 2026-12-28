@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-28T11:01:28.376326+00:00",
+    "last_updated": "2026-12-28T11:29:09.432071+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7776,
+    "total_cycles_executed": 7780,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6028,
+    "actions_skipped": 6029,
     "failed_operations": 216,
     "ai_generation_requests": 1951,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T00:02:00.292714+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-25T00:02:06.175334+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Realistic AI videos blur reality",
-      "content_preview": "",
-      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 5.87
-    },
-    {
-      "timestamp": "2026-12-25T00:02:10.735852+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-25T00:02:10.747238+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 3.91
-    },
     {
       "timestamp": "2026-12-25T00:02:12.322122+00:00",
       "action_type": "original_post",
@@ -5018,6 +4978,46 @@
       "content_preview": "",
       "reason": "Total daily limit reached (5/5).",
       "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-28T11:29:05.072730+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@russincheshire.bsky.social",
+      "content_preview": "That squirrel emoji combo looks like an absolute trap today. Did you actually guess it or just guess wildly?",
+      "reason": "",
+      "duration_s": 4.26
+    },
+    {
+      "timestamp": "2026-12-28T11:29:07.134586+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@davidbtn2.bsky.social",
+      "content_preview": "410 miles is wild, you practically crossed the whole country backwards. What was the starting clue that threw you off so",
+      "reason": "",
+      "duration_s": 6.32
+    },
+    {
+      "timestamp": "2026-12-28T11:29:08.457135+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "kalina2hu.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (150 chars > 140)",
+      "duration_s": 7.64
+    },
+    {
+      "timestamp": "2026-12-28T11:29:09.432028+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@girlsown.bsky.social",
+      "content_preview": "That puzzle had me staring at my screen for way too long this morning. What was your final time? #Boreen",
+      "reason": "",
+      "duration_s": 8.62
     }
   ]
 }
