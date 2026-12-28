@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-28T21:01:24.681288+00:00",
+    "last_updated": "2026-12-28T21:43:41.541925+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7792,
+    "total_cycles_executed": 7793,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 33,
     "actions_skipped": 6038,
     "failed_operations": 216,
-    "ai_generation_requests": 1955,
+    "ai_generation_requests": 1956,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T01:20:30.373849+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "kzxcellent.live",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 7.99
-    },
     {
       "timestamp": "2026-12-25T02:02:06.909650+00:00",
       "action_type": "original_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "Bluesky varied daily target reached (4/4).",
       "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-28T21:43:41.541886+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "Stop pasting your entire codebase into chat windows.\n\nWe have all dumped huge blocks of code into an AI chat window just",
+      "reason": "",
+      "duration_s": 12.27
     }
   ]
 }
