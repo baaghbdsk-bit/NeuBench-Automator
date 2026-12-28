@@ -1184,6 +1184,15 @@
       "reposts": 1,
       "quotes": 0,
       "metrics_updated_at": "2026-12-27T19:47:04.926952+00:00"
+    },
+    {
+      "posted_at": "2026-12-28T00:01:37.852492+00:00",
+      "title": "Year-end 2026 roundups",
+      "post_ref": "Post published to Bluesky successfully! (URI: at://did:plc:g63e3oxmiwmv24oviigzzbro/app.bsky.feed.post/3n5otkeoybb2r)",
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "quotes": null
     }
   ],
   "profile_snapshot": {
