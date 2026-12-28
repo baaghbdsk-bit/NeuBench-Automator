@@ -65,7 +65,7 @@ jobs:
           MAX_DAILY_X_REPOSTS: '0'
           MAX_DAILY_LINKEDIN: '0'
           MAX_DAILY_BLUESKY: '5'
-          MAX_DAILY_TOTAL: '5'
+          MAX_DAILY_TOTAL: '0'
         run: |
           ACTION="${{ inputs.action || 'bluesky' }}"
           if [ "$ACTION" = "auto" ] || [ -z "$ACTION" ]; then
