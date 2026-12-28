@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-28T01:05:20.082258+00:00",
+    "last_updated": "2026-12-28T02:01:22.563895+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7765,
+    "total_cycles_executed": 7766,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6017,
+    "actions_skipped": 6018,
     "failed_operations": 216,
     "ai_generation_requests": 1951,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-24T22:37:09.380482+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky varied daily target",
-      "content_preview": "",
-      "reason": "Bluesky varied daily target reached (2/2).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-24T22:37:14.114915+00:00",
       "action_type": "reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "Spot. Conflating a desire to get rid of a regime with wanting foreign boots on the ground is a massive leap.\n\nAre we jus",
       "reason": "",
       "duration_s": 8.37
+    },
+    {
+      "timestamp": "2026-12-28T02:01:22.563871+00:00",
+      "action_type": "bluesky",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "Total daily limit reached (5/5).",
+      "duration_s": 0.0
     }
   ]
 }
