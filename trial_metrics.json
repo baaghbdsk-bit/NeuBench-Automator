@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-28T22:01:22.414400+00:00",
+    "last_updated": "2026-12-28T22:28:06.284924+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7794,
+    "total_cycles_executed": 7798,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6039,
+    "actions_skipped": 6040,
     "failed_operations": 216,
     "ai_generation_requests": 1956,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T02:02:06.947105+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-25T02:02:11.444761+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Realistic AI videos blur reality",
-      "content_preview": "",
-      "reason": "weak voice 4/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
-      "duration_s": 4.49
-    },
-    {
-      "timestamp": "2026-12-25T02:02:15.962823+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-25T02:02:15.970295+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.88
-    },
     {
       "timestamp": "2026-12-25T02:02:43.529393+00:00",
       "action_type": "original_post",
@@ -5018,6 +4978,46 @@
       "content_preview": "",
       "reason": "Bluesky varied daily target reached (4/4).",
       "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-28T22:27:58.082482+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@rightnowusa.bsky.social",
+      "content_preview": "That 5pm slot is dangerous because it hits right when everyone starts losing steam for the day. Who you got taking this ",
+      "reason": "",
+      "duration_s": 8.95
+    },
+    {
+      "timestamp": "2026-12-28T22:28:02.902826+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@abbydom.bsky.social",
+      "content_preview": "Some days that is literally the only acceptable mood. What’s your current comfort watch to get through it? #mood",
+      "reason": "",
+      "duration_s": 13.77
+    },
+    {
+      "timestamp": "2026-12-28T22:28:04.011293+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "mrsbettybowers.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (148 chars > 140)",
+      "duration_s": 14.88
+    },
+    {
+      "timestamp": "2026-12-28T22:28:06.284889+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@ladyemily.nebula.tv",
+      "content_preview": "Time travel or multiversal exhaustion, which one finally broke you?",
+      "reason": "",
+      "duration_s": 17.15
     }
   ]
 }

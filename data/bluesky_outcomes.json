@@ -1113,7 +1113,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-28T11:29:09.969807+00:00"
+      "metrics_updated_at": "2026-12-28T22:28:07.301644+00:00"
     },
     {
       "posted_at": "2026-12-25T16:02:17.897637+00:00",
@@ -1123,7 +1123,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-28T11:29:09.969807+00:00"
+      "metrics_updated_at": "2026-12-28T22:28:07.301644+00:00"
     },
     {
       "posted_at": "2026-12-25T18:02:25.863193+00:00",
@@ -1133,7 +1133,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-28T11:29:09.969807+00:00"
+      "metrics_updated_at": "2026-12-28T22:28:07.301644+00:00"
     },
     {
       "posted_at": "2026-12-26T01:02:05.550271+00:00",
@@ -1143,7 +1143,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-28T11:29:09.969807+00:00"
+      "metrics_updated_at": "2026-12-28T22:28:07.301644+00:00"
     },
     {
       "posted_at": "2026-12-26T11:01:58.128658+00:00",
@@ -1153,7 +1153,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-28T11:29:09.969807+00:00"
+      "metrics_updated_at": "2026-12-28T22:28:07.301644+00:00"
     },
     {
       "posted_at": "2026-12-27T00:02:06.860409+00:00",
@@ -1163,7 +1163,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-28T11:29:09.969807+00:00"
+      "metrics_updated_at": "2026-12-28T22:28:07.301644+00:00"
     },
     {
       "posted_at": "2026-12-27T01:02:53.703854+00:00",
@@ -1173,7 +1173,7 @@
       "replies": 0,
       "reposts": 2,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-28T11:29:09.969807+00:00"
+      "metrics_updated_at": "2026-12-28T22:28:07.301644+00:00"
     },
     {
       "posted_at": "2026-12-27T12:53:14.910743+00:00",
@@ -1183,52 +1183,54 @@
       "replies": 1,
       "reposts": 1,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-28T11:29:09.969807+00:00"
+      "metrics_updated_at": "2026-12-28T22:28:07.301644+00:00"
     },
     {
       "posted_at": "2026-12-28T00:01:37.852492+00:00",
       "title": "Year-end 2026 roundups",
       "post_ref": "Post published to Bluesky successfully! (URI: at://did:plc:g63e3oxmiwmv24oviigzzbro/app.bsky.feed.post/3n5otkeoybb2r)",
-      "likes": 0,
+      "likes": 1,
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-28T11:29:09.969807+00:00"
+      "metrics_updated_at": "2026-12-28T22:28:07.301644+00:00"
     },
     {
       "posted_at": "2026-12-28T01:01:34.334150+00:00",
       "title": "Boxing Day activities",
       "post_ref": "Post published to Bluesky successfully! (URI: at://did:plc:g63e3oxmiwmv24oviigzzbro/app.bsky.feed.post/3n5owvkkpf62t)",
-      "likes": 0,
+      "likes": 1,
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-28T11:29:09.969807+00:00"
+      "metrics_updated_at": "2026-12-28T22:28:07.301644+00:00"
     },
     {
       "posted_at": "2026-12-28T18:01:42.889567+00:00",
       "title": "Week between the holidays",
       "post_ref": "Post published to Bluesky successfully! (URI: at://did:plc:g63e3oxmiwmv24oviigzzbro/app.bsky.feed.post/3n5qpvpjdet2a)",
-      "likes": null,
-      "replies": null,
-      "reposts": null,
-      "quotes": null
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "metrics_updated_at": "2026-12-28T22:28:07.301644+00:00"
     },
     {
       "posted_at": "2026-12-28T18:56:55.704399+00:00",
       "title": "College football bowl week",
       "post_ref": "Post published to Bluesky successfully! (URI: at://did:plc:g63e3oxmiwmv24oviigzzbro/app.bsky.feed.post/3n5qsygwvnl2c)",
-      "likes": null,
-      "replies": null,
-      "reposts": null,
-      "quotes": null
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "quotes": 0,
+      "metrics_updated_at": "2026-12-28T22:28:07.301644+00:00"
     }
   ],
   "profile_snapshot": {
-    "captured_at": "2026-12-28T11:29:09.969807+00:00",
+    "captured_at": "2026-12-28T22:28:07.301644+00:00",
     "handle": "neubench.bsky.social",
     "followers": 32,
     "following": 19,
-    "posts": 775
+    "posts": 780
   }
 }
