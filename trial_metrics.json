@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-28T21:43:41.541925+00:00",
+    "last_updated": "2026-12-28T22:01:22.414400+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7793,
+    "total_cycles_executed": 7794,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6038,
+    "actions_skipped": 6039,
     "failed_operations": 216,
     "ai_generation_requests": 1956,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T02:02:06.909650+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "AI review fatigue",
-      "content_preview": "",
-      "reason": "weak voice 5/10: {'pov': 1, 'stakes': 1, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
-      "duration_s": 1.54
-    },
     {
       "timestamp": "2026-12-25T02:02:06.947105+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "Stop pasting your entire codebase into chat windows.\n\nWe have all dumped huge blocks of code into an AI chat window just",
       "reason": "",
       "duration_s": 12.27
+    },
+    {
+      "timestamp": "2026-12-28T22:01:22.414383+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky varied daily target",
+      "content_preview": "",
+      "reason": "Bluesky varied daily target reached (4/4).",
+      "duration_s": 0.0
     }
   ]
 }
