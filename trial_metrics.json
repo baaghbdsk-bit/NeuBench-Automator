@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-28T01:01:34.335970+00:00",
+    "last_updated": "2026-12-28T01:05:20.082258+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7761,
+    "total_cycles_executed": 7765,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6016,
+    "actions_skipped": 6017,
     "failed_operations": 216,
     "ai_generation_requests": 1951,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-24T22:01:55.506129+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.77
-    },
-    {
-      "timestamp": "2026-12-24T22:01:55.513269+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 3.78
-    },
-    {
-      "timestamp": "2026-12-24T22:37:09.349060+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-24T22:37:09.372038+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-24T22:37:09.380482+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +4978,46 @@
       "content_preview": "Boxing Day is officially the festival of staying in your pyjamas until 3 PM, eating leftover cheese, and starting a movi",
       "reason": "",
       "duration_s": 8.03
+    },
+    {
+      "timestamp": "2026-12-28T01:05:16.329349+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@crushbort.bsky.social",
+      "content_preview": "Truer words were never spoken on this app. What color crayon do you think the algorithm prefers today? #bluesky",
+      "reason": "",
+      "duration_s": 4.62
+    },
+    {
+      "timestamp": "2026-12-28T01:05:17.720007+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@discussingfilm.net",
+      "content_preview": "Alex Ross never misses, but at this point half the theater is just going to be cheering for nostalgia cameos instead of ",
+      "reason": "",
+      "duration_s": 6.01
+    },
+    {
+      "timestamp": "2026-12-28T01:05:18.490645+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "ladyemily.nebula.tv",
+      "content_preview": "",
+      "reason": "hook too long for mobile (169 chars > 140)",
+      "duration_s": 6.78
+    },
+    {
+      "timestamp": "2026-12-28T01:05:20.082238+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@mjfree.bsky.social",
+      "content_preview": "Spot. Conflating a desire to get rid of a regime with wanting foreign boots on the ground is a massive leap.\n\nAre we jus",
+      "reason": "",
+      "duration_s": 8.37
     }
   ]
 }
