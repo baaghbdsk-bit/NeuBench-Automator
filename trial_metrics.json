@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-29T17:15:54.636205+00:00",
+    "last_updated": "2026-12-29T18:01:37.569781+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7831,
+    "total_cycles_executed": 7832,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6066,
+    "actions_skipped": 6067,
     "failed_operations": 216,
     "ai_generation_requests": 1960,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T07:01:57.707934+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Meta glasses Dutch court case",
-      "content_preview": "",
-      "reason": "weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
-      "duration_s": 5.98
-    },
     {
       "timestamp": "2026-12-25T07:02:02.216270+00:00",
       "action_type": "reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "hook too long for mobile (172 chars > 140)",
       "duration_s": 13.03
+    },
+    {
+      "timestamp": "2026-12-29T18:01:37.569769+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky varied daily target",
+      "content_preview": "",
+      "reason": "Bluesky varied daily target reached (4/4).",
+      "duration_s": 0.0
     }
   ]
 }
