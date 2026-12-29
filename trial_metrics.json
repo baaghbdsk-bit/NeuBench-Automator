@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-29T23:01:46.805173+00:00",
+    "last_updated": "2026-12-29T23:37:22.192630+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7839,
+    "total_cycles_executed": 7845,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6073,
+    "actions_skipped": 6077,
     "failed_operations": 216,
     "ai_generation_requests": 1961,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T08:02:03.472776+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 3.97
-    },
-    {
-      "timestamp": "2026-12-25T08:02:03.480470+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 3.98
-    },
-    {
-      "timestamp": "2026-12-25T09:01:53.305387+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-25T09:01:53.332250+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-25T09:01:56.442180+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Meta glasses Dutch court case",
-      "content_preview": "",
-      "reason": "weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
-      "duration_s": 3.1
-    },
-    {
-      "timestamp": "2026-12-25T09:02:00.984194+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
     {
       "timestamp": "2026-12-25T09:02:00.993163+00:00",
       "action_type": "reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "Bluesky varied daily target reached (4/4).",
       "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-29T23:37:13.920272+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@brielikethechhes.bsky.social",
+      "content_preview": "Math is honestly the scariest genre of horror. What's another movie that always catches you off guard with its actual ag",
+      "reason": "",
+      "duration_s": 4.49
+    },
+    {
+      "timestamp": "2026-12-29T23:37:14.760857+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "mrsbettybowers.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (178 chars > 140)",
+      "duration_s": 5.33
+    },
+    {
+      "timestamp": "2026-12-29T23:37:17.287400+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "greatdismal.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (184 chars > 140)",
+      "duration_s": 7.86
+    },
+    {
+      "timestamp": "2026-12-29T23:37:19.457631+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "discussingfilm.net",
+      "content_preview": "",
+      "reason": "hook too long for mobile (216 chars > 140)",
+      "duration_s": 10.03
+    },
+    {
+      "timestamp": "2026-12-29T23:37:21.349619+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@darlingebony.bsky.social",
+      "content_preview": "Jurassic Park, and I'm pretty sure my soul left my body during the kitchen velociraptor scene.\n\nWhat's the first movie t",
+      "reason": "",
+      "duration_s": 11.92
+    },
+    {
+      "timestamp": "2026-12-29T23:37:22.192604+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "sameoldghost.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (186 chars > 140)",
+      "duration_s": 12.76
     }
   ]
 }
