@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-29T00:01:40.439694+00:00",
+    "last_updated": "2026-12-29T01:01:26.451804+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7800,
+    "total_cycles_executed": 7801,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 33,
     "actions_skipped": 6041,
     "failed_operations": 216,
-    "ai_generation_requests": 1957,
+    "ai_generation_requests": 1958,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T03:02:01.532249+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-25T03:02:05.366372+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "Give me a billionaire's blank check and I'm instantly remaking Def Jam: Fight for NY with modern physics and the exact s",
       "reason": "",
       "duration_s": 4.91
+    },
+    {
+      "timestamp": "2026-12-29T01:01:26.444689+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Films you'll never watch again",
+      "content_preview": "Requiem for a Dream is an incredible masterpiece that I will literally never, ever put myself through a second time. One",
+      "reason": "",
+      "duration_s": 3.43
     }
   ]
 }
