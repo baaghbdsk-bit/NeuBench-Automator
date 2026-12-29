@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-29T07:01:33.036064+00:00",
+    "last_updated": "2026-12-29T07:06:14.484144+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7808,
+    "total_cycles_executed": 7814,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6047,
+    "actions_skipped": 6052,
     "failed_operations": 216,
     "ai_generation_requests": 1959,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T04:02:12.193358+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-25T04:02:12.201574+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 4.13
-    },
-    {
-      "timestamp": "2026-12-25T04:02:42.497298+00:00",
-      "action_type": "original_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "MCP servers in plain English",
-      "content_preview": "I stopped pasting schemas into chat yesterday and wired up a local MCP server instead. Context stays fresh, but my token",
-      "reason": "",
-      "duration_s": 34.43
-    },
-    {
-      "timestamp": "2026-12-25T05:01:59.874832+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Applied AI vs ML Engineer",
-      "content_preview": "",
-      "reason": "weak voice 5/10: {'pov': 2, 'stakes': 1, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
-      "duration_s": 3.16
-    },
-    {
-      "timestamp": "2026-12-25T05:01:59.897660+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-25T05:02:06.061454+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Meta glasses Dutch court case",
-      "content_preview": "",
-      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 6.16
-    },
     {
       "timestamp": "2026-12-25T05:02:10.711510+00:00",
       "action_type": "reply",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "Holding final Bluesky slot (3/4) for ~17:30 IST.",
       "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-29T07:05:48.550182+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "scottedelman.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (268 chars > 140)",
+      "duration_s": 4.94
+    },
+    {
+      "timestamp": "2026-12-29T07:05:56.112550+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "pecunium.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (206 chars > 140)",
+      "duration_s": 12.5
+    },
+    {
+      "timestamp": "2026-12-29T07:06:02.016513+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@airbagged.bsky.social",
+      "content_preview": "At this point she’s speedrunning any remaining goodwill left for that franchise. How are people even still surprised?",
+      "reason": "",
+      "duration_s": 18.41
+    },
+    {
+      "timestamp": "2026-12-29T07:06:08.461036+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "greatdismal.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (157 chars > 140)",
+      "duration_s": 24.85
+    },
+    {
+      "timestamp": "2026-12-29T07:06:09.338345+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "feenavan2099.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (199 chars > 140)",
+      "duration_s": 25.73
+    },
+    {
+      "timestamp": "2026-12-29T07:06:14.484118+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "counseloroh.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (142 chars > 140)",
+      "duration_s": 30.88
     }
   ]
 }
