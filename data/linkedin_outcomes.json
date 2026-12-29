@@ -578,6 +578,28 @@
         "7d": null,
         "14d": null
       }
+    },
+    {
+      "posted_at": "2026-12-29T19:16:31.830632+00:00",
+      "title": "Platform Engineer vs. DevOps: what actually changed?",
+      "post_urn": "urn:li:ugcPost:7543756857237213184",
+      "visual_format": "notebook_carousel",
+      "category": "",
+      "hook_style": "",
+      "measure_due_at": "2026-12-30T19:16:31.830632+00:00",
+      "impressions": null,
+      "reactions": null,
+      "comments": null,
+      "reposts": null,
+      "saves": null,
+      "profile_views": null,
+      "follower_delta": null,
+      "snapshots": {
+        "24h": null,
+        "72h": null,
+        "7d": null,
+        "14d": null
+      }
     }
   ]
 }
