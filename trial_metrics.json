@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-29T22:12:03.699010+00:00",
+    "last_updated": "2026-12-29T23:01:46.805173+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7838,
+    "total_cycles_executed": 7839,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6072,
+    "actions_skipped": 6073,
     "failed_operations": 216,
     "ai_generation_requests": 1961,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T08:02:03.465105+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
     {
       "timestamp": "2026-12-25T08:02:03.472776+00:00",
       "action_type": "quote_tweet",
@@ -5011,6 +5001,16 @@
     },
     {
       "timestamp": "2026-12-29T22:12:03.698993+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky varied daily target",
+      "content_preview": "",
+      "reason": "Bluesky varied daily target reached (4/4).",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-29T23:01:46.805158+00:00",
       "action_type": "bluesky_post",
       "status": "skipped",
       "is_dry_run": false,
