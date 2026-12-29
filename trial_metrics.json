@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-29T17:01:26.178405+00:00",
+    "last_updated": "2026-12-29T17:15:54.636205+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7825,
+    "total_cycles_executed": 7831,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6062,
+    "actions_skipped": 6066,
     "failed_operations": 216,
     "ai_generation_requests": 1960,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T06:02:02.982872+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Meta glasses Dutch court case",
-      "content_preview": "",
-      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 11.14
-    },
-    {
-      "timestamp": "2026-12-25T06:02:07.280854+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-25T06:02:07.290344+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.76
-    },
-    {
-      "timestamp": "2026-12-25T06:02:07.299623+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 3.77
-    },
-    {
-      "timestamp": "2026-12-25T07:01:51.707515+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-25T07:01:51.724534+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-25T07:01:57.707934+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "Bluesky varied daily target reached (4/4).",
       "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-29T17:15:44.611733+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "greatdismal.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (181 chars > 140)",
+      "duration_s": 3.0
+    },
+    {
+      "timestamp": "2026-12-29T17:15:49.011984+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "counseloroh.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (198 chars > 140)",
+      "duration_s": 7.4
+    },
+    {
+      "timestamp": "2026-12-29T17:15:49.598357+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "darlingebony.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (174 chars > 140)",
+      "duration_s": 7.99
+    },
+    {
+      "timestamp": "2026-12-29T17:15:50.433370+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@innes.bsky.social",
+      "content_preview": "Jurassic Park in a packed theater where half the audience genuinely thought the T-Rex was going to eat us.\n\nWhat's yours",
+      "reason": "",
+      "duration_s": 8.83
+    },
+    {
+      "timestamp": "2026-12-29T17:15:54.027587+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@brielikethechhes.bsky.social",
+      "content_preview": "Fair, refusing to play is the ultimate power move. What's the last movie you watched that actually made you feel old?",
+      "reason": "",
+      "duration_s": 12.42
+    },
+    {
+      "timestamp": "2026-12-29T17:15:54.636166+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "frankr0d.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (172 chars > 140)",
+      "duration_s": 13.03
     }
   ]
 }
