@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-29T04:01:21.497451+00:00",
+    "last_updated": "2026-12-29T05:01:23.201529+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7805,
+    "total_cycles_executed": 7806,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6044,
+    "actions_skipped": 6045,
     "failed_operations": 216,
     "ai_generation_requests": 1959,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T04:02:00.762412+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "30-second project pitch",
-      "content_preview": "",
-      "reason": "weak voice 5/10: {'pov': 0, 'stakes': 1, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 5.23
-    },
     {
       "timestamp": "2026-12-25T04:02:00.784408+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "Holding final Bluesky slot (3/4) for ~17:30 IST.",
       "duration_s": 0.01
+    },
+    {
+      "timestamp": "2026-12-29T05:01:23.201496+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky 17:30 IST slot",
+      "content_preview": "",
+      "reason": "Holding final Bluesky slot (3/4) for ~17:30 IST.",
+      "duration_s": 0.0
     }
   ]
 }
