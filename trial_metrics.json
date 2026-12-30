@@ -1,74 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-30T16:02:08.575530+00:00",
+    "last_updated": "2026-12-30T16:59:57.246554+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7868,
+    "total_cycles_executed": 7873,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6095,
+    "actions_skipped": 6097,
     "failed_operations": 216,
     "ai_generation_requests": 1978,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T12:02:01.261249+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 4.7
-    },
-    {
-      "timestamp": "2026-12-25T12:02:01.269108+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 4.71
-    },
-    {
-      "timestamp": "2026-12-25T13:02:01.281369+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-25T13:02:01.306979+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-25T13:02:06.157168+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Dutch Meta glasses court case",
-      "content_preview": "",
-      "reason": "weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
-      "duration_s": 4.84
-    },
     {
       "timestamp": "2026-12-25T13:02:11.104321+00:00",
       "action_type": "reply",
@@ -5018,6 +4968,56 @@
       "content_preview": "",
       "reason": "weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
       "duration_s": 19.96
+    },
+    {
+      "timestamp": "2026-12-30T16:59:51.428660+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "curatorian.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (159 chars > 140)",
+      "duration_s": 2.94
+    },
+    {
+      "timestamp": "2026-12-30T16:59:52.337296+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@mossworm.bsky.social",
+      "content_preview": "Right? My brain already treats a 40-episode anime like a four-day hostage situation anyway. What show are we not leaving",
+      "reason": "",
+      "duration_s": 3.85
+    },
+    {
+      "timestamp": "2026-12-30T16:59:55.306697+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@wertheimer.bsky.social",
+      "content_preview": "You'd finish three seasons, lose all concept of time, and forget what the outside world even looks like by day two.\n\nWha",
+      "reason": "",
+      "duration_s": 6.82
+    },
+    {
+      "timestamp": "2026-12-30T16:59:56.346604+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "whistberry.northsky.social",
+      "content_preview": "",
+      "reason": "unsourced number: 96 hours; hook too long for mobile (216 chars > 140)",
+      "duration_s": 7.86
+    },
+    {
+      "timestamp": "2026-12-30T16:59:57.246535+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@sazeracla.bsky.social",
+      "content_preview": "Honestly, four days of just Deep Space Nine sounds like the ultimate weekend plan. What's your absolute favorite series ",
+      "reason": "",
+      "duration_s": 8.76
     }
   ]
 }
