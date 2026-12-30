@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-30T12:01:53.042030+00:00",
+    "last_updated": "2026-12-30T13:01:37.503264+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7865,
+    "total_cycles_executed": 7866,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 33,
     "actions_skipped": 6094,
     "failed_operations": 216,
-    "ai_generation_requests": 1975,
+    "ai_generation_requests": 1976,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T12:01:52.431280+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-25T12:01:56.030622+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
       "duration_s": 3.54
+    },
+    {
+      "timestamp": "2026-12-30T13:01:37.492739+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Age yourself with a movie",
+      "content_preview": "Jurassic Park in a packed theater where everyone genuinely lost their minds at the T-Rex roar. Nothing has ever topped t",
+      "reason": "",
+      "duration_s": 6.44
     }
   ]
 }
