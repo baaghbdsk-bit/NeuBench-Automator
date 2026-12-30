@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-30T10:01:35.465094+00:00",
+    "last_updated": "2026-12-30T11:01:35.333783+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7863,
+    "total_cycles_executed": 7864,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 33,
     "actions_skipped": 6093,
     "failed_operations": 216,
-    "ai_generation_requests": 1973,
+    "ai_generation_requests": 1974,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T11:01:53.831105+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 3.74
-    },
     {
       "timestamp": "2026-12-25T12:01:52.405034+00:00",
       "action_type": "original_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "weak voice 6/10: {'pov': 2, 'stakes': 1, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
       "duration_s": 3.98
+    },
+    {
+      "timestamp": "2026-12-30T11:01:35.323282+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Gemini model code breach",
+      "content_preview": "I think a holiday code breach is just the universe telling tech companies to finally log off and take a break. Honestly,",
+      "reason": "",
+      "duration_s": 5.79
     }
   ]
 }
