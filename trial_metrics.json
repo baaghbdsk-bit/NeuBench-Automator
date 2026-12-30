@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-30T06:08:53.476620+00:00",
+    "last_updated": "2026-12-30T06:25:05.517259+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7853,
+    "total_cycles_executed": 7859,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6085,
+    "actions_skipped": 6090,
     "failed_operations": 216,
     "ai_generation_requests": 1969,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T10:30:36.022506+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "earljwjones.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 3.7
-    },
-    {
-      "timestamp": "2026-12-25T10:30:37.411553+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@scottgibbs.bsky.social",
-      "content_preview": "Gotta be a parking lot in Atlanta, right? What's your guess for the ultimate cinematic landmark this time? #Marvel",
-      "reason": "",
-      "duration_s": 5.09
-    },
-    {
-      "timestamp": "2026-12-25T10:30:38.590391+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@helenkennedy.com",
-      "content_preview": "How do you miss by thousands and just leave the website saying six? At that point it’s not an error, it’s just refusing ",
-      "reason": "",
-      "duration_s": 6.27
-    },
-    {
-      "timestamp": "2026-12-25T10:30:39.408138+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "lockebox11.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 7.09
-    },
-    {
-      "timestamp": "2026-12-25T10:30:40.712507+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@gregxb.bsky.social",
-      "content_preview": "The bar is truly on the floor at this point. What’s your actual limit for seeing past behind-the-scenes drama to just en",
-      "reason": "",
-      "duration_s": 8.39
-    },
-    {
-      "timestamp": "2026-12-25T11:01:45.053928+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-25T11:01:45.323649+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "weak voice 6/10: {'pov': 2, 'stakes': 1, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
       "duration_s": 11.9
+    },
+    {
+      "timestamp": "2026-12-30T06:24:47.397542+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "greatdismal.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (167 chars > 140)",
+      "duration_s": 7.36
+    },
+    {
+      "timestamp": "2026-12-30T06:24:52.509866+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "sameoldghost.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (161 chars > 140)",
+      "duration_s": 12.48
+    },
+    {
+      "timestamp": "2026-12-30T06:24:57.890657+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "mcopelov.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (175 chars > 140)",
+      "duration_s": 17.86
+    },
+    {
+      "timestamp": "2026-12-30T06:25:03.355503+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "frankr0d.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (186 chars > 140)",
+      "duration_s": 23.32
+    },
+    {
+      "timestamp": "2026-12-30T06:25:04.680453+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@bodhiboo.bsky.social",
+      "content_preview": "Jurassic Park in a packed theater where half the crowd genuinely thought the T-Rex was going to step right through the s",
+      "reason": "",
+      "duration_s": 24.65
+    },
+    {
+      "timestamp": "2026-12-30T06:25:05.517228+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "mossworm.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (151 chars > 140)",
+      "duration_s": 25.48
     }
   ]
 }
