@@ -1264,6 +1264,15 @@
       "reposts": 0,
       "quotes": 0,
       "metrics_updated_at": "2026-12-30T06:25:06.435640+00:00"
+    },
+    {
+      "posted_at": "2026-12-30T09:01:34.079933+00:00",
+      "title": "Meta defends Alexandr Wang's leaked remarks",
+      "post_ref": "Post published to Bluesky successfully! (URI: at://did:plc:g63e3oxmiwmv24oviigzzbro/app.bsky.feed.post/3n5usnp33qe2c)",
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "quotes": null
     }
   ],
   "profile_snapshot": {
