@@ -1,7 +1,7 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-30T16:01:22.139682+00:00",
+    "last_updated": "2026-12-30T16:02:08.575530+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
@@ -5010,14 +5010,14 @@
       "duration_s": 4.13
     },
     {
-      "timestamp": "2026-12-30T16:01:22.139652+00:00",
+      "timestamp": "2026-12-30T16:02:08.575488+00:00",
       "action_type": "bluesky_post",
       "status": "skipped",
       "is_dry_run": false,
       "target": "Coding with Claude Code",
       "content_preview": "",
       "reason": "weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
-      "duration_s": 16.73
+      "duration_s": 19.96
     }
   ]
 }
