@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-30T23:01:30.474129+00:00",
+    "last_updated": "2026-12-30T23:38:30.423804+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7881,
+    "total_cycles_executed": 7887,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6104,
+    "actions_skipped": 6108,
     "failed_operations": 216,
     "ai_generation_requests": 1986,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T13:21:36.739864+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 4.16
-    },
-    {
-      "timestamp": "2026-12-25T14:02:02.616849+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-25T14:02:02.638852+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-25T14:02:09.711937+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "UK forecast for mild Christmas",
-      "content_preview": "",
-      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 7.07
-    },
-    {
-      "timestamp": "2026-12-25T14:02:14.118512+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-25T14:02:14.368360+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 4.09
-    },
     {
       "timestamp": "2026-12-25T14:02:14.599271+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "weak voice 4/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
       "duration_s": 4.03
+    },
+    {
+      "timestamp": "2026-12-30T23:38:10.786841+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "greatdismal.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (184 chars > 140)",
+      "duration_s": 3.28
+    },
+    {
+      "timestamp": "2026-12-30T23:38:13.369226+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@schiff.senate.gov",
+      "content_preview": "Wild that we even needed a law to stop people from gambling on literal war zones. Just sign the thing already.\n\nWhat too",
+      "reason": "",
+      "duration_s": 5.87
+    },
+    {
+      "timestamp": "2026-12-30T23:38:17.346308+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "phillewis.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (164 chars > 140)",
+      "duration_s": 9.84
+    },
+    {
+      "timestamp": "2026-12-30T23:38:22.578550+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "sameoldghost.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (141 chars > 140)",
+      "duration_s": 15.08
+    },
+    {
+      "timestamp": "2026-12-30T23:38:26.917672+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "vacationdick.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (163 chars > 140)",
+      "duration_s": 19.42
+    },
+    {
+      "timestamp": "2026-12-30T23:38:30.423786+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@mcopelov.bsky.social",
+      "content_preview": "Jurassic Park on the big screen when I was way too young, and that T-Rex roar rattling right through my chest.\n\nWhat mov",
+      "reason": "",
+      "duration_s": 22.92
     }
   ]
 }
