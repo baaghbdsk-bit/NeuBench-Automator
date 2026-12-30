@@ -600,6 +600,28 @@
         "7d": null,
         "14d": null
       }
+    },
+    {
+      "posted_at": "2026-12-30T18:46:24.797271+00:00",
+      "title": "What actually happens when you type a URL and press Enter?",
+      "post_urn": "urn:li:ugcPost:7544111666528157697",
+      "visual_format": "notebook_carousel",
+      "category": "",
+      "hook_style": "",
+      "measure_due_at": "2026-12-31T18:46:24.797271+00:00",
+      "impressions": null,
+      "reactions": null,
+      "comments": null,
+      "reposts": null,
+      "saves": null,
+      "profile_views": null,
+      "follower_delta": null,
+      "snapshots": {
+        "24h": null,
+        "72h": null,
+        "7d": null,
+        "14d": null
+      }
     }
   ]
 }

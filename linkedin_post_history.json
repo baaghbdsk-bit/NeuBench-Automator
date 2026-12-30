@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-29T19:16:31.830632+00:00",
+  "last_success_at": "2026-12-30T18:46:24.797271+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1784,6 +1784,17 @@
       "posted_at": "2026-12-29T19:16:31.830632+00:00",
       "post_urn": "urn:li:ugcPost:7543756857237213184",
       "visual_format": "notebook_carousel"
+    },
+    {
+      "topic_key": "title:1f288901f1390ebedcc16880120d5909",
+      "title": "What actually happens when you type a URL and press Enter?",
+      "url": "",
+      "content_hash": "2feefccb0141474ccdf93839276de674",
+      "opener": "Ever wonder what actually happens when you press Enter?",
+      "status": "success",
+      "posted_at": "2026-12-30T18:46:24.797271+00:00",
+      "post_urn": "urn:li:ugcPost:7544111666528157697",
+      "visual_format": "notebook_carousel"
     }
   ],
   "posted_titles": [
@@ -1948,6 +1959,7 @@
     "li:Monolith vs. Microservices for a new startup: which do you pick?",
     "li:You upload a photo to Instagram: where does it actually go?",
     "li:MCP (Model Context Protocol) explained in plain English",
-    "li:Platform Engineer vs. DevOps: what actually changed?"
+    "li:Platform Engineer vs. DevOps: what actually changed?",
+    "li:What actually happens when you type a URL and press Enter?"
   ]
 }
