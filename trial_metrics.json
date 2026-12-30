@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-30T05:01:29.352218+00:00",
+    "last_updated": "2026-12-30T06:01:36.247613+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7851,
+    "total_cycles_executed": 7852,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6083,
+    "actions_skipped": 6084,
     "failed_operations": 216,
-    "ai_generation_requests": 1967,
+    "ai_generation_requests": 1968,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T10:02:06.068528+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 4.12
-    },
     {
       "timestamp": "2026-12-25T10:02:06.077502+00:00",
       "action_type": "original_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "weak voice 6/10: {'pov': 2, 'stakes': 1, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
       "duration_s": 4.04
+    },
+    {
+      "timestamp": "2026-12-30T06:01:36.247585+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Meta defends Alexandr Wang's leaked remarks",
+      "content_preview": "",
+      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 1, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
+      "duration_s": 12.52
     }
   ]
 }
