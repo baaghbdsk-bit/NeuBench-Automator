@@ -1,7 +1,7 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-30T22:01:41.393227+00:00",
+    "last_updated": "2026-12-30T22:02:20.620757+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
@@ -5010,14 +5010,14 @@
       "duration_s": 3.12
     },
     {
-      "timestamp": "2026-12-30T22:01:41.393193+00:00",
+      "timestamp": "2026-12-30T22:02:20.620721+00:00",
       "action_type": "bluesky_post",
       "status": "skipped",
       "is_dry_run": false,
       "target": "Alexandr Wang apologizes for remarks",
       "content_preview": "",
       "reason": "weak voice 4/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
-      "duration_s": 14.31
+      "duration_s": 6.28
     }
   ]
 }
