@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-31T19:01:25.042332+00:00",
+    "last_updated": "2026-12-31T19:07:01.131412+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7921,
+    "total_cycles_executed": 7922,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 33,
     "actions_skipped": 6137,
     "failed_operations": 216,
-    "ai_generation_requests": 2006,
+    "ai_generation_requests": 2007,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T19:01:54.029103+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.75
-    },
     {
       "timestamp": "2026-12-25T19:01:54.034421+00:00",
       "action_type": "original_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "Bluesky varied daily target reached (4/4).",
       "duration_s": 0.0
+    },
+    {
+      "timestamp": "2026-12-31T19:07:01.131396+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "Ever wonder why some apps load instantly while others crawl?\n\nThe secret is caching, which is simply keeping a copy of d",
+      "reason": "",
+      "duration_s": 20.74
     }
   ]
 }

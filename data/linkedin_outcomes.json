@@ -622,6 +622,28 @@
         "7d": null,
         "14d": null
       }
+    },
+    {
+      "posted_at": "2026-12-31T19:07:01.113575+00:00",
+      "title": "Why apps feel instant even when servers are far away (caching in plain English)",
+      "post_urn": "urn:li:share:7544479239929102336",
+      "visual_format": "text_only",
+      "category": "",
+      "hook_style": "",
+      "measure_due_at": "2027-01-01T19:07:01.113575+00:00",
+      "impressions": null,
+      "reactions": null,
+      "comments": null,
+      "reposts": null,
+      "saves": null,
+      "profile_views": null,
+      "follower_delta": null,
+      "snapshots": {
+        "24h": null,
+        "72h": null,
+        "7d": null,
+        "14d": null
+      }
     }
   ]
 }

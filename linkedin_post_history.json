@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-30T18:46:24.797271+00:00",
+  "last_success_at": "2026-12-31T19:07:01.113575+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1795,6 +1795,17 @@
       "posted_at": "2026-12-30T18:46:24.797271+00:00",
       "post_urn": "urn:li:ugcPost:7544111666528157697",
       "visual_format": "notebook_carousel"
+    },
+    {
+      "topic_key": "title:f6a664082716f5200726baf5dc775bd6",
+      "title": "Why apps feel instant even when servers are far away (caching in plain English)",
+      "url": "",
+      "content_hash": "7534b963f562216e37a456b6860ff3dd",
+      "opener": "Ever wonder why some apps load instantly while others crawl?",
+      "status": "success",
+      "posted_at": "2026-12-31T19:07:01.113575+00:00",
+      "post_urn": "urn:li:share:7544479239929102336",
+      "visual_format": "text_only"
     }
   ],
   "posted_titles": [
@@ -1960,6 +1971,7 @@
     "li:You upload a photo to Instagram: where does it actually go?",
     "li:MCP (Model Context Protocol) explained in plain English",
     "li:Platform Engineer vs. DevOps: what actually changed?",
-    "li:What actually happens when you type a URL and press Enter?"
+    "li:What actually happens when you type a URL and press Enter?",
+    "li:Why apps feel instant even when servers are far away (caching in plain English)"
   ]
 }
