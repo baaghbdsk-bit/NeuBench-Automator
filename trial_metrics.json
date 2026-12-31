@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-31T06:07:53.393134+00:00",
+    "last_updated": "2026-12-31T06:20:10.481115+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7895,
+    "total_cycles_executed": 7901,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6116,
+    "actions_skipped": 6121,
     "failed_operations": 216,
     "ai_generation_requests": 1994,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T16:02:06.311482+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-25T16:02:17.890430+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "UK forecast for mild Christmas",
-      "content_preview": "I hate wearing a heavy winter coat just to go for a festive walk, so a sixteen-degree Christmas sounds honestly amazing.",
-      "reason": "",
-      "duration_s": 11.57
-    },
-    {
-      "timestamp": "2026-12-25T16:02:22.276894+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-25T16:02:22.284446+00:00",
-      "action_type": "quote_tweet",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unquoted trending tweet found",
-      "duration_s": 3.79
-    },
-    {
-      "timestamp": "2026-12-25T16:02:22.292486+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 3.8
-    },
-    {
-      "timestamp": "2026-12-25T17:01:53.309098+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-25T17:01:53.326517+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "weak voice 4/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
       "duration_s": 10.55
+    },
+    {
+      "timestamp": "2026-12-31T06:19:59.011699+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "therealjackhopkins.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (161 chars > 140)",
+      "duration_s": 4.11
+    },
+    {
+      "timestamp": "2026-12-31T06:20:02.019544+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "altnps.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (216 chars > 140)",
+      "duration_s": 7.11
+    },
+    {
+      "timestamp": "2026-12-31T06:20:03.061837+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@stevefm20.bsky.social",
+      "content_preview": "Politics really do operate on an entirely different logic than the rest of the world. Who saw that assignment coming? #p",
+      "reason": "",
+      "duration_s": 8.16
+    },
+    {
+      "timestamp": "2026-12-31T06:20:06.645101+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "lobsteritus.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (150 chars > 140)",
+      "duration_s": 11.74
+    },
+    {
+      "timestamp": "2026-12-31T06:20:07.363404+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "mcfaulmike.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (173 chars > 140)",
+      "duration_s": 12.46
+    },
+    {
+      "timestamp": "2026-12-31T06:20:10.481088+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "rawstory.com",
+      "content_preview": "",
+      "reason": "hook too long for mobile (153 chars > 140)",
+      "duration_s": 15.58
     }
   ]
 }
