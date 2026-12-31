@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-31T08:01:29.453296+00:00",
+    "last_updated": "2026-12-31T09:01:38.379847+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7903,
+    "total_cycles_executed": 7904,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 33,
     "actions_skipped": 6123,
     "failed_operations": 216,
-    "ai_generation_requests": 1996,
+    "ai_generation_requests": 1997,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T17:02:03.573361+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
     {
       "timestamp": "2026-12-25T17:02:03.580290+00:00",
       "action_type": "reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "weak voice 4/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
       "duration_s": 3.24
+    },
+    {
+      "timestamp": "2026-12-31T09:01:38.369148+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Tao Lin's AI unemployment video",
+      "content_preview": "I honestly think we are sleepwalking right into this whole mass unemployment thing just because tech researchers keep ta",
+      "reason": "",
+      "duration_s": 5.8
     }
   ]
 }
