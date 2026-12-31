@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-31T17:01:43.667303+00:00",
+    "last_updated": "2026-12-31T17:11:55.166170+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7913,
+    "total_cycles_executed": 7919,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6129,
+    "actions_skipped": 6135,
     "failed_operations": 216,
     "ai_generation_requests": 2006,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T18:43:12.763055+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "culturecrave.co",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 6.76
-    },
-    {
-      "timestamp": "2026-12-25T18:43:16.072369+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@hardlewis.bsky.social",
-      "content_preview": "Honestly the third act completely won me over when I thought for sure it was going off the rails. What part actually sur",
-      "reason": "",
-      "duration_s": 10.07
-    },
-    {
-      "timestamp": "2026-12-25T18:43:18.762802+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "jpjordan.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 12.76
-    },
-    {
-      "timestamp": "2026-12-25T18:43:19.962414+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@grantwhite.bsky.social",
-      "content_preview": "At this point the roster is so big they’re gonna need a whole stadium just for the group hero shot. Are we actually read",
-      "reason": "",
-      "duration_s": 13.96
-    },
-    {
-      "timestamp": "2026-12-25T19:01:49.095148+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-25T19:01:49.359152+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-25T19:01:49.716797+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "Seeing everyone post their Art vs Artist collages always makes me feel wildly unproductive, and it's barely even March y",
       "reason": "",
       "duration_s": 11.35
+    },
+    {
+      "timestamp": "2026-12-31T17:11:42.087217+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "therealjackhopkins.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (141 chars > 140)",
+      "duration_s": 7.08
+    },
+    {
+      "timestamp": "2026-12-31T17:11:44.653578+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "altnps.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (173 chars > 140)",
+      "duration_s": 9.65
+    },
+    {
+      "timestamp": "2026-12-31T17:11:45.643356+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "sachlichepolitik.eurosky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (167 chars > 140)",
+      "duration_s": 10.64
+    },
+    {
+      "timestamp": "2026-12-31T17:11:49.058931+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "phillipspobrien.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (191 chars > 140)",
+      "duration_s": 14.05
+    },
+    {
+      "timestamp": "2026-12-31T17:11:51.964073+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "lobsteritus.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (144 chars > 140)",
+      "duration_s": 16.96
+    },
+    {
+      "timestamp": "2026-12-31T17:11:55.166135+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "joeabercrombie.com",
+      "content_preview": "",
+      "reason": "unsourced number: 80%; hook too long for mobile (175 chars > 140)",
+      "duration_s": 20.16
     }
   ]
 }

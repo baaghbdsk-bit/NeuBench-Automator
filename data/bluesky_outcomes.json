@@ -1173,7 +1173,7 @@
       "replies": 0,
       "reposts": 2,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-31T06:20:11.537894+00:00"
+      "metrics_updated_at": "2026-12-31T17:11:55.868662+00:00"
     },
     {
       "posted_at": "2026-12-27T12:53:14.910743+00:00",
@@ -1183,7 +1183,7 @@
       "replies": 1,
       "reposts": 1,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-31T06:20:11.537894+00:00"
+      "metrics_updated_at": "2026-12-31T17:11:55.868662+00:00"
     },
     {
       "posted_at": "2026-12-28T00:01:37.852492+00:00",
@@ -1193,7 +1193,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-31T06:20:11.537894+00:00"
+      "metrics_updated_at": "2026-12-31T17:11:55.868662+00:00"
     },
     {
       "posted_at": "2026-12-28T01:01:34.334150+00:00",
@@ -1203,7 +1203,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-31T06:20:11.537894+00:00"
+      "metrics_updated_at": "2026-12-31T17:11:55.868662+00:00"
     },
     {
       "posted_at": "2026-12-28T18:01:42.889567+00:00",
@@ -1213,7 +1213,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-31T06:20:11.537894+00:00"
+      "metrics_updated_at": "2026-12-31T17:11:55.868662+00:00"
     },
     {
       "posted_at": "2026-12-28T18:56:55.704399+00:00",
@@ -1223,7 +1223,7 @@
       "replies": 1,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-31T06:20:11.537894+00:00"
+      "metrics_updated_at": "2026-12-31T17:11:55.868662+00:00"
     },
     {
       "posted_at": "2026-12-29T00:01:40.438313+00:00",
@@ -1233,7 +1233,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-31T06:20:11.537894+00:00"
+      "metrics_updated_at": "2026-12-31T17:11:55.868662+00:00"
     },
     {
       "posted_at": "2026-12-29T01:01:26.450918+00:00",
@@ -1243,7 +1243,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-31T06:20:11.537894+00:00"
+      "metrics_updated_at": "2026-12-31T17:11:55.868662+00:00"
     },
     {
       "posted_at": "2026-12-29T02:01:41.613825+00:00",
@@ -1253,7 +1253,7 @@
       "replies": 0,
       "reposts": 1,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-31T06:20:11.537894+00:00"
+      "metrics_updated_at": "2026-12-31T17:11:55.868662+00:00"
     },
     {
       "posted_at": "2026-12-29T11:01:31.365382+00:00",
@@ -1263,7 +1263,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-31T06:20:11.537894+00:00"
+      "metrics_updated_at": "2026-12-31T17:11:55.868662+00:00"
     },
     {
       "posted_at": "2026-12-30T09:01:34.079933+00:00",
@@ -1273,7 +1273,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-31T06:20:11.537894+00:00"
+      "metrics_updated_at": "2026-12-31T17:11:55.868662+00:00"
     },
     {
       "posted_at": "2026-12-30T11:01:35.332325+00:00",
@@ -1283,7 +1283,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-31T06:20:11.537894+00:00"
+      "metrics_updated_at": "2026-12-31T17:11:55.868662+00:00"
     },
     {
       "posted_at": "2026-12-30T13:01:37.501796+00:00",
@@ -1293,7 +1293,7 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-31T06:20:11.537894+00:00"
+      "metrics_updated_at": "2026-12-31T17:11:55.868662+00:00"
     },
     {
       "posted_at": "2026-12-30T15:01:31.432704+00:00",
@@ -1303,50 +1303,54 @@
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
-      "metrics_updated_at": "2026-12-31T06:20:11.537894+00:00"
+      "metrics_updated_at": "2026-12-31T17:11:55.868662+00:00"
     },
     {
       "posted_at": "2026-12-31T09:01:38.378399+00:00",
       "title": "Tao Lin's AI unemployment video",
       "post_ref": "Post published to Bluesky successfully! (URI: at://did:plc:g63e3oxmiwmv24oviigzzbro/app.bsky.feed.post/3n5xd4qmk3w2i)",
-      "likes": null,
-      "replies": null,
-      "reposts": null,
-      "quotes": null
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "metrics_updated_at": "2026-12-31T17:11:55.868662+00:00"
     },
     {
       "posted_at": "2026-12-31T16:01:40.937251+00:00",
       "title": "Personal 2026 year in review",
       "post_ref": "Post published to Bluesky successfully! (URI: at://did:plc:g63e3oxmiwmv24oviigzzbro/app.bsky.feed.post/3n5y2ltnpx62t)",
-      "likes": null,
-      "replies": null,
-      "reposts": null,
-      "quotes": null
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "metrics_updated_at": "2026-12-31T17:11:55.868662+00:00"
     },
     {
       "posted_at": "2026-12-31T16:21:14.437289+00:00",
       "title": "New Year's Eve party ideas",
       "post_ref": "Post published to Bluesky successfully! (URI: at://did:plc:g63e3oxmiwmv24oviigzzbro/app.bsky.feed.post/3n5y3ossk5y2a)",
-      "likes": null,
-      "replies": null,
-      "reposts": null,
-      "quotes": null
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "metrics_updated_at": "2026-12-31T17:11:55.868662+00:00"
     },
     {
       "posted_at": "2026-12-31T17:01:43.665697+00:00",
       "title": "Art vs. Artist 2026",
       "post_ref": "Post published to Bluesky successfully! (URI: at://did:plc:g63e3oxmiwmv24oviigzzbro/app.bsky.feed.post/3n5y5x7itxy2r)",
-      "likes": null,
-      "replies": null,
-      "reposts": null,
-      "quotes": null
+      "likes": 1,
+      "replies": 0,
+      "reposts": 1,
+      "quotes": 0,
+      "metrics_updated_at": "2026-12-31T17:11:55.868662+00:00"
     }
   ],
   "profile_snapshot": {
-    "captured_at": "2026-12-31T06:20:11.537894+00:00",
+    "captured_at": "2026-12-31T17:11:55.868662+00:00",
     "handle": "neubench.bsky.social",
     "followers": 34,
     "following": 19,
-    "posts": 801
+    "posts": 805
   }
 }
