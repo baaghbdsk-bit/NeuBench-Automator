@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-31T19:07:01.131412+00:00",
+    "last_updated": "2026-12-31T20:01:21.826685+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7922,
+    "total_cycles_executed": 7923,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6137,
+    "actions_skipped": 6138,
     "failed_operations": 216,
     "ai_generation_requests": 2007,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T19:01:54.034421+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 3.76
-    },
     {
       "timestamp": "2026-12-25T20:02:17.334253+00:00",
       "action_type": "original_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "Ever wonder why some apps load instantly while others crawl?\n\nThe secret is caching, which is simply keeping a copy of d",
       "reason": "",
       "duration_s": 20.74
+    },
+    {
+      "timestamp": "2026-12-31T20:01:21.826671+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky varied daily target",
+      "content_preview": "",
+      "reason": "Bluesky varied daily target reached (4/4).",
+      "duration_s": 0.0
     }
   ]
 }
