@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "ayesha curry",
     "li:sbi share price",
     "bsky:Test-Time Scaling for Diffusion Language Models with Frequency-Aware Remasking",
     "weather chicago",
@@ -499,7 +498,8 @@
     "bsky:Age yourself with a movie",
     "bsky:One TV show for four days",
     "bsky:Tao Lin's AI unemployment video",
-    "bsky:Personal 2026 year in review"
+    "bsky:Personal 2026 year in review",
+    "bsky:New Year's Eve party ideas"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1408,7 +1408,8 @@
         "post:b9c749f668caec1d2bcc4fb85ea158f02b5b5b8644ab368281f90188a39854eb",
         "post:7cfac4464477ad95bc4490a391d9e865c91c08c4ffdd5bf554e7da9f5de0b90d",
         "post:3f4d43f6264c533926f88cbf2efe10e1e57f3aabf84e86108d12f6070e0cb101",
-        "post:86ef4addb643cf7e93cf008a8032735180b00eb2d3f841717595eb225634165b"
+        "post:86ef4addb643cf7e93cf008a8032735180b00eb2d3f841717595eb225634165b",
+        "post:9b1d7ef43595eb6f00d47ca1429f8189f201ddcca9e26117c6f92265af616297"
       ],
       "pending": [
         {
