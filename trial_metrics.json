@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2026-12-31T17:11:55.166170+00:00",
+    "last_updated": "2026-12-31T18:01:21.602910+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7919,
+    "total_cycles_executed": 7920,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6135,
+    "actions_skipped": 6136,
     "failed_operations": 216,
     "ai_generation_requests": 2006,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T19:01:49.716797+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (3/3).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-25T19:01:54.023105+00:00",
       "action_type": "reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "unsourced number: 80%; hook too long for mobile (175 chars > 140)",
       "duration_s": 20.16
+    },
+    {
+      "timestamp": "2026-12-31T18:01:21.602888+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Bluesky varied daily target",
+      "content_preview": "",
+      "reason": "Bluesky varied daily target reached (4/4).",
+      "duration_s": 0.01
     }
   ]
 }
