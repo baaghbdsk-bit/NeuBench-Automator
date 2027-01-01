@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2027-01-01T22:13:13.657586+00:00",
+    "last_updated": "2027-01-01T23:01:25.618940+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7969,
+    "total_cycles_executed": 7970,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6172,
+    "actions_skipped": 6173,
     "failed_operations": 216,
     "ai_generation_requests": 2029,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-26T02:01:52.047128+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "College code vs real codebases",
-      "content_preview": "",
-      "reason": "weak voice 5/10: {'pov': 0, 'stakes': 1, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 5.08
-    },
     {
       "timestamp": "2026-12-26T02:01:52.087247+00:00",
       "action_type": "linkedin_post",
@@ -5011,6 +5001,16 @@
     },
     {
       "timestamp": "2027-01-01T22:13:13.657551+00:00",
+      "action_type": "bluesky",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (5/5).",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2027-01-01T23:01:25.618909+00:00",
       "action_type": "bluesky",
       "status": "skipped",
       "is_dry_run": false,
