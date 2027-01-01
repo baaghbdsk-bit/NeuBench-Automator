@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "weather chicago",
     "rockstar",
     "bsky:Prompt2Echo (P2Echo): Text-Prompted Multi-View Echocardiography Segmentation with One Model",
     "account",
@@ -499,7 +498,8 @@
     "bsky:Personal 2026 year in review",
     "bsky:New Year's Eve party ideas",
     "bsky:Art vs. Artist 2026",
-    "bsky:Tesla humanoid robots video"
+    "bsky:Tesla humanoid robots video",
+    "bsky:El Niño storms batter California"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1411,7 +1411,8 @@
         "post:86ef4addb643cf7e93cf008a8032735180b00eb2d3f841717595eb225634165b",
         "post:9b1d7ef43595eb6f00d47ca1429f8189f201ddcca9e26117c6f92265af616297",
         "post:faae583ee770cab6192ce338ff3ccd3f2dc25f40d17b231f243db28a8d6e3c00",
-        "post:47fe0e97b5b750112c2064de85b2683874e6efae6f2a3c7fe47bebbfdc150f46"
+        "post:47fe0e97b5b750112c2064de85b2683874e6efae6f2a3c7fe47bebbfdc150f46",
+        "post:289c5672329e206a4da994a218332ba5026e9a1809ff99affc95fde294ba4d6c"
       ],
       "pending": [
         {
