@@ -1,6 +1,5 @@
 {
   "posted_tweets": [
-    "bsky:Prompt2Echo (P2Echo): Text-Prompted Multi-View Echocardiography Segmentation with One Model",
     "account",
     "buffalo vs ball state prediction",
     "bsky:CoreWeave turns to customer prepayments, shorter contracts to fund AI growth",
@@ -499,7 +498,8 @@
     "bsky:Art vs. Artist 2026",
     "bsky:Tesla humanoid robots video",
     "bsky:El Niño storms batter California",
-    "bsky:\"2027 game face\" meme"
+    "bsky:\"2027 game face\" meme",
+    "bsky:2026 year in reading"
   ],
   "replied_urls": [
     "https://x.com/unusual_whales/status/2086422490872713578",
@@ -1413,7 +1413,8 @@
         "post:faae583ee770cab6192ce338ff3ccd3f2dc25f40d17b231f243db28a8d6e3c00",
         "post:47fe0e97b5b750112c2064de85b2683874e6efae6f2a3c7fe47bebbfdc150f46",
         "post:289c5672329e206a4da994a218332ba5026e9a1809ff99affc95fde294ba4d6c",
-        "post:dac0333eca4c74ec0c2d0ab02d5bf509c9fe5735e7f66f4b161191da9c615b75"
+        "post:dac0333eca4c74ec0c2d0ab02d5bf509c9fe5735e7f66f4b161191da9c615b75",
+        "post:b05e4b8e68c83f568e6d7577acf54ecde4d0535d713c73e404e579e6f446b3ba"
       ],
       "pending": [
         {

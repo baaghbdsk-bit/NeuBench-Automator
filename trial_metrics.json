@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2027-01-01T16:01:41.578873+00:00",
+    "last_updated": "2027-01-01T17:01:24.937638+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7957,
+    "total_cycles_executed": 7958,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 33,
     "actions_skipped": 6166,
     "failed_operations": 216,
-    "ai_generation_requests": 2026,
+    "ai_generation_requests": 2027,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-26T01:02:00.832898+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "What happens when you hit Enter on a URL",
-      "content_preview": "",
-      "reason": "weak voice 3/10: {'pov': 0, 'stakes': 1, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
-      "duration_s": 5.69
-    },
     {
       "timestamp": "2026-12-26T01:02:00.877321+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "People are already practicing their \"2027 game face\" like we aren't all just going to be staring blankly at a screen eat",
       "reason": "",
       "duration_s": 3.17
+    },
+    {
+      "timestamp": "2027-01-01T17:01:24.926770+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "2026 year in reading",
+      "content_preview": "Seeing everyone post their massive reading challenge totals is making me feel like I need to step up my game, or finally",
+      "reason": "",
+      "duration_s": 2.73
     }
   ]
 }
