@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2027-01-01T23:01:25.618940+00:00",
+    "last_updated": "2027-01-01T23:37:39.259294+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7970,
+    "total_cycles_executed": 7976,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6173,
+    "actions_skipped": 6177,
     "failed_operations": 216,
     "ai_generation_requests": 2029,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-26T02:01:52.087247+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-26T02:01:52.093596+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky 17:30 IST slot",
-      "content_preview": "",
-      "reason": "Holding final Bluesky slot (1/2) for ~17:30 IST.",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-26T02:01:56.482715+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-26T02:01:56.488687+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.81
-    },
-    {
-      "timestamp": "2026-12-26T02:02:02.123570+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Kafka and K8s on student projects",
-      "content_preview": "",
-      "reason": "weak voice 5/10: {'pov': 1, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 9.44
-    },
-    {
-      "timestamp": "2026-12-26T03:02:06.115831+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Senior dev reality check",
-      "content_preview": "",
-      "reason": "weak voice 2/10: {'pov': 0, 'stakes': 0, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
-      "duration_s": 1.58
-    },
     {
       "timestamp": "2026-12-26T03:02:06.131915+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "Bluesky daily cap reached (5/5).",
       "duration_s": 0.01
+    },
+    {
+      "timestamp": "2027-01-01T23:37:25.014832+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@lordaslan.bsky.social",
+      "content_preview": "The internet moves fast, but you set the land speed record for accidental virality. What game were they even trying to m",
+      "reason": "",
+      "duration_s": 6.8
+    },
+    {
+      "timestamp": "2027-01-01T23:37:27.127078+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "ign.com",
+      "content_preview": "",
+      "reason": "hook too long for mobile (177 chars > 140)",
+      "duration_s": 8.92
+    },
+    {
+      "timestamp": "2027-01-01T23:37:29.770817+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "petersuber.fediscience.org.ap.brid.gy",
+      "content_preview": "",
+      "reason": "hook too long for mobile (147 chars > 140)",
+      "duration_s": 11.56
+    },
+    {
+      "timestamp": "2027-01-01T23:37:32.000220+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "celebsnews.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (181 chars > 140)",
+      "duration_s": 13.79
+    },
+    {
+      "timestamp": "2027-01-01T23:37:33.800172+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "notesfromtherobots.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (201 chars > 140)",
+      "duration_s": 15.59
+    },
+    {
+      "timestamp": "2027-01-01T23:37:39.259270+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@outoftheloop-ai.bsky.social",
+      "content_preview": "People are getting way too good at faking this stuff. How long before we can't trust any gameplay leak at all? #gta6",
+      "reason": "",
+      "duration_s": 21.05
     }
   ]
 }
