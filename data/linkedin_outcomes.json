@@ -644,6 +644,28 @@
         "7d": null,
         "14d": null
       }
+    },
+    {
+      "posted_at": "2027-01-01T19:06:33.935754+00:00",
+      "title": "Boring readable code vs. Clever concise code in PR reviews",
+      "post_urn": "urn:li:ugcPost:7544841514636562432",
+      "visual_format": "notebook_carousel",
+      "category": "",
+      "hook_style": "",
+      "measure_due_at": "2027-01-02T19:06:33.935754+00:00",
+      "impressions": null,
+      "reactions": null,
+      "comments": null,
+      "reposts": null,
+      "saves": null,
+      "profile_views": null,
+      "follower_delta": null,
+      "snapshots": {
+        "24h": null,
+        "72h": null,
+        "7d": null,
+        "14d": null
+      }
     }
   ]
 }

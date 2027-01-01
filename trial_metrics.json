@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2027-01-01T19:01:23.550744+00:00",
+    "last_updated": "2027-01-01T19:06:33.947994+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7964,
+    "total_cycles_executed": 7965,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 33,
     "actions_skipped": 6168,
     "failed_operations": 216,
-    "ai_generation_requests": 2028,
+    "ai_generation_requests": 2029,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-26T01:10:52.314084+00:00",
-      "action_type": "bluesky_reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "earljwjones.bsky.social",
-      "content_preview": "",
-      "reason": "first line is a question, not a claim",
-      "duration_s": 3.6
-    },
     {
       "timestamp": "2026-12-26T01:10:53.173710+00:00",
       "action_type": "bluesky_reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "Bluesky daily cap reached (5/5).",
       "duration_s": 0.0
+    },
+    {
+      "timestamp": "2027-01-01T19:06:33.947973+00:00",
+      "action_type": "linkedin_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "LinkedIn B2B",
+      "content_preview": "Clever one-liner code or boring readable code in your PR?\n\nEvery time you write code, you make a silent choice. You can ",
+      "reason": "",
+      "duration_s": 19.51
     }
   ]
 }

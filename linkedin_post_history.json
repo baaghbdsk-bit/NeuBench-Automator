@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2026-12-31T19:07:01.113575+00:00",
+  "last_success_at": "2027-01-01T19:06:33.935754+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1806,6 +1806,17 @@
       "posted_at": "2026-12-31T19:07:01.113575+00:00",
       "post_urn": "urn:li:share:7544479239929102336",
       "visual_format": "text_only"
+    },
+    {
+      "topic_key": "title:c21b578e51c58c45026e3673f00cbd3a",
+      "title": "Boring readable code vs. Clever concise code in PR reviews",
+      "url": "",
+      "content_hash": "8d4518f474e9ef70cf1fb459fd11ef9e",
+      "opener": "Clever one-liner code or boring readable code in your PR?",
+      "status": "success",
+      "posted_at": "2027-01-01T19:06:33.935754+00:00",
+      "post_urn": "urn:li:ugcPost:7544841514636562432",
+      "visual_format": "notebook_carousel"
     }
   ],
   "posted_titles": [
@@ -1972,6 +1983,7 @@
     "li:MCP (Model Context Protocol) explained in plain English",
     "li:Platform Engineer vs. DevOps: what actually changed?",
     "li:What actually happens when you type a URL and press Enter?",
-    "li:Why apps feel instant even when servers are far away (caching in plain English)"
+    "li:Why apps feel instant even when servers are far away (caching in plain English)",
+    "li:Boring readable code vs. Clever concise code in PR reviews"
   ]
 }
