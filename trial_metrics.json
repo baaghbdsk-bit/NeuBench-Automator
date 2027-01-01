@@ -1,64 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2027-01-01T17:01:24.937638+00:00",
+    "last_updated": "2027-01-01T17:24:37.778379+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7958,
+    "total_cycles_executed": 7962,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6166,
+    "actions_skipped": 6167,
     "failed_operations": 216,
     "ai_generation_requests": 2027,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-26T01:02:00.877321+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-26T01:02:05.541573+00:00",
-      "action_type": "bluesky_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "OpenAI report on AI agent \"wedding\"",
-      "content_preview": "I honestly think these agent \"wedding\" reports are just devs getting carried away with vibes instead of actual breakthro",
-      "reason": "",
-      "duration_s": 4.64
-    },
-    {
-      "timestamp": "2026-12-26T01:02:10.493347+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-26T01:02:10.653508+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 4.42
-    },
     {
       "timestamp": "2026-12-26T01:02:12.960789+00:00",
       "action_type": "original_post",
@@ -5018,6 +4978,46 @@
       "content_preview": "Seeing everyone post their massive reading challenge totals is making me feel like I need to step up my game, or finally",
       "reason": "",
       "duration_s": 2.73
+    },
+    {
+      "timestamp": "2027-01-01T17:24:29.804997+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@jefftiedrich.bsky.social",
+      "content_preview": "Bro we are barely through January and we already need a three-part series just for week one. What’s your cutoff for part",
+      "reason": "",
+      "duration_s": 5.66
+    },
+    {
+      "timestamp": "2027-01-01T17:24:30.295086+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "swordsjew.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (145 chars > 140)",
+      "duration_s": 6.15
+    },
+    {
+      "timestamp": "2027-01-01T17:24:33.460093+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@jefftiedrich.bsky.social",
+      "content_preview": "Only part two and we already need a three-part series? At this rate 2026 is going to need a box set.\n\nWhat's the absolut",
+      "reason": "",
+      "duration_s": 9.31
+    },
+    {
+      "timestamp": "2027-01-01T17:24:37.778328+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@jefftiedrich.bsky.social",
+      "content_preview": "Three parts just to cover *part* of the year feels generous at this point. How many volumes is the complete set going to",
+      "reason": "",
+      "duration_s": 13.63
     }
   ]
 }
