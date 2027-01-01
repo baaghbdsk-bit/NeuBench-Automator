@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2027-01-01T21:01:20.233116+00:00",
+    "last_updated": "2027-01-01T22:01:15.211676+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7967,
+    "total_cycles_executed": 7968,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6170,
+    "actions_skipped": 6171,
     "failed_operations": 216,
     "ai_generation_requests": 2029,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-26T01:10:54.752809+00:00",
-      "action_type": "bluesky_reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "@meekayelah.blacksky.app",
-      "content_preview": "Bro unlocked the same grit they're gonna need to cast Robert Downey Jr as Doctor Doom. How dry was your throat after tha",
-      "reason": "",
-      "duration_s": 6.04
-    },
     {
       "timestamp": "2026-12-26T01:10:55.649933+00:00",
       "action_type": "bluesky_reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "Bluesky daily cap reached (5/5).",
       "duration_s": 0.01
+    },
+    {
+      "timestamp": "2027-01-01T22:01:15.211659+00:00",
+      "action_type": "bluesky",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "",
+      "content_preview": "",
+      "reason": "Bluesky daily cap reached (5/5).",
+      "duration_s": 0.0
     }
   ]
 }
