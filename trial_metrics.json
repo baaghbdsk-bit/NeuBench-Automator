@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2027-01-01T06:01:33.060265+00:00",
+    "last_updated": "2027-01-01T06:53:32.629010+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7940,
+    "total_cycles_executed": 7946,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6154,
+    "actions_skipped": 6158,
     "failed_operations": 216,
     "ai_generation_requests": 2015,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-25T22:37:12.559176+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (1/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-25T22:37:12.564541+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky daily cap",
-      "content_preview": "",
-      "reason": "Bluesky daily cap reached (3/3).",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-25T22:37:16.718634+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-25T22:37:16.724313+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.71
-    },
-    {
-      "timestamp": "2026-12-25T22:37:16.729680+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 3.72
-    },
-    {
-      "timestamp": "2026-12-25T23:02:03.772395+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-25T23:02:03.795885+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "weak voice 5/10: {'pov': 2, 'stakes': 1, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
       "duration_s": 7.35
+    },
+    {
+      "timestamp": "2027-01-01T06:53:22.229036+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "joekatz45.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (154 chars > 140)",
+      "duration_s": 4.88
+    },
+    {
+      "timestamp": "2027-01-01T06:53:24.184965+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "trans.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (156 chars > 140)",
+      "duration_s": 6.83
+    },
+    {
+      "timestamp": "2027-01-01T06:53:25.848923+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "nytimes.com",
+      "content_preview": "",
+      "reason": "hook too long for mobile (144 chars > 140)",
+      "duration_s": 8.5
+    },
+    {
+      "timestamp": "2027-01-01T06:53:27.967820+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@thespaceshipper.com",
+      "content_preview": "They really said \"let's appeal to three very specific crowds at once\" and honestly it worked. Which part got you the mos",
+      "reason": "",
+      "duration_s": 10.62
+    },
+    {
+      "timestamp": "2027-01-01T06:53:29.523275+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "theswu.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (188 chars > 140)",
+      "duration_s": 12.17
+    },
+    {
+      "timestamp": "2027-01-01T06:53:32.628992+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@thatericalper.com",
+      "content_preview": "Man, Los Lobos is such a legendary band that never really got their full flowers. What's your absolute favorite track of",
+      "reason": "",
+      "duration_s": 15.28
     }
   ]
 }
