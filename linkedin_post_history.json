@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_success_at": "2027-01-01T19:06:33.935754+00:00",
+  "last_success_at": "2027-01-02T17:36:12.915211+00:00",
   "last_unknown_at": null,
   "posts": [
     {
@@ -1817,6 +1817,17 @@
       "posted_at": "2027-01-01T19:06:33.935754+00:00",
       "post_urn": "urn:li:ugcPost:7544841514636562432",
       "visual_format": "notebook_carousel"
+    },
+    {
+      "topic_key": "title:dba5d4646186e1920a07fa9442204d91",
+      "title": "How RAG works in 4 plain-English steps (why chatbots cite your own docs)",
+      "url": "",
+      "content_hash": "3fd8282c6e74ed20795e0bbda7133d5c",
+      "opener": "Train AI on your company docs or build from scratch?",
+      "status": "success",
+      "posted_at": "2027-01-02T17:36:12.915211+00:00",
+      "post_urn": "urn:li:share:7545181163443736576",
+      "visual_format": "text_only"
     }
   ],
   "posted_titles": [
@@ -1984,6 +1995,7 @@
     "li:Platform Engineer vs. DevOps: what actually changed?",
     "li:What actually happens when you type a URL and press Enter?",
     "li:Why apps feel instant even when servers are far away (caching in plain English)",
-    "li:Boring readable code vs. Clever concise code in PR reviews"
+    "li:Boring readable code vs. Clever concise code in PR reviews",
+    "li:How RAG works in 4 plain-English steps (why chatbots cite your own docs)"
   ]
 }

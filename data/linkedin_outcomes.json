@@ -666,6 +666,28 @@
         "7d": null,
         "14d": null
       }
+    },
+    {
+      "posted_at": "2027-01-02T17:36:12.915211+00:00",
+      "title": "How RAG works in 4 plain-English steps (why chatbots cite your own docs)",
+      "post_urn": "urn:li:share:7545181163443736576",
+      "visual_format": "text_only",
+      "category": "",
+      "hook_style": "",
+      "measure_due_at": "2027-01-03T17:36:12.915211+00:00",
+      "impressions": null,
+      "reactions": null,
+      "comments": null,
+      "reposts": null,
+      "saves": null,
+      "profile_views": null,
+      "follower_delta": null,
+      "snapshots": {
+        "24h": null,
+        "72h": null,
+        "7d": null,
+        "14d": null
+      }
     }
   ]
 }
