@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2027-01-02T04:01:26.548786+00:00",
+    "last_updated": "2027-01-02T05:01:37.484466+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7981,
+    "total_cycles_executed": 7982,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6180,
+    "actions_skipped": 6181,
     "failed_operations": 216,
-    "ai_generation_requests": 2034,
+    "ai_generation_requests": 2035,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-26T04:01:53.086416+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky 17:30 IST slot",
-      "content_preview": "",
-      "reason": "Holding final Bluesky slot (1/2) for ~17:30 IST.",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-26T04:01:57.474720+00:00",
       "action_type": "reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "I honestly think we are way too far from reliable humanoid bots to worry about brain-chip factory workers anytime soon. ",
       "reason": "",
       "duration_s": 3.81
+    },
+    {
+      "timestamp": "2027-01-02T05:01:37.484438+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Viral AI-generated gameplay video",
+      "content_preview": "",
+      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
+      "duration_s": 14.63
     }
   ]
 }
