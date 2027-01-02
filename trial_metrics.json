@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2027-01-02T13:01:26.523493+00:00",
+    "last_updated": "2027-01-02T13:46:13.702346+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7997,
+    "total_cycles_executed": 8003,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6191,
+    "actions_skipped": 6195,
     "failed_operations": 216,
     "ai_generation_requests": 2044,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-26T06:02:24.339489+00:00",
-      "action_type": "original_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "DSA sheet choice paralysis",
-      "content_preview": "I watched a junior dev switch between 5 different DSA sheets every week for a month and solve zero hard problems.\n\nStick",
-      "reason": "",
-      "duration_s": 31.68
-    },
-    {
-      "timestamp": "2026-12-26T06:02:24.370090+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-26T06:02:24.378659+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky 17:30 IST slot",
-      "content_preview": "",
-      "reason": "Holding final Bluesky slot (1/2) for ~17:30 IST.",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-26T06:02:28.907214+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-26T06:02:28.915851+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.85
-    },
-    {
-      "timestamp": "2026-12-26T06:02:28.924810+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 3.86
-    },
     {
       "timestamp": "2026-12-26T07:02:21.906587+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
       "duration_s": 5.26
+    },
+    {
+      "timestamp": "2027-01-02T13:45:57.207553+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@democracydocket.com",
+      "content_preview": "Appreciate you keeping us all informed this year. What's the number one book on your reading list to kick off January? #",
+      "reason": "",
+      "duration_s": 2.57
+    },
+    {
+      "timestamp": "2027-01-02T13:46:03.722548+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@litterboxcomics.com",
+      "content_preview": "That pacing somehow makes the chaos even better. What was the standout storyline for you this year? #comics",
+      "reason": "",
+      "duration_s": 9.09
+    },
+    {
+      "timestamp": "2027-01-02T13:46:04.329189+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "justinling.ca",
+      "content_preview": "",
+      "reason": "hook too long for mobile (146 chars > 140)",
+      "duration_s": 9.69
+    },
+    {
+      "timestamp": "2027-01-02T13:46:05.011625+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "laetitiamodel.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (194 chars > 140)",
+      "duration_s": 10.38
+    },
+    {
+      "timestamp": "2027-01-02T13:46:13.104112+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "silverarticfox.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (141 chars > 140)",
+      "duration_s": 18.47
+    },
+    {
+      "timestamp": "2027-01-02T13:46:13.702316+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "marinamueller935.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (163 chars > 140)",
+      "duration_s": 19.07
     }
   ]
 }
