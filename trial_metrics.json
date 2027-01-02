@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2027-01-02T06:11:39.694465+00:00",
+    "last_updated": "2027-01-02T07:01:22.769818+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7990,
+    "total_cycles_executed": 7991,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 33,
     "actions_skipped": 6186,
     "failed_operations": 216,
-    "ai_generation_requests": 2037,
+    "ai_generation_requests": 2038,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-26T05:02:21.759551+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "30-second project pitch",
-      "content_preview": "",
-      "reason": "weak voice 5/10: {'pov': 0, 'stakes': 1, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 7.23
-    },
     {
       "timestamp": "2026-12-26T05:12:04.517235+00:00",
       "action_type": "original_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "Already feeling behind on my watchlist and it's barely 2027. What absolute chaos did you kick off the year with? #Letter",
       "reason": "",
       "duration_s": 7.03
+    },
+    {
+      "timestamp": "2027-01-02T07:01:22.759058+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "First LetterboxdFriday of 2027",
+      "content_preview": "Seeing everyone's wrapped-up movie stats today makes me realize my entire personality at the end of last year was just a",
+      "reason": "",
+      "duration_s": 4.27
     }
   ]
 }

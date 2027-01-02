@@ -1414,6 +1414,15 @@
       "reposts": 0,
       "quotes": 0,
       "metrics_updated_at": "2027-01-02T06:11:40.453543+00:00"
+    },
+    {
+      "posted_at": "2027-01-02T07:01:22.768126+00:00",
+      "title": "First LetterboxdFriday of 2027",
+      "post_ref": "Post published to Bluesky successfully! (URI: at://did:plc:g63e3oxmiwmv24oviigzzbro/app.bsky.feed.post/3n645dk7vk52c)",
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "quotes": null
     }
   ],
   "profile_snapshot": {
