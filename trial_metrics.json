@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2027-01-01T23:37:39.259294+00:00",
+    "last_updated": "2027-01-02T00:01:30.806857+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7976,
+    "total_cycles_executed": 7977,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 33,
     "actions_skipped": 6177,
     "failed_operations": 216,
-    "ai_generation_requests": 2029,
+    "ai_generation_requests": 2030,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-26T03:02:06.131915+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-26T03:02:06.137864+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "People are getting way too good at faking this stuff. How long before we can't trust any gameplay leak at all? #gta6",
       "reason": "",
       "duration_s": 21.05
+    },
+    {
+      "timestamp": "2027-01-02T00:01:30.789990+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Avengers: Doomsday in theaters",
+      "content_preview": "A 4DX \"Doom Mode\" for the new Avengers movie sounds like a great way to accidentally spill popcorn all over yourself whe",
+      "reason": "",
+      "duration_s": 5.8
     }
   ]
 }

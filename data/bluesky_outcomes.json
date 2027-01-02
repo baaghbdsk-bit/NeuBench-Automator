@@ -1394,6 +1394,15 @@
       "reposts": 0,
       "quotes": 0,
       "metrics_updated_at": "2027-01-01T23:37:39.836335+00:00"
+    },
+    {
+      "posted_at": "2027-01-02T00:01:30.805144+00:00",
+      "title": "Avengers: Doomsday in theaters",
+      "post_ref": "Post published to Bluesky successfully! (URI: at://did:plc:g63e3oxmiwmv24oviigzzbro/app.bsky.feed.post/3n63furbgbn2n)",
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "quotes": null
     }
   ],
   "profile_snapshot": {
