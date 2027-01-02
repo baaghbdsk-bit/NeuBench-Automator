@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2027-01-02T16:01:50.526032+00:00",
+    "last_updated": "2027-01-02T17:01:36.277577+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 8007,
+    "total_cycles_executed": 8008,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 33,
     "actions_skipped": 6199,
     "failed_operations": 216,
-    "ai_generation_requests": 2048,
+    "ai_generation_requests": 2049,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-26T08:02:09.385047+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X daily cap",
-      "content_preview": "",
-      "reason": "Daily original posts limit reached (4/4).",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-26T08:02:09.400495+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
       "duration_s": 7.5
+    },
+    {
+      "timestamp": "2027-01-02T17:01:36.266349+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Rose Bowl postponed",
+      "content_preview": "Nothing ruins New Year's Day plans quite like waiting around all afternoon for a weather delay. At least we get a bonus ",
+      "reason": "",
+      "duration_s": 10.68
     }
   ]
 }

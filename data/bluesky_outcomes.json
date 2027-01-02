@@ -1434,6 +1434,15 @@
       "reposts": 0,
       "quotes": 0,
       "metrics_updated_at": "2027-01-02T13:46:14.464641+00:00"
+    },
+    {
+      "posted_at": "2027-01-02T17:01:36.275830+00:00",
+      "title": "Rose Bowl postponed",
+      "post_ref": "Post published to Bluesky successfully! (URI: at://did:plc:g63e3oxmiwmv24oviigzzbro/app.bsky.feed.post/3n656ute7vh22)",
+      "likes": null,
+      "replies": null,
+      "reposts": null,
+      "quotes": null
     }
   ],
   "profile_snapshot": {
