@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2027-01-02T07:01:22.769818+00:00",
+    "last_updated": "2027-01-02T08:01:24.430384+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7991,
+    "total_cycles_executed": 7992,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6186,
+    "actions_skipped": 6187,
     "failed_operations": 216,
-    "ai_generation_requests": 2038,
+    "ai_generation_requests": 2039,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-26T05:12:04.517235+00:00",
-      "action_type": "original_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "30-second project pitch",
-      "content_preview": "I stop candidates when their project pitches ramble.\n\nIf you can't state the bottleneck, like latency or cost, you're ju",
-      "reason": "",
-      "duration_s": 24.59
-    },
     {
       "timestamp": "2026-12-26T05:12:04.579308+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "Seeing everyone's wrapped-up movie stats today makes me realize my entire personality at the end of last year was just a",
       "reason": "",
       "duration_s": 4.27
+    },
+    {
+      "timestamp": "2027-01-02T08:01:24.430352+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Viral AI-generated gameplay video",
+      "content_preview": "",
+      "reason": "weak voice 6/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
+      "duration_s": 6.71
     }
   ]
 }
