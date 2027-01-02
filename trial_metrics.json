@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2027-01-02T03:01:39.354602+00:00",
+    "last_updated": "2027-01-02T04:01:26.548786+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7980,
+    "total_cycles_executed": 7981,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 33,
     "actions_skipped": 6180,
     "failed_operations": 216,
-    "ai_generation_requests": 2033,
+    "ai_generation_requests": 2034,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-26T04:01:53.078851+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
     {
       "timestamp": "2026-12-26T04:01:53.086416+00:00",
       "action_type": "bluesky_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "weak voice 5/10: {'pov': 2, 'stakes': 1, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
       "duration_s": 3.21
+    },
+    {
+      "timestamp": "2027-01-02T04:01:26.537760+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Musk's plan for automated factories",
+      "content_preview": "I honestly think we are way too far from reliable humanoid bots to worry about brain-chip factory workers anytime soon. ",
+      "reason": "",
+      "duration_s": 3.81
     }
   ]
 }
