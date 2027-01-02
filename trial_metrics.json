@@ -1,11 +1,11 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2027-01-02T09:01:22.678099+00:00",
+    "last_updated": "2027-01-02T10:01:27.644106+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7993,
+    "total_cycles_executed": 7994,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
@@ -14,21 +14,11 @@
     "reposts_succeeded": 33,
     "actions_skipped": 6188,
     "failed_operations": 216,
-    "ai_generation_requests": 2040,
+    "ai_generation_requests": 2041,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-26T05:12:04.618463+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky 17:30 IST slot",
-      "content_preview": "",
-      "reason": "Holding final Bluesky slot (1/2) for ~17:30 IST.",
-      "duration_s": 0.0
-    },
     {
       "timestamp": "2026-12-26T05:12:09.253832+00:00",
       "action_type": "reply",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
       "duration_s": 3.67
+    },
+    {
+      "timestamp": "2027-01-02T10:01:27.632285+00:00",
+      "action_type": "bluesky_post",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "Works from 1931 enter public domain",
+      "content_preview": "Dracula, Frankenstein, and The Joy of Cooking hitting the public domain all at once is wild. We are about to get some tr",
+      "reason": "",
+      "duration_s": 4.1
     }
   ]
 }
