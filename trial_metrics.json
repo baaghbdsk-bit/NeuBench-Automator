@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2027-01-02T15:17:54.616241+00:00",
+    "last_updated": "2027-01-02T16:01:50.526032+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 8006,
+    "total_cycles_executed": 8007,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6198,
+    "actions_skipped": 6199,
     "failed_operations": 216,
-    "ai_generation_requests": 2047,
+    "ai_generation_requests": 2048,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-26T07:03:03.668647+00:00",
-      "action_type": "reply",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "https://x.com/deepseek_ai/status/2132452697710457175",
-      "content_preview": "Can't wait to watch it spend $42 in API calls to accidentally delete my entire node_modules folder because a tooltip pop",
-      "reason": "",
-      "duration_s": 41.21
-    },
     {
       "timestamp": "2026-12-26T08:02:09.385047+00:00",
       "action_type": "original_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
       "duration_s": 7.02
+    },
+    {
+      "timestamp": "2027-01-02T16:01:50.526001+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Viral AI-generated gameplay video",
+      "content_preview": "",
+      "reason": "weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
+      "duration_s": 7.5
     }
   ]
 }
