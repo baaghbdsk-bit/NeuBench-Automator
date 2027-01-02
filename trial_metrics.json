@@ -1,84 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2027-01-02T06:01:22.200445+00:00",
+    "last_updated": "2027-01-02T06:11:39.694465+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7984,
+    "total_cycles_executed": 7990,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6183,
+    "actions_skipped": 6186,
     "failed_operations": 216,
     "ai_generation_requests": 2037,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-26T04:02:01.457652+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Why apps feel instant",
-      "content_preview": "",
-      "reason": "weak voice 4/10: {'pov': 0, 'stakes': 0, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 7.79
-    },
-    {
-      "timestamp": "2026-12-26T05:02:13.928290+00:00",
-      "action_type": "original_post",
-      "status": "success",
-      "is_dry_run": false,
-      "target": "Saying no to buzzword resumes",
-      "content_preview": "I skipped 15 tool logos on my resume and listed just Postgres, Docker, Python, Redis, and React. My interview conversion",
-      "reason": "",
-      "duration_s": 23.22
-    },
-    {
-      "timestamp": "2026-12-26T05:02:13.956467+00:00",
-      "action_type": "linkedin_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "LinkedIn daily cap",
-      "content_preview": "",
-      "reason": "LinkedIn daily cap reached (0/0)",
-      "duration_s": 0.01
-    },
-    {
-      "timestamp": "2026-12-26T05:02:13.964206+00:00",
-      "action_type": "bluesky_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "Bluesky 17:30 IST slot",
-      "content_preview": "",
-      "reason": "Holding final Bluesky slot (1/2) for ~17:30 IST.",
-      "duration_s": 0.0
-    },
-    {
-      "timestamp": "2026-12-26T05:02:18.261009+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "X session",
-      "content_preview": "",
-      "reason": "X browser session not authenticated; discovery skipped",
-      "duration_s": 0
-    },
-    {
-      "timestamp": "2026-12-26T05:02:18.268182+00:00",
-      "action_type": "reply",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "High-engagement target",
-      "content_preview": "",
-      "reason": "No high-engagement unreplied trending tweet found",
-      "duration_s": 3.74
-    },
     {
       "timestamp": "2026-12-26T05:02:21.759551+00:00",
       "action_type": "original_post",
@@ -5018,6 +4958,66 @@
       "content_preview": "",
       "reason": "weak voice 4/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
       "duration_s": 6.95
+    },
+    {
+      "timestamp": "2027-01-02T06:11:36.100517+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "stardogdesign.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (173 chars > 140)",
+      "duration_s": 3.44
+    },
+    {
+      "timestamp": "2027-01-02T06:11:36.880197+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@godjester.bsky.social",
+      "content_preview": "Already questioning my entire personality based on the last four things I watched. What’s everyone else hiding on theirs",
+      "reason": "",
+      "duration_s": 4.22
+    },
+    {
+      "timestamp": "2027-01-02T06:11:37.382678+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "justlikeapill.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (178 chars > 140)",
+      "duration_s": 4.72
+    },
+    {
+      "timestamp": "2027-01-02T06:11:38.336417+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@cardellmorgan.bsky.social",
+      "content_preview": "Already questioning every single life choice that led to my last four ratings. What's currently ruining your average? #L",
+      "reason": "",
+      "duration_s": 5.67
+    },
+    {
+      "timestamp": "2027-01-02T06:11:38.914399+00:00",
+      "action_type": "bluesky_reply",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "mikeycubed.bsky.social",
+      "content_preview": "",
+      "reason": "hook too long for mobile (151 chars > 140)",
+      "duration_s": 6.25
+    },
+    {
+      "timestamp": "2027-01-02T06:11:39.694445+00:00",
+      "action_type": "bluesky_reply",
+      "status": "success",
+      "is_dry_run": false,
+      "target": "@munkeenamedchase.bsky.social",
+      "content_preview": "Already feeling behind on my watchlist and it's barely 2027. What absolute chaos did you kick off the year with? #Letter",
+      "reason": "",
+      "duration_s": 7.03
     }
   ]
 }
