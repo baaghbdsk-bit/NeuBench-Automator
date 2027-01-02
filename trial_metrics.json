@@ -1,34 +1,24 @@
 {
   "trial_meta": {
     "version": "1.0.0",
-    "last_updated": "2027-01-02T02:01:22.718015+00:00",
+    "last_updated": "2027-01-02T03:01:39.354602+00:00",
     "trial_start_utc": "2026-10-21T21:41:38.370550+00:00"
   },
   "lifetime_summary": {
-    "total_cycles_executed": 7979,
+    "total_cycles_executed": 7980,
     "original_posts_attempted": 2362,
     "original_posts_succeeded": 357,
     "replies_attempted": 1715,
     "replies_succeeded": 115,
     "reposts_attempted": 314,
     "reposts_succeeded": 33,
-    "actions_skipped": 6179,
+    "actions_skipped": 6180,
     "failed_operations": 216,
-    "ai_generation_requests": 2032,
+    "ai_generation_requests": 2033,
     "ai_generation_failures": 55,
     "rate_limits_encountered": 0
   },
   "recent_events": [
-    {
-      "timestamp": "2026-12-26T04:01:53.057044+00:00",
-      "action_type": "original_post",
-      "status": "skipped",
-      "is_dry_run": false,
-      "target": "DSA sheet choice paralysis",
-      "content_preview": "",
-      "reason": "weak voice 5/10: {'pov': 0, 'stakes': 1, 'stance': 0, 'specificity': 2, 'clean_open': 2}",
-      "duration_s": 6.64
-    },
     {
       "timestamp": "2026-12-26T04:01:53.078851+00:00",
       "action_type": "linkedin_post",
@@ -5018,6 +5008,16 @@
       "content_preview": "",
       "reason": "weak voice 5/10: {'pov': 2, 'stakes': 0, 'stance': 0, 'specificity': 1, 'clean_open': 2}",
       "duration_s": 2.72
+    },
+    {
+      "timestamp": "2027-01-02T03:01:39.354551+00:00",
+      "action_type": "bluesky_post",
+      "status": "skipped",
+      "is_dry_run": false,
+      "target": "Musk's plan for automated factories",
+      "content_preview": "",
+      "reason": "weak voice 5/10: {'pov': 2, 'stakes': 1, 'stance': 0, 'specificity': 0, 'clean_open': 2}",
+      "duration_s": 3.21
     }
   ]
 }
